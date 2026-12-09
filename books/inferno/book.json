@@ -1,0 +1,301 @@
+{
+ "id": "inferno",
+ "profile": "it-zh",
+ "title": "Inferno",
+ "short": "地狱篇",
+ "zh": "地狱篇",
+ "author": "Dante Alighieri",
+ "year": "约 1306–1309",
+ "level": "入门 · 原典",
+ "blurb": "《神曲》第一部。34 歌，一行一行精读原文：每个词可点开，每行有译文和语法讲解。从第一歌开始，配合速成课一起读。",
+ "brandMark": "D",
+ "mast": "Inferno",
+ "eyebrow": "Dante Alighieri · La Divina Commedia · Inferno",
+ "subtitle": "La Divina Commedia · Inferno",
+ "lede": "1300 年复活节前的星期四夜里，三十五岁的但丁在一片幽暗的森林里迷了路。这一部写他在维吉尔带领下穿过地狱九圈。这里用原文一行一行读：意大利语从十四世纪到今天变化不大，读懂但丁，现代意大利语也就入门了。",
+ "demo": [
+  "c1",
+  0,
+  0
+ ],
+ "demoCaption": "第一歌第一行 · 点任意一个词",
+ "howto": [
+  {
+   "n": "第 1 步",
+   "h": "先学速成课",
+   "p": "书架上的「意大利语速成课」每课结尾都写着学完后可以读到第几行。按顺序学，学一课读一段。"
+  },
+  {
+   "n": "第 2 步",
+   "h": "每行先看「语法」",
+   "p": "第一条注释拆开这一行：谁、做了什么、修饰什么。古词形和省音都会写出现代意大利语的样子。"
+  },
+  {
+   "n": "第 3 步",
+   "h": "打开行间释义",
+   "p": "刚开始可以打开行间释义，每个词下面都有中文；熟了以后关掉，只在不认识的词上点一下。"
+  }
+ ],
+ "intro": {
+  "eyebrow": "Lettura",
+  "h": "本书专题课",
+  "p": "每歌一节：这一歌讲什么，出场的人物和典故，以及这一歌特有的语言现象。"
+ },
+ "slipEmpty": "点击原文中的任意意大利语词，这里会显示它的原形、词性、现代写法和用法。<br><br>每行先点「语法」看拆解，再一个词一个词地点。",
+ "footer": "原文：Dante Alighieri, La Divina Commedia, Inferno，据 Giorgio Petrocchi 校订本（1966–67）的通行文本。行号即诗行编号。分节标题、注释、讲解与中文译文为本站编写（AI 辅助）。",
+ "fontsHref": "https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Noto+Serif+SC:wght@400;600&display=swap",
+ "fonts": {
+  "text": "\"EB Garamond\",Georgia,serif",
+  "mast": "\"EB Garamond\",Georgia,serif",
+  "trans": "\"Noto Serif SC\",\"Songti SC\",\"STSong\",\"SimSun\",serif"
+ },
+ "theme": {
+  "accent": "#8f2430",
+  "accent2": "#a8383f",
+  "accentSoft": "#f3e3e3",
+  "accentDark": "#e3949a",
+  "accent2Dark": "#efb3b6",
+  "accentSoftDark": "#2e1b1d"
+ },
+ "description": "但丁《地狱篇》意大利语原文逐行精读：每个词可点开，每行有译文和语法讲解。",
+ "chapters": [
+  {
+   "id": "c1",
+   "n": "I",
+   "h": "幽暗的森林",
+   "t": "Canto I",
+   "blurb": "迷途的森林、三只野兽、维吉尔。目前做到第 36 行。"
+  },
+  {
+   "id": "c2",
+   "n": "II",
+   "h": "启程前的怯懦",
+   "t": "Canto II",
+   "planned": true
+  },
+  {
+   "id": "c3",
+   "n": "III",
+   "h": "地狱之门",
+   "t": "Canto III",
+   "planned": true
+  },
+  {
+   "id": "c4",
+   "n": "IV",
+   "h": "林勃：未受洗者",
+   "t": "Canto IV",
+   "planned": true
+  },
+  {
+   "id": "c5",
+   "n": "V",
+   "h": "第二圈：淫欲",
+   "t": "Canto V",
+   "planned": true
+  },
+  {
+   "id": "c6",
+   "n": "VI",
+   "h": "第三圈：饕餮",
+   "t": "Canto VI",
+   "planned": true
+  },
+  {
+   "id": "c7",
+   "n": "VII",
+   "h": "第四、五圈：贪吝与愤怒",
+   "t": "Canto VII",
+   "planned": true
+  },
+  {
+   "id": "c8",
+   "n": "VIII",
+   "h": "渡过斯提克斯",
+   "t": "Canto VIII",
+   "planned": true
+  },
+  {
+   "id": "c9",
+   "n": "IX",
+   "h": "狄斯城门",
+   "t": "Canto IX",
+   "planned": true
+  },
+  {
+   "id": "c10",
+   "n": "X",
+   "h": "法里纳塔",
+   "t": "Canto X",
+   "planned": true
+  },
+  {
+   "id": "c11",
+   "n": "XI",
+   "h": "地狱的地图",
+   "t": "Canto XI",
+   "planned": true
+  },
+  {
+   "id": "c12",
+   "n": "XII",
+   "h": "第七圈：暴力",
+   "t": "Canto XII",
+   "planned": true
+  },
+  {
+   "id": "c13",
+   "n": "XIII",
+   "h": "自杀者的树林",
+   "t": "Canto XIII",
+   "planned": true
+  },
+  {
+   "id": "c14",
+   "n": "XIV",
+   "h": "燃烧的沙地",
+   "t": "Canto XIV",
+   "planned": true
+  },
+  {
+   "id": "c15",
+   "n": "XV",
+   "h": "布鲁内托老师",
+   "t": "Canto XV",
+   "planned": true
+  },
+  {
+   "id": "c16",
+   "n": "XVI",
+   "h": "三个佛罗伦萨人",
+   "t": "Canto XVI",
+   "planned": true
+  },
+  {
+   "id": "c17",
+   "n": "XVII",
+   "h": "格里昂",
+   "t": "Canto XVII",
+   "planned": true
+  },
+  {
+   "id": "c18",
+   "n": "XVIII",
+   "h": "第八圈：恶囊",
+   "t": "Canto XVIII",
+   "planned": true
+  },
+  {
+   "id": "c19",
+   "n": "XIX",
+   "h": "买卖圣职者",
+   "t": "Canto XIX",
+   "planned": true
+  },
+  {
+   "id": "c20",
+   "n": "XX",
+   "h": "占卜者",
+   "t": "Canto XX",
+   "planned": true
+  },
+  {
+   "id": "c21",
+   "n": "XXI",
+   "h": "贪官（上）",
+   "t": "Canto XXI",
+   "planned": true
+  },
+  {
+   "id": "c22",
+   "n": "XXII",
+   "h": "贪官（下）",
+   "t": "Canto XXII",
+   "planned": true
+  },
+  {
+   "id": "c23",
+   "n": "XXIII",
+   "h": "伪善者",
+   "t": "Canto XXIII",
+   "planned": true
+  },
+  {
+   "id": "c24",
+   "n": "XXIV",
+   "h": "盗贼（上）",
+   "t": "Canto XXIV",
+   "planned": true
+  },
+  {
+   "id": "c25",
+   "n": "XXV",
+   "h": "盗贼（下）",
+   "t": "Canto XXV",
+   "planned": true
+  },
+  {
+   "id": "c26",
+   "n": "XXVI",
+   "h": "尤利西斯",
+   "t": "Canto XXVI",
+   "planned": true
+  },
+  {
+   "id": "c27",
+   "n": "XXVII",
+   "h": "圭多·达·蒙泰费尔特罗",
+   "t": "Canto XXVII",
+   "planned": true
+  },
+  {
+   "id": "c28",
+   "n": "XXVIII",
+   "h": "制造分裂者",
+   "t": "Canto XXVIII",
+   "planned": true
+  },
+  {
+   "id": "c29",
+   "n": "XXIX",
+   "h": "伪造者（上）",
+   "t": "Canto XXIX",
+   "planned": true
+  },
+  {
+   "id": "c30",
+   "n": "XXX",
+   "h": "伪造者（下）",
+   "t": "Canto XXX",
+   "planned": true
+  },
+  {
+   "id": "c31",
+   "n": "XXXI",
+   "h": "巨人",
+   "t": "Canto XXXI",
+   "planned": true
+  },
+  {
+   "id": "c32",
+   "n": "XXXII",
+   "h": "第九圈：冰湖",
+   "t": "Canto XXXII",
+   "planned": true
+  },
+  {
+   "id": "c33",
+   "n": "XXXIII",
+   "h": "乌戈利诺伯爵",
+   "t": "Canto XXXIII",
+   "planned": true
+  },
+  {
+   "id": "c34",
+   "n": "XXXIV",
+   "h": "撒旦与出口",
+   "t": "Canto XXXIV",
+   "planned": true
+  }
+ ]
+}

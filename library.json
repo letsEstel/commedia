@@ -1,0 +1,47 @@
+{
+ "title": "神曲",
+ "subtitle": "意大利语原典 · 逐词精读",
+ "eyebrow": "La Divina Commedia",
+ "lede": "从零开始，用原文读但丁。先学速成课，每学一课就能多读一段《地狱篇》；原文的每个词都能点开，看中文意思、现代写法和语法。",
+ "description": "但丁《神曲》意大利语原文逐词精读：零基础速成课 + 《地狱篇》逐行精读，每个词可点开看释义和语法。",
+ "fontsHref": "https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Noto+Serif+SC:wght@400;600&display=swap",
+ "footer": "原文据 Giorgio Petrocchi 校订本（公有领域文本）。注释、讲解与中文译文为本站编写（AI 辅助），一定有错，欢迎指出。",
+ "courses": [
+  "it-basics"
+ ],
+ "books": [
+  "inferno",
+  {
+   "id": "purgatorio",
+   "planned": true,
+   "title": "Purgatorio",
+   "zh": "炼狱篇",
+   "author": "Dante Alighieri",
+   "mast": "Purgatorio",
+   "blurb": "七层山，从傲慢到淫欲，一层层洗净。",
+   "level": "进阶 · 筹备中",
+   "accent": "#4d6b3c",
+   "accentDark": "#a9c79a"
+  },
+  {
+   "id": "paradiso",
+   "planned": true,
+   "title": "Paradiso",
+   "zh": "天堂篇",
+   "author": "Dante Alighieri",
+   "mast": "Paradiso",
+   "blurb": "九重天，一直上升到那推动太阳和群星的爱。",
+   "level": "高阶 · 筹备中",
+   "accent": "#2f4f7f",
+   "accentDark": "#a3b9e0"
+  }
+ ],
+ "default": "inferno",
+ "fonts": {
+  "text": "\"EB Garamond\",Georgia,serif",
+  "mast": "\"EB Garamond\",Georgia,serif",
+  "trans": "\"Noto Serif SC\",\"Songti SC\",\"STSong\",\"SimSun\",serif"
+ },
+ "repo": "letsEstel/shenqu",
+ "siteUrl": "https://letsestel.github.io/shenqu/"
+}

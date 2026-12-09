@@ -1,0 +1,11 @@
+{
+  "name": "Lesepult · 德语原典逐词精读",
+  "short_name": "Lesepult",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#151617",
+  "theme_color": "#151617",
+  "lang": "zh-CN",
+  "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}]
+}

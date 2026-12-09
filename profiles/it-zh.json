@@ -1,0 +1,78 @@
+{
+ "_about": "意大利语原文 → 中文讲解。意大利语没有格，所以不标格；冠词、代词的性数写在词典的「语法」一栏。",
+ "lang": "it",
+ "tts": "it-IT",
+ "letters": "A-Za-zÀ-ÖØ-öø-ÿ",
+ "keyPattern": "^$",
+ "cases": {},
+ "caseOrder": [],
+ "genders": {
+  "m": "阳性",
+  "f": "阴性",
+  "p": "复数"
+ },
+ "genderOrder": [
+  "m",
+  "f"
+ ],
+ "plural": "p",
+ "pos": {
+  "N": "名词",
+  "V": "变位动词",
+  "I": "不定式 / 分词",
+  "A": "形容词",
+  "D": "副词",
+  "P": "介词",
+  "K": "连词",
+  "R": "代词",
+  "T": "冠词 / 限定词",
+  "Z": "叹词",
+  "X": "拉丁语",
+  "M": "缩写",
+  "Y": "专名（人名 / 地名 / 书名）",
+  "S": "构词成分"
+ },
+ "posFilter": [
+  "N",
+  "V",
+  "I",
+  "A",
+  "D",
+  "P",
+  "K",
+  "R",
+  "T"
+ ],
+ "verbPos": [
+  "V"
+ ],
+ "verbLightPos": [
+  "I"
+ ],
+ "taggedPos": [],
+ "contentPos": [
+  "N",
+  "V",
+  "A",
+  "I"
+ ],
+ "namedTags": {},
+ "tables": [],
+ "governors": {},
+ "reasons": {
+  "title": "为什么是{case}",
+  "prep": "",
+  "prepTwo": "",
+  "senses": {},
+  "afterNoun": "",
+  "rel": "",
+  "default": {}
+ },
+ "glossTag": "{g}",
+ "legend": [
+  [
+   "v",
+   "变位动词"
+  ]
+ ]
+}
