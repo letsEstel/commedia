@@ -306,18 +306,24 @@ td .ex,dt .ex{display:inline;margin:0;padding:0;border:0}
 .legend span::before{content:"";display:inline-block;width:12px;height:2px;margin-right:4px;vertical-align:middle;background:currentColor}
 .reader{display:grid;gap:48px;padding-block:28px 96px}
 @media (min-width:1024px){.reader{grid-template-columns:minmax(0,var(--measure)) minmax(280px,320px);justify-content:space-between}}
-/* 左右对照（宽屏）：原文在左、译文在右，一节对一节；语法、注解和按钮横跨两栏 */
+/* 左右对照（≥900px）：原文在左、译文在右，一节对一节；语法、注解和按钮横跨两栏。
+   窗口不够宽（<1360px）时收起右侧词卡栏，点词时词卡浮在右下角。 */
 #tgPar{display:none}
-@media (min-width:1100px){
+@media (min-width:900px){
   #tgPar{display:inline-flex}
   body.par .wrap{max-width:1360px}
-  body.par .reader{grid-template-columns:minmax(0,1fr) minmax(260px,300px)}
-  body.par .sent{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);column-gap:40px;align-items:start}
+  body.par .reader{grid-template-columns:minmax(0,1fr)}
+  body.par .slip-col{display:none}
+  body.par .sent{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);column-gap:36px;align-items:start}
   body.par .sent>*{grid-column:1/-1}
   body.par .sent>.sent-num{grid-row:1}
   body.par .sent>.de{grid-column:1;grid-row:2}
   body.par .sent>.zh{grid-column:2;grid-row:2;display:block!important;margin:0;padding:.35em 0 0;border:0;background:none;font-size:15.5px;line-height:1.95}
   body.par .sent [data-a="zh"],body.par #tgZh{display:none}
+}
+@media (min-width:1360px){
+  body.par .reader{grid-template-columns:minmax(0,1fr) minmax(260px,300px)}
+  body.par .slip-col{display:block}
 }
 .para{margin-bottom:48px;scroll-margin-top:170px}
 .para-h{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;padding-bottom:6px;margin-bottom:10px;border-bottom:1px solid var(--rule)}
@@ -1306,7 +1312,7 @@ function openWord(r, surface, sid, el, fromSlip){
   if(el && !el.closest('#sheet,#slipDesk')){ el.classList.add('on'); if(r.id && el.classList.contains('w')) $$('#text .w[data-id="'+CSS.escape(r.id)+'"]').forEach(x=>{ if(x!==el) x.classList.add('same'); }); }
   const html=slipHtml(r,surface,sid,el);
   $('#slipDesk').innerHTML=html; $('#slipMob').innerHTML=html;
-  if(!matchMedia('(min-width:1024px)').matches || $('#v-read').hidden){
+  if(!matchMedia('(min-width:1024px)').matches || $('#v-read').hidden || (S.par && !matchMedia('(min-width:1360px)').matches)){
     if(!sheetOpen()){ $('#sheet').classList.add('open'); if(NAV.hist){ try{ history.pushState({t:NAV.cur,i:NAV.stack.length,sheet:1},'','#'+NAV.cur); NAV.sheetEntry=true; }catch(e){} } }
     $('#sheet').scrollTop=0;
   }
