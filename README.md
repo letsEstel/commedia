@@ -1,6 +1,6 @@
 # 神曲 · 意大利语原典逐词精读
 
-网站：**https://letsestel.github.io/commedia/**（仓库建好、推送之后）
+网站：**https://letsestel.github.io/commedia/**
 
 但丁《神曲》意大利语原文逐行精读，配一门零基础意大利语速成课。工具和模板来自姊妹站 [Lesepult](https://github.com/letsEstel/lesepult) 的 reader-kit：一样的词卡、行间释义、练习、生词本和离线阅读，语言规则换成了 `profiles/it-zh.json`。
 
@@ -31,7 +31,7 @@
 python3 courses/it-basics/lessons.src.py                  # 改了课程后
 python3 scripts/check.py                                   # 检查：缺词、全站每个意大利语词都查得到
 python3 scripts/build.py --standalone -o docs/index.html   # 生成网站
-python3 scripts/build.py                                   # 生成单文件 dist/index.html（Claude artifact 用）
+python3 scripts/build.py                                   # 生成单文件版本 dist/index.html，可以直接打开
 python3 tests/e2e.py docs/index.html                       # 浏览器测试（需要 playwright）
 ```
 

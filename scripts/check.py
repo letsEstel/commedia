@@ -6,7 +6,7 @@
   python3 scripts/check.py books/<book> --worklist    # also write books/<book>/worklist.tsv
 
 worklist.tsv has one missing form per line, with how often it occurs and one sentence of
-context, sorted by frequency. Hand it to Claude in batches to get lexicon lines back.
+context, sorted by frequency: the list of entries still to be written.
 """
 import sys, re, argparse, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).parent))

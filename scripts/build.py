@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build the library.
 
-  python3 scripts/build.py                          # one self-contained page fragment (Claude artifact) -> dist/index.html
+  python3 scripts/build.py                          # one self-contained page -> dist/index.html
   python3 scripts/build.py --standalone -o docs/index.html
         # website: index.html (shelf + app) + data/<book>.json + data/dict.json, loaded on demand,
         # plus sw.js (offline cache) and manifest.webmanifest (installable). For GitHub Pages / any static host.
