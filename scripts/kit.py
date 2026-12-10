@@ -54,7 +54,7 @@ class Book:
         self.lessons = load_json(lp) if lp.exists() else []
         self.lex, self.lex_errors = self._load_lexicon()
         L = self.profile["letters"]
-        self.tok = re.compile(r"(\(?)([" + L + r"]+)(?:\{([^}]*)\})?([.,;:!?)\-]*)")
+        self.tok = re.compile(r"(\(?)([" + L + r"]+)(?:\{([^}]*)\})?([.,;:!?)\-]*'?)")
         self.keyre = re.compile(self.profile["keyPattern"])
 
     def _load_lexicon(self):

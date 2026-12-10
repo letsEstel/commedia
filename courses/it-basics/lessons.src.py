@@ -48,21 +48,6 @@ L.append({"id": "t1", "t": "第 1–3 行：幽暗的森林", "de": "Nel mezzo d
 <p>对照着看，但丁和今天的差别只有四处：[[cammin]] 少了词尾，[[nostra]] 前面省了冠词，[[per{in}]] 今天说 in，[[ché]] 今天说 perché。七百年前的诗，意大利的中学生今天仍然直接读原文，原因就在这里。</p>
 <h4>背诵</h4>
 <p>回到这一课开头的三行，点朗读跟着读三遍，再合上屏幕背一遍。这三行是意大利语里最有名的句子。</p>
-<h4>课程安排</h4>
-<p>一课一节，十二课读完第一歌第 1–36 行。目前只写了第一课。</p>
-<div class="scroll"><table class="tbl"><tbody>
-<tr><td>2 · 第 4–6 行</td><td>è 与 e，三个形容词，关系代词 che，现在时</td></tr>
-<tr><td>3 · 第 7–9 行</td><td>省音的撇号，tanto … che，将来时，ho 加过去分词</td></tr>
-<tr><td>4 · 第 10–12 行</td><td>否定，间接问句，事件与状态的第二次对照</td></tr>
-<tr><td>5 · 第 13–15 行</td><td>拆开的复合时态</td></tr>
-<tr><td>6 · 第 16–18 行</td><td>不规则的远过去时，物主形容词，阳性的 pianeta</td></tr>
-<tr><td>7 · 第 19–21 行</td><td>essere 作助动词，分词与主语一致</td></tr>
-<tr><td>8 · 第 22–24 行</td><td>长明喻 come … così，反身动词</td></tr>
-<tr><td>9 · 第 25–27 行</td><td>volge 与 volse，双重否定</td></tr>
-<tr><td>10 · 第 28–30 行</td><td>冠词 lo，最难的一行</td></tr>
-<tr><td>11 · 第 31–33 行</td><td>当名词用的不定式，古词形的规律</td></tr>
-<tr><td>12 · 第 34–36 行</td><td>两个小代词连用，同音韵，通读全段</td></tr>
-</tbody></table></div>
 <p>读一读：去《地狱篇》第一歌，读第 1–3 行，把“语法”和“注解”都点开。</p>
 """, "quiz": [
  {"id": "a1", "sec": "s1", "q": "这个词的 ch 怎么读？", "de": "<<ché>> la diritta via", "opts": ["像“凯”的声母", "像“七”的声母", "不发音"], "why": "ch 永远读硬音。h 的作用就是让 c 在 e、i 前保持这个读法。"},
@@ -75,6 +60,8 @@ L.append({"id": "t1", "t": "第 1–3 行：幽暗的森林", "de": "Nel mezzo d
  {"id": "a8", "sec": "s3", "q": "为什么用这个形式，而不用 fu？", "de": "la diritta via <<era>> smarrita", "opts": ["描写当时的状态", "讲一个瞬间完成的动作", "表示将来"], "why": "era 是未完成过去时，讲背景和状态：我发觉的时候，路已经处在迷失之中。"},
  {"id": "a9", "sec": "s3", "q": "这里是什么意思？", "de": "<<per>> una selva oscura", "opts": ["在……里", "为了", "被"], "why": "per 后面跟地点，表示在那个范围里。后面跟不定式才是“为了”。"}
 ]})
+
+exec(pathlib.Path(__file__).with_name("lessons_2_12.py").read_text(encoding="utf8"))
 
 out = []
 for l in L:
