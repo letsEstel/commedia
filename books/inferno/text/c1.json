@@ -1,468 +1,335 @@
 [
  {
   "h": "幽暗的森林",
-  "t": "Nel mezzo del cammin",
+  "t": "La selva oscura",
   "k": "1",
-  "pg": "vv. 1–3",
   "s": [
    {
-    "de": "Nel mezzo del cammin di nostra vita",
-    "zh": "在我们人生旅程的中途，",
+    "de": "Nel{=在…中} mezzo{=中途} del{=…的} cammin{=路途} di{=…的} nostra vita{=人生} // mi{=我自己} ritrovai{=发觉身在} per{in:=在…之中} una{=一片} selva oscura, // ché la{=那条} diritta{=正直的} via{=路} era{=已是} smarrita{=迷失的}.",
+    "zh": "在我们人生旅程的中途，我发觉自己身在一片幽暗的森林里，因为正路已经迷失。",
     "n": [
-     "拆解：这一行没有动词，是一个时间状语：Nel mezzo（在中途）+ del cammin（路的）+ di nostra vita（我们人生的）。动词在下一行。",
+     "主干在第二行：mi ritrovai（我发觉自己身在）。第一行整行是时间状语，第三行是原因从句。",
+     "第一行从后往前读：nostra vita（我们的人生）→ del cammin di（的路途的）→ nel mezzo（中途）。",
+     "第三行：la diritta via 是主语，era smarrita 是谓语。原文没有说“我迷了路”，说的是“路迷失了”。",
+     "换成今天的意大利语：A metà del cammino della nostra vita mi ritrovai in una selva oscura, perché avevo smarrito la retta via.",
      "nel = in + il，del = di + il：介词和定冠词连写成一个词（速成课第 3 课）。",
      "cammin = cammino。诗里常把词尾的 -o、-e 省掉，让一行正好十一个音节（第 12 课）。",
-     "nostra vita：不说“我的”，说“我们的”。一开篇就把但丁个人的迷途写成每个人的处境。"
-    ],
-    "pg": "1"
-   },
-   {
-    "de": "mi ritrovai per{in} una selva oscura,",
-    "zh": "我发觉自己身在一片幽暗的森林里，",
-    "n": [
-     "拆解：主语“我”没有写出来，从动词词尾 -ai 就能看出是第一人称单数。mi ritrovai = 我发觉自己（身处）。",
+     "nostra vita：不说“我的”，说“我们的”。一开篇就把但丁个人的迷途写成每个人的处境。",
      "ritrovarsi：反身动词，“发觉自己在……”。mi 是反身代词，放在变位动词前面。",
      "ritrovai：远过去时（passato remoto），讲故事用的时态。-are 动词第一人称单数词尾 -ai（第 5 课）。",
-     "per una selva：per 在这里不是“为了”，而是“在……里面到处”。"
-    ],
-    "pg": "2"
-   },
-   {
-    "de": "ché la diritta via era smarrita.",
-    "zh": "因为正路已经迷失。",
-    "n": [
-     "拆解：ché（因为）引出原因从句。主语 la diritta via（正路），谓语 era smarrita（是迷失了的）。",
+     "per una selva：per 在这里不是“为了”，而是“在……里面到处”。",
      "ché = perché（因为）。带重音的 ché 和不带重音的 che（那个；以至于）是两个词。",
      "era：essere（是）的未完成过去时（imperfetto），描写状态：路那时处于迷失的状态。",
      "smarrita：smarrire（遗失）的过去分词，阴性单数，和 via 一致。意大利语的形容词和分词要跟名词的性数一致。"
     ],
-    "pg": "3"
-   }
-  ]
- },
- {
-  "h": "说起来就害怕",
-  "t": "Ahi quanto a dir",
-  "k": "4",
-  "pg": "vv. 4–6",
-  "s": [
+    "c": [
+     [
+      "人生的中途",
+      "故事设定在 1300 年春天，但丁生于 1265 年，这时三十五岁。《诗篇》第 90 篇说人的年岁是七十，一半正是三十五。但丁在《飨宴》第四卷里把人生比作一道拱，最高点就在三十五岁。"
+     ],
+     [
+      "《以赛亚书》的回声",
+      "《以赛亚书》38:10 里，希西家王病愈后说：“正在我中年之日，我必进入阴间的门。”开篇第一行已经暗示了这趟旅程要去哪里。"
+     ],
+     [
+      "我们的，我的",
+      "第一行说“我们的人生”，第二行说“我发觉”。迷路的是但丁一个人，但他把这条路说成所有人的路。全诗的两层读法从这里开始：一个佛罗伦萨人 1300 年的经历，同时是每个人的处境。"
+     ],
+     [
+      "幽暗的森林",
+      "森林是罪和迷误的状态。但丁在《飨宴》里用过同一个比喻，称之为“此生迷误的森林”。维吉尔《埃涅阿斯纪》第六卷里，冥府的入口也在一片密林之中。"
+     ],
+     [
+      "ché 还是 che",
+      "抄本不写重音，这个词有两种读法。读作 ché 是“因为正路迷失了”；读作 che 则是“在那里正路迷失了”。本站依 Petrocchi 校订本作 ché。"
+     ]
+    ],
+    "pg": "第 1–3 行"
+   },
    {
-    "de": "Ahi quanto a dir qual era è cosa dura",
-    "zh": "唉，要说出那是怎样的森林，多么艰难——",
+    "de": "Ahi quanto a{=要} dir{=说出} qual{=怎样} era{=它那时是} è cosa{=事} dura // esta{=这片} selva selvaggia{=荒蛮的} e{=又} aspra{=粗砺的} e{=又} forte{=难行的} // che{rel} nel{=在…中} pensier{=回想} rinova{=又唤起} la{=那} paura!",
+    "zh": "唉，要说出这片荒蛮、粗砺、难行的森林是什么样子，是多么艰难；只要一回想，恐惧就又回来了！",
     "n": [
-     "拆解：主干是 è cosa dura（是件难事）；主语是 a dir qual era（说出它曾是怎样的）；quanto（多么）加强语气。",
+     "主干是 è cosa dura（是件难事）。什么是难事？a dir qual era（说出它那时是什么样）。",
+     "第二行整行是 qual era 的主语，放到了后面：esta selva … qual era = 这片森林是什么样。",
+     "第三行是关系从句：che（它，指森林）rinova la paura（重新唤起恐惧）。",
+     "换成今天的意大利语：Ahi, quanto è difficile dire com'era questa selva selvaggia, aspra e impenetrabile, che al solo pensarci rinnova la paura!",
      "a dir：a + 不定式，相当于“去说”。dir = dire。",
      "qual = quale（怎样的）。qual era：它（森林）曾是什么样。",
-     "è 和 e：带重音的 è 是“是”，不带重音的 e 是“和”。这个重音符号一定不能忽略。"
-    ],
-    "pg": "4"
-   },
-   {
-    "de": "esta selva selvaggia e aspra e forte",
-    "zh": "这片荒野、粗粝、险恶的森林，",
-    "n": [
-     "拆解：这一行是上一行 qual era 的主语，倒装到了后面：esta selva（这片森林）+ 三个形容词。",
+     "è 和 e：带重音的 è 是“是”，不带重音的 e 是“和”。这个重音符号一定不能忽略。",
      "esta = questa（这）。古体。",
      "selva selvaggia：同源的两个词放在一起，读起来像森林自己在回响。",
-     "e … e …：连词一再重复（polisindeto），一层压一层。forte 在这里是“难以穿越的”，不是“强壮”。"
-    ],
-    "pg": "5"
-   },
-   {
-    "de": "che{rel} nel pensier rinova la paura!",
-    "zh": "一想起来就重新唤起恐惧！",
-    "n": [
-     "拆解：che 是关系代词，指上一行的 selva；它做主语，rinova（重新唤起）是谓语，la paura（恐惧）是宾语。",
+     "e … e …：连词一再重复（polisindeto），一层压一层。forte 在这里是“难以穿越的”，不是“强壮”。",
      "nel pensier：在回想中。pensier = pensiero。",
      "rinova = rinnova，rinnovare 的现在时第三人称单数。注意这里用现在时：写诗的时候想起来还在害怕。"
     ],
-    "pg": "6"
-   }
-  ]
- },
- {
-  "h": "苦过死亡",
-  "t": "Tant' è amara",
-  "k": "7",
-  "pg": "vv. 7–9",
-  "s": [
+    "c": [
+     [
+      "两个但丁",
+      "这一节有两个时态。era 是过去：森林那时是那样。è 和 rinova 是现在：此刻要说出来很难，此刻一想就怕。走在森林里的是旅人但丁，提笔写诗的是多年后的诗人但丁。全诗一直在这两个“我”之间来回。"
+     ],
+     [
+      "selva selvaggia",
+      "同一个词根连用两次，修辞上叫词源格。三个形容词又用 e … e … 串起来，一个比一个重。朗读时能听到 s 和 a 的重复，像在林子里走不出去。"
+     ],
+     [
+      "重新唤起",
+      "维吉尔《埃涅阿斯纪》第二卷开头，埃涅阿斯应狄多之请讲述特洛伊的陷落，第一句是：女王啊，你要我重温难言的痛苦。但丁的 rinova 接的是这个传统：讲述就是再经历一次。"
+     ],
+     [
+      "Ahi 还是 E",
+      "早期印本这里多作 E quanto。Petrocchi 根据较早的抄本定为 Ahi quanto，今天的通行本都这样印。"
+     ]
+    ],
+    "pg": "第 4–6 行"
+   },
    {
-    "de": "Tant' è amara che{cong} poco è più morte;",
-    "zh": "它苦涩得几乎不亚于死亡；",
+    "de": "Tant' è amara{=苦} che{cong} poco{=只稍稍} è più{=更甚} morte; // ma{=但} per trattar del{=那} ben ch{rel:=所…的}'i{io}' vi trovai, // dirò{=我要说} de{=关于} l{le}'altre{=别的} cose ch{rel:=所…的}'i{io}' v'ho{=已} scorte.",
+    "zh": "它是那样苦，死亡也不过稍稍更甚；但为了讲述我在那里找到的善，我要说说我在那里看见的别的事物。",
     "n": [
-     "拆解：tanto … che …（如此……以至于……）。Tant' è amara（它如此苦涩），che poco è più morte（以至于死亡也苦不了多少）。",
+     "第一行：tanto … che。Tant' è amara（它如此之苦），che poco è più morte（以至于死亡只稍稍更苦）。",
+     "第二、三行的主干在第三行开头：dirò（我要说）。第二行是目的：per trattar del ben（为了讲述那善）。",
+     "两个 ch'i' 都是“我所……的”：il ben ch'i' vi trovai（我在那里找到的善），le cose ch'i' v'ho scorte（我在那里看见的事物）。",
+     "换成今天的意大利语：È tanto amara che la morte lo è poco di più; ma per parlare del bene che vi trovai, dirò delle altre cose che vi ho visto.",
      "tant' = tanto，在元音前省掉 o，用撇号表示（省音，第 1 课）。",
      "amara：阴性，主语仍是森林。",
-     "poco è più morte：字面是“死亡只比它多一点点（苦）”。"
-    ],
-    "pg": "7"
-   },
-   {
-    "de": "ma per trattar del ben ch{rel}'i{io}' vi trovai,",
-    "zh": "但为了讲述我在那里找到的善，",
-    "n": [
-     "拆解：per + 不定式（为了……）：per trattar del ben（为了讲述那善）。ch'i' vi trovai 是关系从句，修饰 ben：我在那里找到的。",
+     "poco è più morte：字面是“死亡只比它多一点点（苦）”。",
      "trattar di：论述、讲述。del ben = di + il bene。",
      "ch'i' = che io：che 和 io 都省了音，连在一起写。但丁的书里很常见。",
-     "vi：在那里（= lì）。trovai：trovare 的远过去时第一人称单数。"
-    ],
-    "pg": "8"
-   },
-   {
-    "de": "dirò de l{le}'altre cose ch{rel}'i{io}' v'ho scorte.",
-    "zh": "我要说说我在那里看见的其他事物。",
-    "n": [
-     "拆解：主句终于来了：dirò（我将说）+ de l'altre cose（关于其他事物）+ 关系从句 ch'i' v'ho scorte（我在那里看见的）。",
+     "vi：在那里（= lì）。trovai：trovare 的远过去时第一人称单数。",
      "dirò：dire 的将来时第一人称单数。",
      "de l'altre = delle altre。de = di，l' = le。但丁常把介词和冠词分开写。",
      "v'ho scorte = vi ho scorte：近过去时，avere + 过去分词（第 6 课）。scorte 是 scorgere（看见）的过去分词，阴性复数，和前面的 cose 一致。"
     ],
-    "pg": "9"
-   }
-  ]
- },
- {
-  "h": "睡意昏沉",
-  "t": "Io non so ben ridir",
-  "k": "10",
-  "pg": "vv. 10–12",
-  "s": [
+    "c": [
+     [
+      "什么东西苦",
+      "amara 是阴性，可以指森林，也可以指上一节的 cosa dura，也就是讲述这件事本身。古今注家两种读法都有。多数人取前一种：森林之苦近于死亡。"
+     ],
+     [
+      "比死还苦",
+      "《传道书》7:26 有“比死还苦”的说法。中世纪读者对这个搭配很熟悉，罪的状态就是灵魂的死。"
+     ],
+     [
+      "那里找到的善",
+      "森林里怎么会有善？指的是下文出现的维吉尔，以及由此开始的整趟得救之旅。这一句是全诗的提要：要讲到善，得先穿过那些“别的事物”，也就是三只野兽和整个地狱。"
+     ]
+    ],
+    "pg": "第 7–9 行"
+   },
    {
-    "de": "Io non so ben ridir com' i{io}' v'intrai,",
-    "zh": "我说不清自己是怎么走进去的，",
+    "de": "Io non so ben{=确切地} ridir com' i{io}' v{=到那里}'intrai{=进去的}, // tant{=那样}' era{=我那时是} pien{=充满} di{=…的} sonno a{=在} quel punto // che{cong:=当…时} la{=那条} verace via{=路} abbandonai{=离弃了}.",
+    "zh": "我说不清自己是怎样走进去的，在我离弃真路的那一刻，我是那样睡意昏沉。",
     "n": [
-     "拆解：Io non so（我不知道）+ ben ridir（好好地复述）+ 间接问句 com' i' v'intrai（我是怎么进去的）。",
+     "主干：Io non so ben ridir（我不能确切复述）。复述什么？com' i' v'intrai（我是怎样进去的）。",
+     "第二行说明原因：tant' era pien di sonno（我那时那样充满睡意）。",
+     "a quel punto che … abbandonai：在我离弃……的那个时刻。宾语 la verace via 提到了动词前面。",
+     "换成今天的意大利语：Non so ridire bene come vi entrai, tanto ero pieno di sonno nel momento in cui abbandonai la via vera.",
      "non 放在变位动词前就是否定。so：sapere（知道）的现在时第一人称单数。",
-     "com' = come；v'intrai = vi entrai，entrare（进入）的远过去时。intrare 是古体。"
-    ],
-    "pg": "10"
-   },
-   {
-    "de": "tant' era pien di sonno a quel punto",
-    "zh": "那时我睡意昏沉，",
-    "n": [
-     "拆解：又是 tanto … che：tant' era pien di sonno（我那时如此充满睡意），结果在下一行。",
+     "com' = come；v'intrai = vi entrai，entrare（进入）的远过去时。intrare 是古体。",
      "era：这里是第一人称单数“我是”。essere 未完成过去时的 io 和 lui 形式相同，都是 era，要看上下文。",
-     "pien = pieno。a quel punto：在那个时刻。"
-    ],
-    "pg": "11"
-   },
-   {
-    "de": "che{cong} la verace via abbandonai.",
-    "zh": "以至于离弃了真实的道路。",
-    "n": [
-     "拆解：che 承接上一行的 tant'，表示结果。宾语 la verace via 提到了动词 abbandonai 前面。",
+     "pien = pieno。a quel punto：在那个时刻。",
      "verace：真实的，文雅词。",
      "对比第 3 行的 era smarrita 和这里的 abbandonai：前者是状态（未完成过去时），后者是一次性的事件（远过去时）。这是意大利语叙事最重要的一对时态。"
     ],
-    "pg": "12"
+    "c": [
+     [
+      "睡意",
+      "不是真的困。《罗马书》13:11 说“现今就是该趁早睡醒的时候”，睡是灵魂对罪的麻木。但丁说不清怎么进去的：人不是在某一刻决定走入歧途，而是不知不觉就已经在里面了。"
+     ],
+     [
+      "真实的路",
+      "第 3 行说 diritta via，这里换成 verace via。《约翰福音》14:6：“我就是道路、真理、生命。”via、verace、vita 三个词在开头十二行里都出现了。"
+     ],
+     [
+      "两种过去",
+      "这一节又是状态和事件的对照：era pien di sonno 是当时的状态，intrai、abbandonai 是发生的事。第 3 行说“路迷失了”，到这里才第一次用“我”作主语承认：是我离弃了它。"
+     ]
+    ],
+    "pg": "第 10–12 行"
    }
   ]
  },
  {
-  "h": "山丘脚下",
-  "t": "Ma poi ch'i' fui",
+  "h": "山丘与阳光",
+  "t": "Il colle",
   "k": "13",
-  "pg": "vv. 13–15",
   "s": [
    {
-    "de": "Ma poi ch{cong}'i{io}' fui al piè d'un colle giunto,",
-    "zh": "但当我来到一座山丘脚下——",
+    "de": "Ma poi ch{cong:=当…时}'i{io}' fui{=（我）已} al{=在…} piè d{=…的}'un{=一座} colle giunto, // là dove{=在那里…} terminava{=到尽头} quella{=那片} valle // che{rel:=它（指山谷）} m{=我的}'avea{=曾已经} di{=因} paura il cor compunto,",
+    "zh": "但当我来到一座山丘脚下——那曾以恐惧刺痛我心的山谷在那里到了尽头——",
     "n": [
-     "拆解：poi che（在……之后）引出时间从句：i' fui … giunto（我到达了）。al piè d'un colle（在一座山丘脚下）插在 fui 和 giunto 中间。",
+     "第 13 行：poi che（在……之后）引出时间从句：i' fui … giunto（我到达了）。al piè d'un colle（在一座山丘脚下）插在 fui 和 giunto 中间。",
      "fui giunto：essere 的远过去时 + 过去分词，叫先过去时，表示“到达之后”。现代多说 fui arrivato。",
      "al piè di = ai piedi di：在……脚下。piè = piede。",
-     "d'un = di un。"
-    ],
-    "pg": "13"
-   },
-   {
-    "de": "là dove terminava quella valle",
-    "zh": "那片山谷在那里到了尽头，",
-    "n": [
-     "拆解：là dove（在那个地方）修饰上一行的 colle。从句主语 quella valle，谓语 terminava（结束）。",
+     "d'un = di un。",
+     "第 14 行：là dove（在那个地方）修饰上一行的 colle。从句主语 quella valle，谓语 terminava（结束）。",
      "terminava：terminare 的未完成过去时第三人称单数。",
-     "valle：就是那片森林所在的谷地。"
-    ],
-    "pg": "14"
-   },
-   {
-    "de": "che{rel} m'avea di paura il cor compunto,",
-    "zh": "那曾以恐惧刺痛我心的山谷——",
-    "n": [
-     "拆解：che 指 valle，做主语；谓语 avea compunto（曾经刺痛），宾语 il cor（心）。",
+     "valle：就是那片森林所在的谷地。",
+     "第 15 行：che 指 valle，做主语；谓语 avea compunto（曾经刺痛），宾语 il cor（心）。",
      "m'avea … il cor compunto：字面是“对我刺痛了心”，mi 表示“我的”。avea = aveva，avere 的未完成过去时 + 过去分词 = 过去完成时。",
      "di paura：因为恐惧。cor = cuore。"
     ],
-    "pg": "15"
-   }
-  ]
- },
- {
-  "h": "山肩的光",
-  "t": "guardai in alto",
-  "k": "16",
-  "pg": "vv. 16–18",
-  "s": [
-   {
-    "de": "guardai in alto e vidi le sue spalle",
-    "zh": "我抬眼望去，看见山肩",
-    "n": [
-     "拆解：两个远过去时并列：guardai（我望）e vidi（我看见）。vidi 的宾语是 le sue spalle（它的肩膀）。",
-     "vidi：vedere 的远过去时第一人称单数，不规则，要单独记。",
-     "le sue spalle：山的“肩膀”就是山坡。sue 是物主形容词，阴性复数，和 spalle 一致。"
+    "c": [
+     "山丘象征向善的正途，山谷是罪的低处。",
+     "m'avea … compunto 是过去完成时：avere 的未完成过去时 + 过去分词。"
     ],
-    "pg": "16"
+    "pg": "第 13–15 行"
    },
    {
-    "de": "vestite già de{dei}' raggi del pianeta",
-    "zh": "已经披上那颗行星的光芒，",
+    "de": "guardai{=我望} in{=向} alto{=高处} e{=然后} vidi le{=它的} sue{=它的} spalle // vestite già de{dei:=…的}' raggi del{=…的} pianeta // che{rel:=它（指太阳）} mena dritto altrui per{in:=在…上} ogne{=每一条} calle.",
+    "zh": "我抬眼望去，看见山肩已披上那颗行星的光芒，它引领人们在每一条路上笔直前行。",
     "n": [
-     "拆解：vestite（披着）是过去分词，修饰上一行的 spalle；de' raggi（以光线）del pianeta（行星的）。",
+     "第 16 行：两个远过去时并列：guardai（我望）e vidi（我看见）。vidi 的宾语是 le sue spalle（它的肩膀）。",
+     "vidi：vedere 的远过去时第一人称单数，不规则，要单独记。",
+     "le sue spalle：山的“肩膀”就是山坡。sue 是物主形容词，阴性复数，和 spalle 一致。",
+     "第 17 行：vestite（披着）是过去分词，修饰上一行的 spalle；de' raggi（以光线）del pianeta（行星的）。",
      "vestite：阴性复数，和 spalle 一致。",
      "de' = dei = di + i。撇号表示省掉了 i。",
-     "il pianeta 是阳性名词，虽然以 -a 结尾。中世纪天文学里太阳也算行星，这里指太阳，象征神的光照。"
-    ],
-    "pg": "17"
-   },
-   {
-    "de": "che{rel} mena dritto altrui per{in} ogne calle.",
-    "zh": "它引领人们在每一条路上笔直前行。",
-    "n": [
-     "拆解：che 指太阳，做主语；mena（引领）altrui（别人）dritto（笔直地）per ogne calle（在每条路上）。",
+     "il pianeta 是阳性名词，虽然以 -a 结尾。中世纪天文学里太阳也算行星，这里指太阳，象征神的光照。",
+     "第 18 行：che 指太阳，做主语；mena（引领）altrui（别人）dritto（笔直地）per ogne calle（在每条路上）。",
      "mena：menare 的现在时，“引领”。现在时表示普遍的真理：太阳永远在引路。",
      "altrui：别人，文雅词。ogne = ogni（每一个）。calle：小路。"
     ],
-    "pg": "18"
-   }
-  ]
- },
- {
-  "h": "一夜的恐惧",
-  "t": "Allor fu la paura",
-  "k": "19",
-  "pg": "vv. 19–21",
-  "s": [
+    "c": [
+     "il pianeta 就是太阳：托勒密体系里有七颗行星，太阳是其中之一。太阳在全诗中象征神的光照。",
+     "这是第一个转折：从黑暗的谷底第一次看见光。"
+    ],
+    "pg": "第 16–18 行"
+   },
    {
-    "de": "Allor fu la paura un poco queta,",
-    "zh": "于是恐惧稍稍平息了，",
+    "de": "Allor fu{=（变得）} la paura un{=一} poco{=点} queta, // che{rel:=它（指恐惧）} nel{=在…里} lago del{=…的} cor m{=于我}'era{=曾已} durata // la{=那} notte ch{rel:=那（关系代词）}'i{io}' passai con tanta pieta.",
+    "zh": "于是那在我心湖里持续了一整夜的恐惧，稍稍平息了——那一夜我过得何等悲苦。",
     "n": [
-     "拆解：主语 la paura，谓语 fu queta（变得平静）。un poco（一点儿）修饰 queta。",
+     "第 19 行：主语 la paura，谓语 fu queta（变得平静）。un poco（一点儿）修饰 queta。",
      "allor = allora（于是）。fu：essere 的远过去时第三人称单数。",
-     "queta = quieta（平静的），阴性，和 paura 一致。"
-    ],
-    "pg": "19"
-   },
-   {
-    "de": "che{rel} nel lago del cor m'era durata",
-    "zh": "那在我心湖里持续了",
-    "n": [
-     "拆解：che 指 paura，做主语；m'era durata（在我心里已经持续了）。",
+     "queta = quieta（平静的），阴性，和 paura 一致。",
+     "第 20 行：che 指 paura，做主语；m'era durata（在我心里已经持续了）。",
      "m'era durata：essere 的未完成过去时 + 过去分词 = 过去完成时。用 essere 做助动词时，过去分词跟主语一致：durata 是阴性单数，因为 paura 是阴性单数。",
-     "lago del cor：中世纪医学说心脏里有一个盛血的腔室，恐惧积在那里。"
-    ],
-    "pg": "20"
-   },
-   {
-    "de": "la notte ch{rel}'i{io}' passai con tanta pieta.",
-    "zh": "一整夜的恐惧——那一夜我过得何等悲苦。",
-    "n": [
-     "拆解：la notte（整夜）是上一行 durata 的时间状语。ch'i' passai（我度过的）是关系从句，修饰 notte。",
+     "lago del cor：中世纪医学说心脏里有一个盛血的腔室，恐惧积在那里。",
+     "第 21 行：la notte（整夜）是上一行 durata 的时间状语。ch'i' passai（我度过的）是关系从句，修饰 notte。",
      "passai：passare 的远过去时第一人称单数。",
-     "pieta = pietà。这里不是“怜悯”，而是痛苦、焦苦。重音省掉是为了押韵。"
+     "pieta：不是 pietà 省了重音，而是另一个古词形，重音在 e 上，意思是痛苦、焦苦，不是怜悯。"
     ],
-    "pg": "21"
+    "c": [
+     "lago del cor：中世纪医学里心脏中盛血的腔室，恐惧就积在那里。",
+     "m'era durata：essere 作助动词，过去分词要和主语 paura 性数一致。"
+    ],
+    "pg": "第 19–21 行"
    }
   ]
  },
  {
-  "h": "逃上岸的人",
-  "t": "E come quei",
+  "h": "回望",
+  "t": "Il passo",
   "k": "22",
-  "pg": "vv. 22–24",
   "s": [
    {
-    "de": "E come quei che{rel} con lena affannata,",
-    "zh": "就像一个人，气喘吁吁，",
+    "de": "E{=而} come quei che{rel:=他（关系代词）} con lena affannata, // uscito{=逃出} fuor del{=…的} pelago a la riva, // si volge a{=向} l{la}'acqua perigliosa{=险恶的} e{=然后} guata,",
+    "zh": "就像一个人气喘吁吁，从大海里挣扎上岸，转身望着那险恶的水，久久凝视，",
     "n": [
-     "拆解：come（正如）开始一个明喻，要等到第 25 行的 così（也这样）才回到正题。quei（那个人）+ 关系从句 che …（他……）。",
+     "第 22 行：come（正如）开始一个明喻，要等到第 25 行的 così（也这样）才回到正题。quei（那个人）+ 关系从句 che …（他……）。",
      "quei = quello（那个人）。",
-     "con lena affannata：带着急促的呼吸。affannata 是 affannare 的过去分词，阴性，和 lena 一致。"
-    ],
-    "pg": "22"
-   },
-   {
-    "de": "uscito fuor del pelago a la riva,",
-    "zh": "从大海里逃上岸来，",
-    "n": [
-     "拆解：uscito（出来了的）是过去分词，修饰 quei：从大海出来到了岸上。",
+     "con lena affannata：带着急促的呼吸。affannata 是 affannare 的过去分词，阴性，和 lena 一致。",
+     "第 23 行：uscito（出来了的）是过去分词，修饰 quei：从大海出来到了岸上。",
      "fuor del pelago：从大海里出来。fuor = fuori，pelago 是文雅词，= mare。",
-     "a la riva = alla riva（到岸边）。"
-    ],
-    "pg": "23"
-   },
-   {
-    "de": "si volge a l{la}'acqua perigliosa e guata,",
-    "zh": "转身望着那险恶的水，凝视不已，",
-    "n": [
-     "拆解：关系从句的谓语终于出现：si volge（转身）e guata（凝视）。",
+     "a la riva = alla riva（到岸边）。",
+     "第 24 行：关系从句的谓语终于出现：si volge（转身）e guata（凝视）。",
      "si volge：volgersi（转身），现在时。明喻描写普遍的情形，所以用现在时。",
      "a l'acqua = all'acqua。perigliosa = pericolosa（危险的）。guata：古词，凝视。"
     ],
-    "pg": "24"
-   }
-  ]
- },
- {
-  "h": "回望关口",
-  "t": "così l'animo mio",
-  "k": "25",
-  "pg": "vv. 25–27",
-  "s": [
-   {
-    "de": "così l{lo}'animo mio, ch{rel}'ancor fuggiva,",
-    "zh": "我的心神也是这样，仍在奔逃，",
-    "n": [
-     "拆解：così 呼应第 22 行的 come。主语 l'animo mio（我的心神），插入一个关系从句 ch'ancor fuggiva（它仍在逃）。",
-     "animo mio：物主形容词放在名词后面，语气更强。现代一般说 il mio animo。",
-     "fuggiva：fuggire 的未完成过去时，持续的动作：还在逃。ancor = ancora（仍然）。"
+    "c": [
+     "《神曲》的第一个明喻。但丁的明喻常常很长，come 起头，così 收回到正题。",
+     "这里用现在时 volge：明喻描写的是普遍情形，不是某一次事件。"
     ],
-    "pg": "25"
+    "pg": "第 22–24 行"
    },
    {
-    "de": "si volse a retro a rimirar lo passo",
-    "zh": "却转过身去，回望那个关口，",
+    "de": "così{=也这样} l{lo}'animo mio, ch{rel:=它}'ancor fuggiva{=在奔逃}, // si volse a{=向} retro{=后} a{=去} rimirar lo passo{=关口、通道} // che{rel:=它（指关口）} non lasciò già{=曾} mai{=从未} persona viva.",
+    "zh": "我的心神也是这样，仍在奔逃，却转过身去，回望那从未让任何人活着通过的关口。",
     "n": [
-     "拆解：si volse（转过身）a retro（向后）a rimirar（去回望）lo passo（那关口）。",
+     "第 25 行：così 呼应第 22 行的 come。主语 l'animo mio（我的心神），插入一个关系从句 ch'ancor fuggiva（它仍在逃）。",
+     "animo mio：物主形容词放在名词后面，语气更强。现代一般说 il mio animo。",
+     "fuggiva：fuggire 的未完成过去时，持续的动作：还在逃。ancor = ancora（仍然）。",
+     "第 26 行：si volse（转过身）a retro（向后）a rimirar（去回望）lo passo（那关口）。",
      "si volse：volgersi 的远过去时，不规则。比较第 24 行的 volge：同一个动词，明喻里用现在时，叙事里用远过去时。",
      "a retro = indietro（向后）。a + 不定式表示目的：去回望。",
-     "lo passo：现代说 il passo。但丁的时代 lo 用得比今天广。"
-    ],
-    "pg": "26"
-   },
-   {
-    "de": "che{rel} non lasciò già mai persona viva.",
-    "zh": "那从未让任何人活着通过的关口。",
-    "n": [
-     "拆解：che 指 passo，做主语；non lasciò（没有让）persona viva（活着的人）。",
+     "lo passo：现代说 il passo。但丁的时代 lo 用得比今天广。",
+     "第 27 行：che 指 passo，做主语；non lasciò（没有让）persona viva（活着的人）。",
      "lasciò：lasciare 的远过去时第三人称单数，词尾 -ò。",
      "non … già mai：从来没有。意大利语的双重否定不会互相抵消，反而加强。"
     ],
-    "pg": "27"
-   }
-  ]
- },
- {
-  "h": "上坡",
-  "t": "Poi ch'èi posato",
-  "k": "28",
-  "pg": "vv. 28–30",
-  "s": [
+    "c": [
+     "比较上一节的 volge（现在时）和这里的 volse（远过去时）：同一个动词，明喻里是常态，叙事里是这一次。",
+     "non … già mai：双重否定在意大利语里不抵消，反而加强。"
+    ],
+    "pg": "第 25–27 行"
+   },
    {
-    "de": "Poi ch{cong}'èi posato un poco il corpo lasso,",
-    "zh": "我让疲惫的身体稍作休息，",
+    "de": "Poi ch{cong:=当}'èi{=我已} posato{=让…休息} un{=一} poco{=点} il corpo lasso, // ripresi{=重新踏上} via{=路} per{in:=沿着} la piaggia diserta, // sì che{cong} 'l{il} piè fermo sempre era{=是} 'l{il} più basso.",
+    "zh": "我让疲惫的身体稍作休息，又沿着荒凉的山坡上路，那着地的脚总比另一只低。",
     "n": [
-     "拆解：poi che（在……之后）+ èi posato（我让……休息了）+ 宾语 il corpo lasso（疲惫的身体）。",
+     "第 28 行：poi che（在……之后）+ èi posato（我让……休息了）+ 宾语 il corpo lasso（疲惫的身体）。",
      "èi = ebbi，avere 的远过去时第一人称单数，古体。èi posato 是先过去时。",
-     "lasso：疲惫的，文雅词，= stanco。"
-    ],
-    "pg": "28"
-   },
-   {
-    "de": "ripresi via per{in} la piaggia diserta,",
-    "zh": "又沿着荒凉的山坡上路，",
-    "n": [
-     "拆解：主句：ripresi via（我重新上路）per la piaggia diserta（沿着荒凉的山坡）。",
+     "lasso：疲惫的，文雅词，= stanco。",
+     "第 29 行：主句：ripresi via（我重新上路）per la piaggia diserta（沿着荒凉的山坡）。",
      "ripresi：riprendere 的远过去时第一人称单数，不规则。",
-     "piaggia：山坡，古词。diserta = deserta。"
-    ],
-    "pg": "29"
-   },
-   {
-    "de": "sì che{cong} 'l{il} piè fermo sempre era 'l{il} più basso.",
-    "zh": "那着地的脚总比另一只低。",
-    "n": [
-     "拆解：sì che（以至于）引出结果：'l piè fermo（站定的那只脚）sempre era（总是）'l più basso（更低的那只）。",
+     "piaggia：山坡，古词。diserta = deserta。",
+     "第 30 行：sì che（以至于）引出结果：'l piè fermo（站定的那只脚）sempre era（总是）'l più basso（更低的那只）。",
      "'l = il。在元音后面省掉 i，写成 'l，撇号在前。",
      "著名的难句。字面意思是：上坡时承重的脚总在下面，他在慢慢往上爬。古代注家把它读成灵魂的两只脚：理智向上，情欲拖后。"
     ],
-    "pg": "30"
+    "c": [
+     "著名的难句。字面是上坡时承重的脚总在下方，意思是他在慢慢往上爬。古代注家把它读成灵魂的“两只脚”：理智向上，情欲拖后。",
+     "èi posato：先过去时，用于 poi che 引导的从句。"
+    ],
+    "pg": "第 28–30 行"
    }
   ]
  },
  {
   "h": "豹",
-  "t": "Ed ecco",
+  "t": "La lonza",
   "k": "31",
-  "pg": "vv. 31–33",
   "s": [
    {
-    "de": "Ed ecco, quasi al cominciar de l{la}'erta,",
-    "zh": "看哪，几乎刚到陡坡的起点，",
+    "de": "Ed ecco, quasi al{=在…} cominciar{=开始处} de{=…的} l{la}'erta, // una{=一只} lonza leggiera e{=而} presta molto, // che{rel} di{=以} pel{=毛皮} macolato era coverta;",
+    "zh": "看哪，几乎刚到陡坡起点，一只豹出现了，轻捷而迅猛，身披斑点的毛皮；",
     "n": [
-     "拆解：ecco（看哪）引出新出现的东西，主语在下一行。quasi al cominciar（几乎在开始处）de l'erta（陡坡的）。",
+     "第 31 行：ecco（看哪）引出新出现的东西，主语在下一行。quasi al cominciar（几乎在开始处）de l'erta（陡坡的）。",
      "ed = e：在元音前加 d，读起来不卡。",
-     "al cominciar：不定式前加冠词就变成名词：“开始”。cominciar = cominciare。"
-    ],
-    "pg": "31"
-   },
-   {
-    "de": "una lonza leggera e presta molto,",
-    "zh": "一只豹出现了，轻捷而迅猛，",
-    "n": [
-     "拆解：主语 una lonza（一只豹），两个形容词 leggera e presta，molto（很）放在后面。",
+     "al cominciar：不定式前加冠词就变成名词：“开始”。cominciar = cominciare。",
+     "第 32 行：主语 una lonza（一只豹），两个形容词 leggera e presta，molto（很）放在后面。",
      "lonza：古词，一种身上有斑点的猫科动物。三只野兽中的第一只，通常解读为淫欲。",
-     "leggera、presta：阴性单数，和 lonza 一致。"
-    ],
-    "pg": "32"
-   },
-   {
-    "de": "che{rel} di pel macolato era coverta;",
-    "zh": "身披斑点的毛皮；",
-    "n": [
-     "拆解：che 指 lonza；era coverta（被覆盖着）di pel macolato（以带斑点的毛皮）。",
+     "leggera、presta：阴性单数，和 lonza 一致。",
+     "第 33 行：che 指 lonza；era coverta（被覆盖着）di pel macolato（以带斑点的毛皮）。",
      "coverta = coperta，coprire（覆盖）的过去分词，阴性，和 lonza 一致。",
      "pel = pelo（毛）。macolato = maculato（带斑点的）。"
     ],
-    "pg": "33"
-   }
-  ]
- },
- {
-  "h": "拦路",
-  "t": "e non mi si partia",
-  "k": "34",
-  "pg": "vv. 34–36",
-  "s": [
+    "c": [
+     "三只野兽中的第一只。lonza 通常被解读为淫欲，也有人读作欺诈。后两只（狮、母狼）在下一课出场。"
+    ],
+    "pg": "第 31–33 行"
+   },
    {
-    "de": "e non mi si partia dinanzi al volto,",
-    "zh": "它不肯从我面前离开，",
+    "de": "e{=而且} non mi{=从我（面前）} si{=（反身）} partia dinanzi{=在…前} al{=…的} volto, // anzi 'mpediva tanto il mio cammino{=去路}, // ch{cong}'i{io}' fui{=（我）曾} per{=正要} ritornar più{=多} volte vòlto{=转过身}.",
+    "zh": "它不肯从我面前离开，反而一再阻挡我的去路，让我好几次转过身想要回头。",
     "n": [
-     "拆解：主语仍是豹。non … si partia（不离开）dinanzi al volto（从脸前）mi（我的）。",
+     "第 34 行：主语仍是豹。non … si partia（不离开）dinanzi al volto（从脸前）mi（我的）。",
      "partirsi：离开，古代常用反身形式。partia = partiva，未完成过去时：持续地不走。",
-     "mi si：两个代词连用，mi 表示“我的（脸前）”，si 属于 partirsi。附着代词连用是第 7 课的内容。"
-    ],
-    "pg": "34"
-   },
-   {
-    "de": "anzi 'mpediva tanto il mio cammino,",
-    "zh": "反而一再阻挡我的去路，",
-    "n": [
-     "拆解：anzi（反而）+ 'mpediva（阻挡）+ tanto（如此）+ 宾语 il mio cammino（我的路）。",
+     "mi si：两个代词连用，mi 表示“我的（脸前）”，si 属于 partirsi。附着代词连用是第 7 课的内容。",
+     "第 35 行：anzi（反而）+ 'mpediva（阻挡）+ tanto（如此）+ 宾语 il mio cammino（我的路）。",
      "'mpediva = impediva：前一个词以元音结尾，就把 i 省掉，写成撇号。impedire 的未完成过去时。",
-     "il mio cammino：现代意大利语物主形容词前要加冠词：il mio，la mia。"
-    ],
-    "pg": "35"
-   },
-   {
-    "de": "ch{cong}'i{io}' fui per ritornar più volte vòlto.",
-    "zh": "让我好几次转过身想要回头。",
-    "n": [
-     "拆解：ch'（以至于）承接上一行的 tanto。i' fui per ritornar（我正要回去）più volte（好几次）vòlto（转过身）。",
+     "il mio cammino：现代意大利语物主形容词前要加冠词：il mio，la mia。",
+     "第 36 行：ch'（以至于）承接上一行的 tanto。i' fui per ritornar（我正要回去）più volte（好几次）vòlto（转过身）。",
      "essere per + 不定式：正要做某事。",
      "押韵游戏：第 34 行的 volto（脸）、第 36 行的 vòlto（转过身），中间夹着 molto。同一个拼写不同意思的词互相押韵，叫同音韵（rima equivoca）。"
     ],
-    "pg": "36"
+    "c": [
+     "押韵游戏：第 34 行 volto（脸）和第 36 行 vòlto（转过身）同形异义，中间夹着 molto。这叫同音韵（rima equivoca）。",
+     "partia、'mpediva 都是未完成过去时：豹子的阻拦是持续的。"
+    ],
+    "pg": "第 34–36 行"
    }
   ]
  }

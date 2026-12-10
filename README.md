@@ -6,8 +6,8 @@
 
 ## 内容
 
-- `courses/it-basics/`：意大利语速成课。计划 12 课，例句全部取自《地狱篇》。课程源文件是 `lessons.src.py`，运行它生成 `lessons.json`。
-- `books/inferno/`：《地狱篇》，34 歌，每歌一章（`text/c1.json` …）。每歌的源文件是 `text/cN.src.py`，运行它生成 `cN.json`。词典在 `lexicon/*.tsv`。
+- `courses/it-basics/`：意大利语入门课。一课读一节诗（三行），计划 12 课，例句全部取自《地狱篇》。课程源文件是 `lessons.src.py`，运行它生成 `lessons.json`。
+- `books/inferno/`：《地狱篇》，34 歌，每歌一章（`text/c1.json` …）。三行一节是一个单位，行与行之间用 ` // ` 分开；每节有译文 `zh`、语法 `n` 和注解 `c`（典故、寓意、校勘）。词典在 `lexicon/*.tsv`。
 - `shared/lexicon/`：全站词典，收录讲解、注释、界面里出现的意大利语词。
 
 ## 标注写法（和 Lesepult 的区别）
@@ -21,13 +21,13 @@
 | `l{la}'acqua`、`'l{il}` | 省音的冠词，标出它原来是哪个冠词 |
 | `de{dei}'` | `de'` = dei |
 | `per{in}` | per 表示“在……里到处”，不是“为了” |
+| `via{=路}` | 这个词在这一行里的意思，显示为行间释义；不写就用词典的第一个义项。可以和义项连用：`che{rel:=它}` |
 
 词典每个词形一行：`词形|原形|词性|语法|释义|用法注释`。释义的第一个义项显示为行间释义。
 
 ## 更新网站
 
 ```bash
-python3 books/inferno/text/c1.src.py                      # 改了某一歌的源文件后
 python3 courses/it-basics/lessons.src.py                  # 改了课程后
 python3 scripts/check.py                                   # 检查：缺词、全站每个意大利语词都查得到
 python3 scripts/build.py --standalone -o docs/index.html   # 生成网站

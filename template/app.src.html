@@ -348,6 +348,8 @@ td .ex,dt .ex{display:inline;margin:0;padding:0;border:0}
 .zh{font:calc(1rem * var(--scale))/1.95 var(--f-zh);color:var(--ink-2);margin:6px 0 4px}
 .notes{margin:8px 0 4px;padding:0 0 0 1.4em;font:14.5px/1.9 var(--f-zh);color:var(--ink-2)}
 .notes li{margin:.3em 0}
+.comm{margin:10px 0 4px;font:14.5px/1.9 var(--f-zh);color:var(--ink-2)}.comm dt{font-weight:600;color:var(--ink);margin-top:.8em}.comm dd{margin:.15em 0 .5em}
+.qq{font:15px/1.7 var(--f-zh);margin:0 0 2px}
 .notes li::marker{font:12px var(--f-ui);color:var(--ink-3)}
 .acts{display:flex;flex-wrap:wrap;gap:2px;margin-top:6px;margin-left:-8px}
 .act{display:inline-flex;align-items:center;gap:5px;border:0;background:none;border-radius:5px;padding:4px 8px;font:12.5px var(--f-ui);cursor:pointer;color:var(--ink-3)}
@@ -944,7 +946,7 @@ function gloss(r){
   return mean.split('；')[0];
 }
 const verbFlag=pos=>{ const P=PX(); return P.verbPos.includes(pos)?'1':(P.verbLightPos.includes(pos)?'2':''); };
-function plain(de){ return de.replace(/\{[^}]*\}/g,'').replace(/<<|>>/g,'').replace(/[*_]/g,''); }
+function plain(de){ return de.replace(/\s*\/\/\s*/g,' ').replace(/\{[^}]*\}/g,'').replace(/<<|>>/g,'').replace(/[*_]/g,''); }
 function renderDe(de, sid){
   let out='';
   for(const part of de.split(/(\*[^*]+\*|_[^_]+_|<<[^>]+>>)/)){
@@ -956,13 +958,13 @@ function renderDe(de, sid){
     let last=0, m; const re=new RegExp(C.TOK.source,'g');
     while((m=re.exec(t))){
       out+=esc(t.slice(last,m.index));
-      const r=resolve(m[2],m[3]); const pos=r.d?r.d[1]:''; const v=pos?verbFlag(pos):'';
-      out+=esc(m[1])+'<span class="w'+cls+'" tabindex="0" role="button" data-w="'+esc(m[2])+'" data-k="'+esc(m[3]||'')+'" data-id="'+esc(r.id||'')+'"'+(pos?' data-pos="'+pos+'"':'')+(v?' data-v="'+v+'"':'')+(r.cs?' data-c="'+r.cs[0]+'"':'')+(sid?' data-s="'+sid+'"':'')+'><span class="wd">'+esc(m[2])+esc(m[4])+'</span><span class="gl">'+esc(gloss(r))+'</span></span>';
+      const r=resolve(m[2],m[3]); const pos=r.d?r.d[1]:''; const v=pos?verbFlag(pos):''; const here=((m[3]||'').split(':').find(k=>k[0]==='=')||'').slice(1);
+      out+=esc(m[1])+'<span class="w'+cls+'" tabindex="0" role="button" data-w="'+esc(m[2])+'" data-k="'+esc(m[3]||'')+'" data-id="'+esc(r.id||'')+'"'+(pos?' data-pos="'+pos+'"':'')+(v?' data-v="'+v+'"':'')+(r.cs?' data-c="'+r.cs[0]+'"':'')+(sid?' data-s="'+sid+'"':'')+(here?' data-g="'+esc(here)+'"':'')+'><span class="wd">'+esc(m[2])+esc(m[4])+'</span><span class="gl">'+esc(here||gloss(r))+'</span></span>';
       last=re.lastIndex;
     }
     out+=esc(t.slice(last));
   }
-  return out;
+  return out.replace(/\s*\/\/\s*/g,'<br>');
 }
 const freq=id=>C.FREQ?(C.FREQ[id]||0):(C.OCC[id]||[]).length;
 
@@ -1005,7 +1007,7 @@ function renderLibrary(){
     const style='--bk:'+acc+';--bk-d:'+accD+';--bk-font:'+(b.planned?'var(--f-frak)':(m.fonts&&m.fonts.mast||'var(--f-frak)'));
     let foot;
     if(b.planned) foot='<span class="bk-chip">筹备中</span>';
-    else { const p=bookProgress(b.id); const chs=b.chapters?liveChs(b.id).length+' / '+b.chapters.length+' 章 · ':'';
+    else { const p=bookProgress(b.id); const chs=b.chapters?liveChs(b.id).length+' / '+b.chapters.length+' 歌 · ':'';
       foot='<span class="bk-prog"><i style="--p:'+(p.n?p.ok/p.n*100:0)+'%"></i></span><span class="bk-stat">'+chs+(p.ok?'已读懂 '+p.ok+' / '+p.n+' 句':p.n+' 句 · '+b.nLex+' 词条')+'</span>'+libLast(b.id); }
     return '<'+(b.planned?'div':'button')+' class="book'+(b.planned?' planned':'')+'" '+(b.planned?'aria-label="'+esc(m.title)+'，筹备中"':'data-route="'+esc(b.id)+'~home"')+' style="'+esc(style)+'">'+
       '<span class="bk-cover"><span class="bk-mast">'+esc(m.mast||m.title)+'</span><span class="bk-au" data-linkok>'+esc((m.author||'')+(m.year?' · '+m.year:''))+'</span></span>'+
@@ -1060,7 +1062,7 @@ function renderBookHome(){
   const B=BOOKS[C.id], st=B.stats;
   first=B.chapters?B.demo:C.TEXT[m.demo[0]].s[m.demo[1]];
   $('#demoDe').setAttribute('lang',C.P.lang); $('#demoDe').innerHTML=renderDe(first.de,m.demo.join('-')); $('#demoZh').textContent=first.zh;
-  $('#stats').innerHTML=[...(B.chapters?[[liveChs(C.id).length+' / '+B.chapters.length,'章已上线']]:[[st.parts,'个部分']]),[st.sents,'个句子，逐句讲解'],[st.words.toLocaleString('en'),'个词'],[Object.keys(C.LEX).length,'个词条，覆盖每个词形'],[C.lessons.length,'节专题课']].map(([b,s])=>'<div class="stat"><b>'+b+'</b><span>'+s+'</span></div>').join('');
+  $('#stats').innerHTML=[...(B.chapters?[[liveChs(C.id).length+' / '+B.chapters.length,'歌已上线']]:[[st.parts,'个部分']]),[st.sents,'个句子，逐句讲解'],[st.words.toLocaleString('en'),'个词'],[Object.keys(C.LEX).length,'个词条，覆盖每个词形'],[C.lessons.length,'节专题课']].map(([b,s])=>'<div class="stat"><b>'+b+'</b><span>'+s+'</span></div>').join('');
   renderChapterList();
   $('#how').innerHTML=(m.howto||[]).map(h=>'<div><span class="n">'+esc(h.n)+'</span><h3>'+esc(h.h)+'</h3><p>'+esc(h.p)+'</p></div>').join('');
 }
@@ -1073,14 +1075,14 @@ function chProgress(c){ let ok=0, n=0; c.toc.forEach((t,pi)=>{ for(let si=0;si<t
 function chRow(c){
   const planned=!!c.planned, p=planned?null:chProgress(c), done=!!p&&p.n>0&&p.ok===p.n, tag=planned?'div':'button';
   const stat=planned?'<span>筹备中</span>':'<span>'+(p.ok?p.ok+' / '+p.n+' 句':p.n+' 句')+'</span><span class="bar"><i style="--p:'+(p.ok/p.n*100)+'%"></i></span>';
-  return '<'+tag+' class="ch-row'+(planned?' planned':'')+(done?' done':'')+'"'+(planned?' aria-label="第 '+esc(c.n)+' 章，筹备中"':' data-route="'+esc(C.id)+'~ch-'+esc(c.id)+'"')+'><span class="ch-n">'+esc(c.n)+'</span><span class="ch-t"><b data-linkok>'+esc(c.h)+'</b>'+(c.t?'<i lang="it" data-linkok>'+esc(c.t)+'</i>':'')+'</span><span class="ch-s">'+stat+'</span>'+(c.blurb?'<span class="ch-b" data-linkok>'+esc(c.blurb)+'</span>':'')+'</'+tag+'>';
+  return '<'+tag+' class="ch-row'+(planned?' planned':'')+(done?' done':'')+'"'+(planned?' aria-label="第 '+esc(c.n)+' 歌，筹备中"':' data-route="'+esc(C.id)+'~ch-'+esc(c.id)+'"')+'><span class="ch-n">'+esc(c.n)+'</span><span class="ch-t"><b data-linkok>'+esc(c.h)+'</b>'+(c.t?'<i lang="it" data-linkok>'+esc(c.t)+'</i>':'')+'</span><span class="ch-s">'+stat+'</span>'+(c.blurb?'<span class="ch-b" data-linkok>'+esc(c.blurb)+'</span>':'')+'</'+tag+'>';
 }
 function renderChapterList(){
   const box=$('#chlist');
   if(!C || C.kind!=='book' || !isCh(C.id)){ box.hidden=true; box.innerHTML=''; return; }
   const chs=BOOKS[C.id].chapters, live=liveChs(C.id).length;
   box.hidden=false;
-  box.innerHTML='<div class="chlist-h"><h2>目录</h2><small>'+live+' / '+chs.length+' 章已上线</small></div>'+chs.map(chRow).join('');
+  box.innerHTML='<div class="chlist-h"><h2>目录</h2><small>'+live+' / '+chs.length+' 歌已上线</small></div>'+chs.map(chRow).join('');
 }
 
 /* ---------- lessons & quizzes ---------- */
@@ -1090,7 +1092,7 @@ function quizHtml(li,sec){
   const n=q.length, done=q.filter(it=>st[it.id]!=null).length, right=q.filter(it=>st[it.id]===it.ans).length;
   return '<div class="quiz" data-q="'+li+'" data-sec="'+esc(sec||'')+'"><div class="qscore">'+(done?'已答 '+done+' / '+n+' · 答对 '+right:'共 '+n+' 题')+'</div>'+q.map(it=>{
     const a=st[it.id]; const answered=a!=null;
-    return '<div class="qi"><p class="de" lang="'+C.P.lang+'">'+renderDe(it.de)+'</p><div class="qopts">'+it.opts.map((o,oi)=>'<button class="qopt'+(answered&&oi===it.ans?' right':'')+(answered&&oi===a&&a!==it.ans?' wrong':'')+'" data-qi="'+esc(it.id)+'" data-o="'+oi+'"'+(answered?' disabled':'')+'>'+esc(o)+'</button>').join('')+'</div>'+
+    return '<div class="qi">'+(it.q?'<p class="qq">'+esc(it.q)+'</p>':'')+'<p class="de" lang="'+C.P.lang+'">'+renderDe(it.de)+'</p><div class="qopts">'+it.opts.map((o,oi)=>'<button class="qopt'+(answered&&oi===it.ans?' right':'')+(answered&&oi===a&&a!==it.ans?' wrong':'')+'" data-qi="'+esc(it.id)+'" data-o="'+oi+'"'+(answered?' disabled':'')+'>'+esc(o)+'</button>').join('')+'</div>'+
     (answered?'<div class="qwhy '+(a===it.ans?'ok':'no')+'"><b>'+(a===it.ans?'对了。':'正确答案是'+esc(it.opts[it.ans])+'。')+'</b> '+esc(it.why)+'</div>':'')+'</div>';
   }).join('')+(done?'<button class="btn qreset">重做这组题</button>':'')+'</div>';
 }
@@ -1105,7 +1107,7 @@ function renderLessons(){
     $('#basicsCard').innerHTML=LIB.courses.map(c=>{ const done=mkStore('reader.'+c.id+'.').get('lessons',[]).length, n=(c.lessons||[]).length;
       return '<button class="basics-link" data-route="'+esc(c.id)+'~intro"><span><b>'+esc(c.meta.title)+'</b>（'+n+' 节，所有意大利语书通用）'+(done>=n?' · 已学完':done?' · 已学 '+done+' 节':' · 还没学过的话，先学这里')+'</span>'+ICON.arrow+'</button>'; }).join('');
   } else $('#basicsCard').innerHTML='';
-  $('#lessons').innerHTML=C.lessons.map((l,i)=>'<article class="lesson'+(S.lessons.has(lkey(l,i))?' done':'')+'" data-l="'+i+'"><button aria-expanded="false"><span class="ln">'+(i+1)+'</span><span><span class="lt" data-linkok>'+esc(l.t)+'</span><span class="ls" lang="it" data-linkok>'+esc(l.de)+'</span></span><span class="lm">'+(l.ch&&isCh(C.id)&&chOf(C.id,l.ch)?'第 '+esc(chOf(C.id,l.ch).n)+' 章 · ':'')+l.min+' 分钟'+(l.quiz?' · 练习':'')+'</span></button><div class="lesson-body" hidden>'+renderLessonHtml(l,i)+'<div class="lesson-foot"><button class="btn" data-ldone="'+i+'">'+ICON.ok+'<span>'+(S.lessons.has(lkey(l,i))?'已学完':'学完了')+'</span></button>'+(LIB.site.repo?'<button class="l-report" data-report="lesson" data-li="'+i+'">这节课有问题？</button>':'')+'</div></div></article>').join('')
+  $('#lessons').innerHTML=C.lessons.map((l,i)=>'<article class="lesson'+(S.lessons.has(lkey(l,i))?' done':'')+'" data-l="'+i+'"><button aria-expanded="false"><span class="ln">'+(i+1)+'</span><span><span class="lt" data-linkok>'+esc(l.t)+'</span><span class="ls" lang="it" data-linkok>'+esc(l.de)+'</span></span><span class="lm">'+(l.ch&&isCh(C.id)&&chOf(C.id,l.ch)?'第 '+esc(chOf(C.id,l.ch).n)+' 歌 · ':'')+l.min+' 分钟'+(l.quiz?' · 练习':'')+'</span></button><div class="lesson-body" hidden>'+renderLessonHtml(l,i)+'<div class="lesson-foot"><button class="btn" data-ldone="'+i+'">'+ICON.ok+'<span>'+(S.lessons.has(lkey(l,i))?'已学完':'学完了')+'</span></button>'+(LIB.site.repo?'<button class="l-report" data-report="lesson" data-li="'+i+'">这节课有问题？</button>':'')+'</div></div></article>').join('')
     +(C.lessons.length?'':'<p class="empty">这本书还没有专题课。</p>');
   renderLcont();
 }
@@ -1145,11 +1147,11 @@ function openLesson(i,off){ const art=$$('#lessons .lesson')[i]; if(!art) return
 /* ---------- reader ---------- */
 function sentHtml(x){
   const s=x.s, ok=S.ok.has(x.id);
-  return '<article class="sent'+(ok?' ok':'')+'" id="s-'+x.id+'"><div class="sent-num">§ '+esc(x.label)+(s.pg?'<span class="pg" title="学界通用页码">'+esc(s.pg)+'</span>':'')+'</div>'+
+  return '<article class="sent'+(ok?' ok':'')+'" id="s-'+x.id+'"><div class="sent-num">'+(s.pg?esc(s.pg):'§ '+esc(x.label))+'</div>'+
   '<p class="de" lang="'+C.P.lang+'">'+renderDe(s.de,x.id)+'</p>'+
   '<div class="zh"'+(S.zhAll?'':' hidden')+'>'+esc(s.zh)+'</div>'+
-  '<ol class="notes" hidden>'+s.n.map(n=>'<li>'+esc(n)+'</li>').join('')+'</ol>'+
-  '<div class="acts"><button class="act" data-a="say">'+ICON.say+'朗读</button><button class="act" data-a="gram" aria-pressed="false">'+ICON.gram+'语法<span class="c">'+s.n.length+'</span></button><button class="act" data-a="zh" aria-pressed="'+S.zhAll+'">'+ICON.zh+'译文</button><button class="act okb" data-a="ok" aria-pressed="'+ok+'">'+ICON.ok+(ok?'已读懂':'读懂了')+'</button>'+(LIB.site.repo?'<button class="act rep" data-report="sent" aria-label="这一句有错？报告" title="这一句有错？报告">纠错</button>':'')+'</div></article>';
+  '<ol class="notes" hidden>'+s.n.map(n=>'<li>'+esc(n)+'</li>').join('')+'</ol>'+(s.c?'<dl class="comm" hidden>'+s.c.map(c=>Array.isArray(c)?'<dt>'+esc(c[0])+'</dt><dd>'+esc(c[1])+'</dd>':'<dd>'+esc(c)+'</dd>').join('')+'</dl>':'')+
+  '<div class="acts"><button class="act" data-a="say">'+ICON.say+'朗读</button><button class="act" data-a="gram" aria-pressed="false">'+ICON.gram+'语法<span class="c">'+s.n.length+'</span></button>'+(s.c?'<button class="act" data-a="comm" aria-pressed="false">注解<span class="c">'+s.c.length+'</span></button>':'')+'<button class="act" data-a="zh" aria-pressed="'+S.zhAll+'">'+ICON.zh+'译文</button><button class="act okb" data-a="ok" aria-pressed="'+ok+'">'+ICON.ok+(ok?'已读懂':'读懂了')+'</button>'+(LIB.site.repo?'<button class="act rep" data-report="sent" aria-label="这一句有错？报告" title="这一句有错？报告">纠错</button>':'')+'</div></article>';
 }
 function renderText(){
   if(C.kind!=='book'){ $('#text').innerHTML=''; $('#ptoc').innerHTML=''; $('#chbar').hidden=true; return; }
@@ -1158,9 +1160,9 @@ function renderText(){
   if(ch){
     const live=liveChs(C.id), i=live.indexOf(ch), pv=live[i-1], nx=live[i+1], all=BOOKS[C.id].chapters, after=all[all.indexOf(ch)+1];
     const go=c=>c?' data-route="'+esc(C.id)+'~ch-'+esc(c.id)+'"':' disabled';
-    $('#chbar').innerHTML='<button class="ch-cur" data-route="'+esc(C.id)+'~toc" title="全书目录"><span>第 '+esc(ch.n)+' 章</span><b>'+esc(ch.h)+'</b>'+(ch.t?'<em lang="it">'+esc(ch.t)+'</em>':'')+'</button>'+
-      '<button class="tg"'+go(pv)+' aria-label="上一章" title="上一章">←</button><button class="tg"'+go(nx)+' aria-label="下一章" title="下一章">→</button><button class="tg" data-route="'+esc(C.id)+'~toc">目录</button>';
-    tail='<div class="chnext"><span class="lab">'+(after?'下一章':'全书完')+'</span>'+(after?chRow(after):'')+'<div><button class="btn" data-route="'+esc(C.id)+'~toc">回到目录</button></div></div>';
+    $('#chbar').innerHTML='<button class="ch-cur" data-route="'+esc(C.id)+'~toc" title="全书目录"><span>第 '+esc(ch.n)+' 歌</span><b>'+esc(ch.h)+'</b>'+(ch.t?'<em lang="it">'+esc(ch.t)+'</em>':'')+'</button>'+
+      '<button class="tg"'+go(pv)+' aria-label="上一歌" title="上一歌">←</button><button class="tg"'+go(nx)+' aria-label="下一歌" title="下一歌">→</button><button class="tg" data-route="'+esc(C.id)+'~toc">目录</button>';
+    tail='<div class="chnext"><span class="lab">'+(after?'下一歌':'全书完')+'</span>'+(after?chRow(after):'')+'<div><button class="btn" data-route="'+esc(C.id)+'~toc">回到目录</button></div></div>';
   }
   $('#text').innerHTML=C.TEXT.map((p,pi)=>'<section class="para" id="p-'+pi+'"><div class="para-h"><h3>'+esc(p.h)+'</h3><span class="ger">'+esc(p.t||'')+'</span>'+(p.pg?'<span class="pg">'+esc(p.pg)+'</span>':'')+'</div>'+(p.sum?'<div class="gap" data-linkok><span class="gap-l">脉络</span>'+p.sum.split('\n').map(x=>'<p>'+esc(x)+'</p>').join('')+'</div>':'')+C.SENTS.filter(x=>x.pi===pi).map(sentHtml).join('')+'</section>').join('')+tail;
   $('#ptoc').innerHTML=C.TEXT.map((p,pi)=>'<button class="pchip" data-p="'+pi+'" title="'+esc(p.h)+'">'+esc(p.k!=null?p.k:pi)+'<i></i></button>').join('');
@@ -1203,6 +1205,7 @@ $('#text').addEventListener('click',e=>{
   const art=a.closest('.sent'); const id=art.id.slice(2); const x=C.SENTS.find(z=>z.id===id);
   if(a.dataset.a==='say'){ if(PL.on) plStart(C.SENTS.indexOf(x)); else say(plain(x.s.de)); }
   if(a.dataset.a==='zh'){ const z=art.querySelector('.zh'); z.hidden=!z.hidden; a.setAttribute('aria-pressed',!z.hidden); }
+  if(a.dataset.a==='comm'){ const z=art.querySelector('.comm'); z.hidden=!z.hidden; a.setAttribute('aria-pressed',!z.hidden); }
   if(a.dataset.a==='gram'){ const z=art.querySelector('.notes'); z.hidden=!z.hidden; a.setAttribute('aria-pressed',!z.hidden); }
   if(a.dataset.a==='ok'){ if(S.ok.has(id)) S.ok.delete(id); else S.ok.add(id); const on=S.ok.has(id); art.classList.toggle('ok',on); a.setAttribute('aria-pressed',on); a.lastChild.textContent=on?'已读懂':'读懂了'; persist(); updateProgress(); }
 });
@@ -1254,7 +1257,7 @@ function slipHtml(r, surface, sid, el){
   let h=back+'<div class="sl-top"><h3 class="sl-word" lang="'+P.lang+'">'+esc(surface)+'</h3><button class="icon-btn" data-sw="'+esc(surface)+'" aria-label="朗读" title="朗读">'+ICON.say+'</button>'+(S?'<button class="icon-btn" data-star="'+esc(r.id)+'" aria-pressed="'+saved+'" aria-label="收藏到生词本" title="收藏到生词本">'+(saved?ICON.starOn:ICON.star)+'</button>':'')+'<button class="icon-btn sheet-x" aria-label="关闭">'+ICON.x+'</button></div>';
   if(lemma.toLowerCase()!==surface.toLowerCase()) h+='<div class="sl-lemma">原形 <b lang="'+P.lang+'">'+esc(lemma)+'</b></div>';
   h+='<div class="chips"><span class="chip'+(verbFlag(pos)?' verb':'')+'">'+esc(P.pos[pos]||pos)+'</span>'+(r.cs?'<span class="chip here '+r.cs[0]+'">此处：'+caseText(r.cs)+'</span>':'')+'</div>';
-  h+='<div class="sl-gram">'+esc(gram)+'</div><div class="sl-mean">'+esc(mean)+'</div>';
+  h+='<div class="sl-gram">'+esc(gram)+'</div>'+(el&&el.dataset&&el.dataset.g?'<div class="sl-mean">'+esc(el.dataset.g)+'</div><div class="sl-gram">这一行里的意思。词典义：'+esc(mean)+'</div>':'<div class="sl-mean">'+esc(mean)+'</div>');
   if(note) h+='<p class="sl-note">'+esc(note)+'</p>';
   h+=whyCase(r,el)+caseTable(r);
   const rep=LIB.site.repo?'<button class="sl-report" data-report="word">这个词条有错？报告</button>':'';
@@ -1264,11 +1267,11 @@ function slipHtml(r, surface, sid, el){
   const forms=(C.LEMMA[lemma]||[]).filter(id=>id!==r.id && !id.includes('#')).slice(0,14);
   if(forms.length) h+='<div class="sl-sec"><h4>同一个词在文中的其他形式</h4><div class="forms">'+forms.map(id=>'<button class="form-b" data-open="'+esc(id)+'" lang="'+P.lang+'">'+esc(id)+'</button>').join('')+'</div></div>';
   const occ=C.OCC[r.id]||[];
-  const where=C.kind==='course'?'在《'+esc(BOOKS[C.textBook].meta.short||BOOKS[C.textBook].meta.title)+'》中':C.ch?'在本章':'在文中';
+  const where=C.kind==='course'?'在《'+esc(BOOKS[C.textBook].meta.short||BOOKS[C.textBook].meta.title)+'》中':C.ch?'在本歌':'在文中';
   if(occ.length) h+='<div class="sl-sec"><h4>'+where+'出现 '+occ.length+' 次（同一用法）</h4><div class="occ">'+occ.slice(0,40).map(id=>{const x=C.SENTS.find(z=>z.id===id);return '<button data-jump="'+id+'"'+(id===sid?' aria-current="true"':'')+'>§ '+esc(x.label)+'</button>'}).join('')+'</div></div>';
   // where else the word occurs in a chaptered book (for a course: in the reader its examples come from)
   const tb=C.textBook, others=C.OCCX&&C.OCCX[r.id]?C.OCCX[r.id].filter(o=>o[0]!==C.cid&&chOf(tb,o[0])):[];
-  if(others.length) h+='<div class="sl-sec"><h4>'+(C.kind==='course'?'在《'+esc(BOOKS[tb].meta.short||BOOKS[tb].meta.title)+'》中':C.ch?'在其他章节':'在书中')+'出现</h4><div class="occ">'+others.map(o=>'<button data-route="'+esc(tb)+'~s-'+esc(o[2])+'">第 '+esc(chOf(tb,o[0]).n)+' 章 × '+o[1]+'</button>').join('')+'</div></div>';
+  if(others.length) h+='<div class="sl-sec"><h4>'+(C.kind==='course'?'在《'+esc(BOOKS[tb].meta.short||BOOKS[tb].meta.title)+'》中':C.ch?'在其他章节':'在书中')+'出现</h4><div class="occ">'+others.map(o=>'<button data-route="'+esc(tb)+'~s-'+esc(o[2])+'">第 '+esc(chOf(tb,o[0]).n)+' 歌 × '+o[1]+'</button>').join('')+'</div></div>';
   return h+rep;
 }
 const SLIP={hist:[], cur:null};
@@ -1429,7 +1432,7 @@ function plStart(i, src){
   if(!canSpeak){ toast('这个浏览器不支持朗读'); return; }
   if(!germanVoice().v && voices.length) toast('没有找到意大利语语音，可在系统设置里添加；先用默认语音朗读');
   if(src){ PL.src='mine'; PL.list=src.list; PL.title=src.title; PL.author=src.author||''; PL.endMsg=src.endMsg||'读完了'; PL.onEnd=src.onEnd||null; }
-  else { PL.src='book'; PL.list=bookList(); PL.title=C.meta.title; PL.author=C.meta.author||''; PL.endMsg=C.ch?'本章读完了':'全文读完了'; PL.onEnd=null; }
+  else { PL.src='book'; PL.list=bookList(); PL.title=C.meta.title; PL.author=C.meta.author||''; PL.endMsg=C.ch?'本歌读完了':'全文读完了'; PL.onEnd=null; }
   if(!PL.list.length) return;
   PL.on=true; PL.paused=false; PL.i=Math.min(i,PL.list.length-1); $('#player').hidden=false; document.body.classList.add('playing');
   try{ if(navigator.wakeLock && !PL.lock) navigator.wakeLock.request('screen').then(l=>PL.lock=l).catch(()=>{}); }catch(e){}
@@ -1494,7 +1497,7 @@ function ctxTitle(id){ const m=BOOKS[id]?BOOKS[id].meta:COURSES[id].meta; return
 function routeLabel(t){
   const r=parse(t); if(r.sub==='lib') return '书架'; if(r.sub==='wb') return r.w?r.w:'词典'; if(r.sub==='mine') return r.id&&MINE.cur&&MINE.cur.id===r.id?MINE.cur.title:'我的文本';
   let lab=/^s-/.test(r.sub)?'§ '+sidLabel(COURSES[r.ctx]?COURSES[r.ctx].meta.lexiconFrom:r.ctx, r.sub.slice(2))
-         :/^ch-/.test(r.sub)?'第 '+((chOf(r.ctx,r.sub.slice(3))||{}).n||'')+' 章'
+         :/^ch-/.test(r.sub)?'第 '+((chOf(r.ctx,r.sub.slice(3))||{}).n||'')+' 歌'
          :r.sub==='toc'?'目录'
          :/^intro-/.test(r.sub)?'第 '+r.sub.slice(6)+' 课':(COURSES[r.ctx]?'':VIEWNAME[r.sub]);
   if(!C || C.id!==r.ctx || COURSES[r.ctx]) lab=ctxTitle(r.ctx)+(lab?' · '+lab:'');
@@ -2124,7 +2127,7 @@ async function mineList(){
   try{ all=await mineAll(); }catch(e){ box.innerHTML='<p class="wb-hint">这个浏览器不能保存导入的文本（可能是隐私模式）。</p>'; return; }
   all.sort((a,b)=>(b.at||0)-(a.at||0));
   box.innerHTML=all.length?all.map(t=>{ const pos=mineStore.get('pos.'+t.id,null), n=t.chapters.reduce((a,c)=>a+c.paras.length,0);
-    return '<div class="m-row"><button class="m-open" data-route="mine/'+esc(t.id)+'"><b>'+esc(t.title)+'</b><span>'+(t.author?esc(t.author)+' · ':'')+(t.chapters.length>1?t.chapters.length+' 章 · ':'')+n+' 段'+(pos?' · 读到第 '+(pos.c+1)+(t.chapters.length>1?' 章':' 页'):'')+'</span></button>'+
+    return '<div class="m-row"><button class="m-open" data-route="mine/'+esc(t.id)+'"><b>'+esc(t.title)+'</b><span>'+(t.author?esc(t.author)+' · ':'')+(t.chapters.length>1?t.chapters.length+' 歌 · ':'')+n+' 段'+(pos?' · 读到第 '+(pos.c+1)+(t.chapters.length>1?' 歌':' 页'):'')+'</span></button>'+
       '<button class="m-del" data-mdel="'+esc(t.id)+'" aria-label="删除">删除</button></div>'; }).join('')
     :'<p class="wb-hint">还没有导入任何文本。</p>';
   const sv=mineSaved();
@@ -2139,8 +2142,8 @@ async function mineImport(data){
 }
 
 /* ---- the reading page ---- */
-// a chapter heading that is only a number (1, 12, IV) reads as 第 n 章
-const chName=(c,i)=>{ const t=(c.title||'').trim(); return !t||/^([0-9]+|[IVXLC]+)\.?$/.test(t)?'第 '+(i+1)+' 章':t; };
+// a chapter heading that is only a number (1, 12, IV) reads as 第 n 歌
+const chName=(c,i)=>{ const t=(c.title||'').trim(); return !t||/^([0-9]+|[IVXLC]+)\.?$/.test(t)?'第 '+(i+1)+' 歌':t; };
 async function mineOpen(id, ch){
   let t=MINE.cur&&MINE.cur.id===id?MINE.cur:null;
   if(!t){ try{ t=await mineGet(id); }catch(e){} }
@@ -2153,9 +2156,9 @@ async function mineOpen(id, ch){
   let si=0; MINE.list=[];
   const paras=chap.paras.map((p,pi)=>'<p class="m-p" id="mp-'+pi+'" lang="it">'+sentencesOf(p).map(s=>{ const sid='ms-'+si; MINE.list.push({id:sid, lab:(t.chapters.length>1?chName(chap,c):t.title), de:s, zh:''}); si++;
     return '<span class="m-s" id="'+sid+'" data-si="'+(si-1)+'">'+wordsHtml(s)+'</span>'; }).join(' ')+'</p>').join('');
-  const nav=t.chapters.length>1?'<div class="m-nav"><button class="btn" data-mch="'+(c-1)+'"'+(c?'':' disabled')+'>← 上一章</button>'+
+  const nav=t.chapters.length>1?'<div class="m-nav"><button class="btn" data-mch="'+(c-1)+'"'+(c?'':' disabled')+'>← 上一歌</button>'+
     '<select class="m-chsel" aria-label="章节">'+t.chapters.map((x,i)=>'<option value="'+i+'"'+(i===c?' selected':'')+'>'+esc(chName(x,i)===x.title?(i+1)+'. '+x.title.slice(0,50):chName(x,i))+'</option>').join('')+'</select>'+
-    '<button class="btn" data-mch="'+(c+1)+'"'+(c<t.chapters.length-1?'':' disabled')+'>下一章 →</button></div>':'';
+    '<button class="btn" data-mch="'+(c+1)+'"'+(c<t.chapters.length-1?'':' disabled')+'>下一歌 →</button></div>':'';
   box.innerHTML='<header class="m-head"><div class="eyebrow">我的文本'+(t.author?' · '+esc(t.author):'')+'</div><h2 lang="it">'+esc(t.title)+'</h2>'+
     (t.chapters.length>1?'<p class="m-chtitle">'+esc(chName(chap,c))+'</p>':'')+
     '<div class="m-tools"><button class="tg play" id="mPlay">'+PICON.play+'连续朗读</button><span class="m-hint">点任意一个词查词典</span></div></header>'+
@@ -2219,7 +2222,7 @@ $('#msheet').addEventListener('click',e=>{
 });
 function mineReadAloud(i){
   const t=MINE.cur, c=MINE.ch;
-  plStart(i,{list:MINE.list, title:t.title, author:t.author, endMsg:c<t.chapters.length-1?'本章读完了':'全文读完了',
+  plStart(i,{list:MINE.list, title:t.title, author:t.author, endMsg:c<t.chapters.length-1?'本歌读完了':'全文读完了',
     onEnd: c<t.chapters.length-1 ? ()=>{ navigate('mine/'+t.id+'/'+(c+1)); setTimeout(()=>{ if(MINE.list.length) mineReadAloud(0); },600); } : null});
 }
 function confirmDel(title){ try{ return window.confirm('删除「'+title+'」？这篇文本只存在这个浏览器里，删除后无法恢复。'); }catch(e){ return true; } }

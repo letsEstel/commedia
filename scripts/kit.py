@@ -228,7 +228,7 @@ def validate(book):
             else:
                 missing.setdefault(w, []).append((loc, de))
             for k in filter(None, key.split(":")):
-                if book.keyre.match(k):
+                if book.keyre.match(k) or k.startswith("="):
                     continue
                 if f"{w}#{k}" in book.lex:
                     used.add(f"{w}#{k}")
@@ -251,6 +251,7 @@ _PROFILE_SKIP = {"_about", "lang", "tts", "letters", "keyPattern", "css", "when"
 
 
 def visible_words(s):
+    s = re.sub(r"<(\w+)[^>]*data-nolink[^>]*>.*?</\1>", " ", s, flags=re.S)
     s = re.sub(r"\[\[.*?\]\]|\{\{[^}]*\}\}|<[^>]+>|&\w+;", " ", s)
     return WORD.findall(s)
 
@@ -307,12 +308,12 @@ def zone_strings(lib):
             if sec.get("sum"):
                 yield z, f"{z} {pre}§{pi} 脉络", sec["sum"]
             for si, s in enumerate(sec.get("s", [])):
-                yield z, f"{z} {pre}§{pi}.{si+1} notes", " ".join(s.get("n", [])) + " " + s.get("pg", "")
+                yield z, f"{z} {pre}§{pi}.{si+1} notes", " ".join(s.get("n", [])) + " " + " ".join(" ".join(c) if isinstance(c, list) else c for c in s.get("c", []))
                 yield z, f"{z} {pre}§{pi}.{si+1} zh", s.get("zh", "")
         for li, l in enumerate(it.lessons):
             yield z, f"{z} lesson {li+1}", f"{l.get('t', '')} {l.get('de', '')} {l.get('html', '')}"
             for q in l.get("quiz", []) or []:
-                yield z, f"{z} lesson {li+1} quiz {q.get('id')}", " ".join(q.get("opts", [])) + " " + q.get("why", "")
+                yield z, f"{z} lesson {li+1} quiz {q.get('id')}", " ".join(q.get("opts", [])) + " " + q.get("why", "") + " " + q.get("q", "")
         if it.kind == "book":
             for k, v in it.lex.items():
                 yield z, f"{z} lexicon {k}", " ".join(v)
@@ -387,6 +388,7 @@ def build_dict(lib):
 
 def chains(text):
     """tokenise like the browser does: hyphen/·-joined chains, tried whole first, then part by part"""
+    text = re.sub(r"<(\w+)[^>]*data-nolink[^>]*>.*?</\1>", " ", text, flags=re.S)
     text = re.sub(r"\[\[.*?\]\]|\{\{[^}]*\}\}|\{\w+\}|<[^>]+>|&\w+;", " ", text)
     for m in re.finditer(r"(-?)([A-Za-zÀ-ÖØ-öø-ÿẞſ]+(?:[-·][A-Za-zÀ-ÖØ-öø-ÿẞſ]+)*)(-?)", text.replace("ſ", "s")):
         yield m.group(1), m.group(2), m.group(3)
