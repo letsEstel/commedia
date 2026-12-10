@@ -42,7 +42,7 @@ dict(de="E{=而} quei{=他}, che{rel:=他} ben{=很好地} conobbe{=认出} le{=
      "de la regina de l'etterno pianto：永恒哭泣之国的女王的（侍女）。",
      "«Guarda», mi disse, «le feroci Erine：他对我说：看那些凶猛的厄里倪厄斯。"],
  mod="E lui, che riconobbe bene le ancelle della regina del pianto eterno, mi disse: «Guarda le feroci Erinni.",
- n=["conobbe：认出。meschine：侍女（来自阿拉伯语 miskīn）。",
+ n=["conobbe：认出。meschine：侍女（来自阿拉伯语 miskin）。",
     "regina：女王。",
     "Guarda：看。feroci：凶猛的。Erine = Erinni。"],
  c=[["冥后","永恒哭泣之国的女王：普洛塞庇娜（珀耳塞福涅），冥王的妻子。"],
