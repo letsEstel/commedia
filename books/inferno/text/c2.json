@@ -823,5 +823,591 @@
     "pg": "第 82–84 行"
    }
   ]
+ },
+ {
+  "h": "三位圣女",
+  "t": "Da che tu vuo' saver",
+  "k": "85",
+  "s": [
+   {
+    "de": "\"Da{=既然} che{cong:=（既然）} tu{=你} vuo{=想}' saver{=知道} cotanto{=这么} a{=向} dentro{=深处}, // dirotti{=我将告诉你} brievemente{=简短地}\", mi{=对我} rispuose{=她回答}, // \"perch{=为什么}' i{io:=我}' non{=不} temo{=怕} di{=（去）} venir{=来} qua{=这里} entro{=里面}.",
+    "zh": "“既然你想知道得这样深，我就简短地告诉你，”她回答我，“为什么我不怕来到这里面。",
+    "n": [
+     "原因从句：Da che tu vuo' saver cotanto a dentro（既然你想知道得这么深入）。",
+     "主句：dirotti brievemente（我简短地告诉你），中间插入 mi rispuose（她回答我）。",
+     "告诉什么？perch' i' non temo di venir qua entro（为什么我不怕来到这里面）。",
+     "换成今天的意大利语：\"Poiché vuoi sapere così a fondo, ti dirò brevemente\", mi rispose, \"perché non temo di venire qua dentro.",
+     "Da che = poiché（既然）。saver = sapere（知道），古体。",
+     "a dentro：向深处，深入地。brievemente = brevemente（简短地）。",
+     "temo di + 不定式：害怕做某事。qua entro = qua dentro（这里面）。"
+    ],
+    "c": [
+     [
+      "经院式的回答",
+      "贝雅特丽齐的回答像一段神学论证：先讲一般原则（什么才值得怕），再讲自己的情况（神让她不受伤害），最后讲事情的经过。"
+     ],
+     [
+      "简短",
+      "她说要简短，接下来却讲了三十多行。在但丁笔下，天上的人对地上的人从不吝惜言辞。"
+     ],
+     [
+      "里面",
+      "qua entro：地狱的“里面”。林勃是地狱的第一圈，贝雅特丽齐已经进到地狱里了。"
+     ]
+    ],
+    "pg": "第 85–87 行"
+   },
+   {
+    "de": "Temer{=害怕} si{=（人们）} dee{=应当} di{=对} sole{=仅仅} quelle{=那些} cose{=事物} // c{rel:=它们}'hanno{=有} potenza{=能力} di{=去} fare{=给} altrui{=别人} male{=伤害}; // de{=对} l{le:=那些}'altre{=其他的} no{=不（必）}, ché{=因为} non{=不} son{=是} paurose{=可怕的}.",
+    "zh": "人只应当害怕那些能够伤害别人的东西；其余的不必怕，因为它们并不可怕。",
+    "n": [
+     "一般原则：Temer si dee di sole quelle cose（人只应害怕那些事物）。",
+     "哪些事物？c'hanno potenza di fare altrui male（有能力伤害别人的）。",
+     "第 90 行：de l'altre no（其他的不必），ché non son paurose（因为它们不可怕）。",
+     "换成今天的意大利语：Si deve temere soltanto quelle cose che hanno il potere di fare del male agli altri; delle altre no, perché non fanno paura.",
+     "Temer si dee：无人称的 si，“人们应当害怕”。dee = deve，dovere 的古体。",
+     "sole：仅仅，这里是形容词，阴性复数，和 cose 一致。今天说 soltanto。",
+     "fare altrui male：伤害别人。altrui 不需要介词。",
+     "paurose：令人害怕的。今天的 pauroso 既可以是“可怕的”，也可以是“胆小的”。"
+    ],
+    "c": [
+     [
+      "亚里士多德",
+      "这是亚里士多德《尼各马可伦理学》第三卷论勇敢的观点：勇敢的人只害怕真正应当害怕的东西。托马斯·阿奎那沿用了这个说法。"
+     ],
+     [
+      "也是说给但丁听的",
+      "贝雅特丽齐在回答维吉尔，同时也在回答但丁：地狱里的东西伤不了有神护佑的人，所以不必怕。"
+     ],
+     [
+      "怕什么",
+      "维吉尔在第 48 行说怯懦是“看错了危险”。贝雅特丽齐在这里给出看对危险的标准。"
+     ]
+    ],
+    "pg": "第 88–90 行"
+   },
+   {
+    "de": "I{io:=我}' son{=被} fatta{=造成} da{=由} Dio{=神}, sua{=他的} mercé{=恩典}, tale{=这样}, // che{cong:=以至于} la{=那} vostra{=你们的} miseria{=悲惨} non{=不} mi{=我} tange{=触及}, // né{=也} fiamma{=火焰} d{=…的}'esto{=这} 'ncendio{=大火} non{=不} m{=我}'assale{=侵袭}.",
+    "zh": "承蒙上帝的恩典，我被造成这样：你们的悲惨触不到我，这场大火的火焰也侵袭不了我。",
+    "n": [
+     "I' son fatta da Dio … tale：我被上帝造成这样。sua mercé 是插入语。",
+     "che（以至于）la vostra miseria non mi tange（你们的悲惨触不到我）。",
+     "第 93 行：né fiamma d'esto 'ncendio non m'assale（这场大火的火焰也不侵袭我）。",
+     "换成今天的意大利语：Io sono fatta da Dio, per sua grazia, tale che la vostra miseria non mi tocca, né la fiamma di questo incendio mi assale.",
+     "son fatta：被动语态，fatta 是阴性，说话的是女性。",
+     "sua mercé：多亏他的恩典，插入语。mercé 今天仍可说 mercé a（多亏了）。",
+     "tange：tangere（触及），文雅词，来自拉丁语。",
+     "né … non：古意大利语里否定可以重复，意思仍是否定。'ncendio = incendio。"
+    ],
+    "c": [
+     [
+      "你们的",
+      "vostra miseria：贝雅特丽齐对维吉尔说“你们”，把他和林勃、和整个地狱的人放在一起。这个词让人感到她和维吉尔之间的距离。"
+     ],
+     [
+      "火",
+      "esto 'ncendio：地狱的火。有福的人不受地狱之苦，这是神学上的常识，也是贝雅特丽齐不怕的理由。"
+     ],
+     [
+      "被造",
+      "I' son fatta：她不怕，不是因为她勇敢，而是因为她被造成了这样。有福者的安全来自恩典，不来自自己。"
+     ]
+    ],
+    "pg": "第 91–93 行"
+   },
+   {
+    "de": "Donna{=一位女子} è{=有} gentil{=高贵的} nel{=在} ciel{=天上} che{rel:=她} si{=（自己）} compiange{=怜悯} // di{=对} questo{=这个} 'mpedimento{=阻碍} ov{=到那里}' io{=我} ti{=你} mando{=派}, // sì{=以至于} che{cong:=（以至于）} duro{=严厉的} giudicio{=判决} là{=那} sù{=上面} frange{=打破}.",
+    "zh": "天上有一位高贵的女子，她怜悯我派你去解决的这个阻碍，以至于打破了天上严厉的判决。",
+    "n": [
+     "Donna è gentil nel ciel：天上有一位高贵的女子。",
+     "che si compiange di questo 'mpedimento（她怜悯这个阻碍），ov' io ti mando（我派你去的地方）。",
+     "第 96 行：sì che duro giudicio là sù frange（以至于她打破了那上面的严厉判决）。",
+     "换成今天的意大利语：C'è nel cielo una donna gentile che prova compassione per questo impedimento verso cui ti mando, così che piega il duro giudizio lassù.",
+     "gentil = gentile，截尾。è 在这里是“有”：天上有一位女子。",
+     "si compiange di：怜悯、为……难过。'mpedimento = impedimento（阻碍）。",
+     "ov' = ove：到那里。mando：mandare（派）。",
+     "giudicio = giudizio（判决）。frange：frangere（打破、使屈服）。"
+    ],
+    "c": [
+     [
+      "圣母",
+      "这位不说出名字的女子是圣母马利亚。在地狱里，圣母和基督的名字都不被直接说出。"
+     ],
+     [
+      "打破判决",
+      "神的正义要求罪人承担后果，慈悲可以让这个判决让步。在中世纪的信仰里，圣母正是慈悲的代表。天堂篇的最后一歌以圣伯尔纳铎向圣母的祷告开始。"
+     ],
+     [
+      "高贵",
+      "gentil 在宫廷诗里指心灵的高贵。但丁年轻时那一派诗人（温柔新体）的核心主张是：爱只住在高贵的心里。"
+     ]
+    ],
+    "pg": "第 94–96 行"
+   },
+   {
+    "de": "Questa{=她} chiese{=召唤} Lucia{=露西亚} in{=用} suo{=她的} dimando{=请求} // e{=并} disse{=说}: — Or{=现在} ha{=有} bisogno{=需要} il{=那} tuo{=你的} fedele{=信徒} // di{=…} te{=你}, e{=而} io{=我} a{=给} te{=你} lo{pron:=他} raccomando{=托付} —.",
+    "zh": "她召来露西亚，对她提出请求说：‘你的信徒现在需要你，我把他托付给你。’",
+    "n": [
+     "Questa chiese Lucia in suo dimando：她（圣母）以请求召来露西亚。",
+     "e disse：并且说。破折号里是圣母的原话。",
+     "Or ha bisogno il tuo fedele di te（你的信徒现在需要你），e io a te lo raccomando（我把他托付给你）。",
+     "换成今天的意大利语：Questa chiamò Lucia con una sua richiesta e disse: — Ora il tuo fedele ha bisogno di te, e io te lo raccomando —.",
+     "chiese：chiedere（请求、召唤）的远过去时。dimando = domanda（请求），古体。",
+     "disse：dire 的远过去时，不规则。",
+     "aver bisogno di：需要。fedele：忠实的人、信徒。",
+     "a te lo raccomando：我把他托付给你。lo 是宾格代词“他”。"
+    ],
+    "c": [
+     [
+      "露西亚",
+      "叙拉古的圣露西亚，早期殉道者，眼睛的守护圣人。传统上认为但丁有眼疾，特别敬奉她，所以圣母说“你的信徒”。寓意上，她常被读作照亮人心的恩典。"
+     ],
+     [
+      "三层转述",
+      "这一段是维吉尔转述贝雅特丽齐，贝雅特丽齐转述圣母，圣母的话又用破折号标出。Petrocchi 用三种引号区分三层：« »、\" \"、— —。"
+     ],
+     [
+      "恩典的链条",
+      "圣母 → 露西亚 → 贝雅特丽齐 → 维吉尔 → 但丁。救助从天上最高处，一层层传到森林里的这个人。"
+     ]
+    ],
+    "pg": "第 97–99 行"
+   },
+   {
+    "de": "Lucia{=露西亚}, nimica{=敌人} di{=…的} ciascun{=每一个} crudele{=残忍的人}, // si{=（自己）} mosse{=动身}, e{=并} venne{=来到} al{=那} loco{=地方} dov{=在那里}' i{io:=我}' era{=在}, // che{rel:=那时} mi{=（自己）} sedea{=坐着} con{=和} l{la:=那}'antica{=古代的} Rachele{=拉结}.",
+    "zh": "露西亚，一切残忍之人的敌人，动身来到我所在的地方，那时我正和古代的拉结坐在一起。",
+    "n": [
+     "Lucia, nimica di ciascun crudele：露西亚，一切残忍者的敌人（同位语）。",
+     "si mosse, e venne al loco dov' i' era：她动身，来到我所在的地方。",
+     "第 102 行：che mi sedea con l'antica Rachele（那时我正和古代的拉结坐着）。",
+     "换成今天的意大利语：Lucia, nemica di ogni crudele, si mosse e venne nel luogo dove io ero, seduta accanto all'antica Rachele.",
+     "nimica = nemica（敌人），古体。crudele 在这里作名词：残忍的人。",
+     "si mosse：muoversi 的远过去时。dov' i' era = dove io ero。",
+     "mi sedea = sedevo：古代常用反身形式 sedersi，sedea 是省掉 -v- 的未完成过去时。",
+     "Rachele：拉结，《创世记》中雅各的妻子。"
+    ],
+    "c": [
+     [
+      "拉结",
+      "在中世纪的解经传统里，拉结代表默观的生活，她的姐姐利亚代表行动的生活。贝雅特丽齐坐在拉结旁边。天堂篇第 32 歌描写天上玫瑰中的座次时，她们仍然坐在一起。"
+     ],
+     [
+      "残忍的敌人",
+      "露西亚是慈悲的，所以是一切残忍的敌人。她一听说，就动身了。"
+     ],
+     [
+      "座位",
+      "天上的灵魂各有座位。贝雅特丽齐下来的，是她在最高天的座位（第 112 行的 scanno）。"
+     ]
+    ],
+    "pg": "第 100–102 行"
+   },
+   {
+    "de": "Disse{=她说}: — Beatrice{=贝雅特丽齐}, loda{=赞美} di{=…的} Dio{=神} vera{=真正的}, // ché{=为何} non{=不} soccorri{=救助} quei{=那人} che{rel:=他} t{=你}'amò{=爱} tanto{=那样深}, // ch{rel:=他}'uscì{=走出} per{=为了} te{=你} de{=从} la{=那} volgare{=平庸的} schiera{=人群}?",
+    "zh": "她说：‘贝雅特丽齐，你是上帝真正的赞美，你为什么不去救那个深爱你的人？他为了你，走出了平庸的人群。",
+    "n": [
+     "Disse：她说。呼语：Beatrice, loda di Dio vera（贝雅特丽齐，上帝真正的赞美）。",
+     "问句：ché non soccorri quei（你为什么不救那个人），che t'amò tanto（他那样深爱你）。",
+     "第 105 行再修饰 quei：ch'uscì per te de la volgare schiera（他为了你走出了平庸的人群）。",
+     "换成今天的意大利语：Disse: — Beatrice, vera lode di Dio, perché non soccorri colui che ti amò tanto, che per te uscì dalla schiera comune?",
+     "loda = lode（赞美），古体。",
+     "ché：这里是疑问的“为什么”，= perché。",
+     "soccorri：soccorrere（救助）的现在时第二人称。t'amò = ti amò，amare 的远过去时。",
+     "uscì：uscire 的远过去时第三人称，-ire 动词词尾 -ì。schiera：人群、队伍。"
+    ],
+    "c": [
+     [
+      "上帝真正的赞美",
+      "贝雅特丽齐的存在本身就在赞美上帝。在《新生》里，但丁说她是一个降到人间来显示奇迹的人。"
+     ],
+     [
+      "走出平庸的人群",
+      "因为爱贝雅特丽齐，但丁写出了超群的诗，成了诗人。爱让人上升，这是但丁一生的信念。"
+     ],
+     [
+      "volgare",
+      "volgare 是“平庸的、普通的”，同一个词也指“俗语”，就是但丁写诗用的意大利语。也许有一层双关。"
+     ]
+    ],
+    "pg": "第 103–105 行"
+   },
+   {
+    "de": "Non{=不} odi{=听见} tu{=你} la{=那} pieta{=焦苦} del{=…的} suo{=他的} pianto{=哭声}, // non{=不} vedi{=看见} tu{=你} la{=那} morte{=死亡} che{rel:=它} 'l{pron:=他} combatte{=攻击} // su{=在…上} la{=那} fiumana{=洪流} ove{=那里} 'l{il:=那} mar{=海} non{=不} ha{=有} vanto{=胜过它的本事}? —.",
+    "zh": "你听不见他哭声里的焦苦吗？你看不见死亡在那洪流上攻击他吗？那洪流，连大海都比不上。’",
+    "n": [
+     "两个反问：Non odi tu …?（你听不见……吗？）non vedi tu …?（你看不见……吗？）",
+     "第一个的宾语：la pieta del suo pianto（他哭声里的焦苦）。",
+     "第二个的宾语：la morte che 'l combatte（攻击他的死亡），在哪里？su la fiumana ove 'l mar non ha vanto（在大海也胜不过的洪流上）。",
+     "换成今天的意大利语：Non senti l'angoscia del suo pianto, non vedi la morte che lo assale sulla fiumana su cui il mare non può vantarsi? —.",
+     "odi：udire（听）的现在时第二人称。",
+     "pieta：和第一歌第 21 行同一个古词形，焦苦、痛苦。pianto：哭泣。",
+     "'l combatte = lo combatte：攻击他。'l 是宾格代词。",
+     "fiumana：洪流、大河。'l mar non ha vanto：大海无法夸口胜过它。"
+    ],
+    "c": [
+     [
+      "洪流",
+      "罪的洪流，比海还凶险。这呼应第一歌第 22–24 行的明喻：但丁像一个从大海里逃上岸的人。"
+     ],
+     [
+      "急促的反问",
+      "露西亚的话很急：你听不见吗？你看不见吗？天上的人也有急切。"
+     ],
+     [
+      "哭声",
+      "第一歌里但丁没有写自己哭。这里通过露西亚的话，读者才知道他在森林里哭过。"
+     ]
+    ],
+    "pg": "第 106–108 行"
+   },
+   {
+    "de": "Al{=在} mondo{=世上} non{=不} fur{=有过} mai{=从来} persone{=人} ratte{=迅速的} // a{=去} far{=谋求} lor{=他们的} pro{=利益} o{=或} a{=去} fuggir{=逃避} lor{=他们的} danno{=损害}, // com{=像}' io{=我}, dopo{=在…之后} cotai{=这样的} parole{=话} fatte{=说完},",
+    "zh": "世上从来没有人谋求利益、逃避损害，能像我听完这番话后那样迅速，",
+    "n": [
+     "Al mondo non fur mai persone ratte：世上从来没有过那么迅速的人。",
+     "在什么事上迅速？a far lor pro o a fuggir lor danno（谋求利益或逃避损害）。",
+     "第 111 行比较：com' io（像我一样），dopo cotai parole fatte（在这些话说完之后）。",
+     "换成今天的意大利语：Al mondo non ci furono mai persone così rapide a fare il loro vantaggio o a fuggire il loro danno, come io, dopo che furono dette tali parole,",
+     "fur = furono。ratte：迅速的，古词。",
+     "far lor pro：谋求自己的利益。pro：利益、好处。lor = loro。",
+     "cotai = tali（这样的）。dopo cotai parole fatte：这些话说完之后，过去分词的独立结构。"
+    ],
+    "c": [
+     [
+      "速度",
+      "贝雅特丽齐用最世俗的例子说最神圣的事：人追逐利益、躲避损失有多快，她赶来救人就有多快。"
+     ],
+     [
+      "独立分词结构",
+      "dopo cotai parole fatte：名词加上过去分词，单独成为一个时间状语，“这些话说完之后”。这是从拉丁语继承来的句法。"
+     ],
+     [
+      "爱的急切",
+      "第 65 行她怕“起身太晚”，这里她说自己比任何人都快。"
+     ]
+    ],
+    "pg": "第 109–111 行"
+   },
+   {
+    "de": "venni{=我下来} qua{=这} giù{=下面} del{=从} mio{=我的} beato{=有福的} scanno{=座位}, // fidandomi{=信赖} del{=…} tuo{=你的} parlare{=言辞} onesto{=高贵的}, // ch{rel:=它}'onora{=使…荣耀} te{=你} e{=和} quei{=那些人} ch{rel:=他们}'udito{=听过} l{pron:=它}'hanno{=已}\".",
+    "zh": "我从我有福的座位上下到这里，信赖你高贵的言辞：它给你荣耀，也给所有听过它的人荣耀。”",
+    "n": [
+     "接上一节：com' io … venni qua giù del mio beato scanno（像我从有福的座位上下到这里一样）。",
+     "fidandomi del tuo parlare onesto：信赖你高贵的言辞（动名词短语）。",
+     "第 114 行修饰 parlare：ch'onora te e quei ch'udito l'hanno（它使你和听过它的人都得到荣耀）。",
+     "换成今天的意大利语：venni quaggiù dal mio seggio beato, fidandomi del tuo parlare onesto, che onora te e coloro che l'hanno udito\".",
+     "qua giù = quaggiù（这下面）。scanno：座位、长凳。",
+     "fidandomi：fidarsi（信赖）的动名词 + mi。fidarsi di：信赖……。",
+     "parlare：不定式作名词，“言辞”。onesto：古义是高贵、体面，今天是“诚实”。",
+     "ch'udito l'hanno = che l'hanno udito：近过去时，分词提到了前面。"
+    ],
+    "c": [
+     [
+      "诗的力量",
+      "贝雅特丽齐信任的，是维吉尔的诗。在但丁的世界里，诗不只是美，它能救人。"
+     ],
+     [
+      "onesto",
+      "古义是高贵、体面、合乎礼的。今天的 onesto 是“诚实”。"
+     ],
+     [
+      "听过的人",
+      "quei ch'udito l'hanno：读过维吉尔的人也因此得到荣耀，这里面当然包括但丁。"
+     ]
+    ],
+    "pg": "第 112–114 行"
+   },
+   {
+    "de": "Poscia{=之后} che{cong:=（之后）} m{=对我}'ebbe{=已} ragionato{=说完} questo{=这些}, // li{=那} occhi{=眼睛} lucenti{=明亮的} lagrimando{=流着泪} volse{=转开}, // per{=因此} che{cong:=（因此）} mi{=使我} fece{=使} del{=对于} venir{=来} più{=更} presto{=迅速}.",
+    "zh": "她对我说完这些，就流着泪转过那双明亮的眼睛，这让我来得更快了。",
+    "n": [
+     "时间从句：Poscia che m'ebbe ragionato questo（她对我说完这些之后）。",
+     "主句：li occhi lucenti lagrimando volse（她流着泪转开明亮的眼睛）。",
+     "第 117 行：per che mi fece del venir più presto（因此使我来得更快）。",
+     "换成今天的意大利语：Dopo che mi ebbe detto questo, volse piangendo gli occhi lucenti, e così mi rese più sollecito a venire.",
+     "Poscia che = dopo che（在……之后）。m'ebbe ragionato：先过去时，她对我说完。ragionare：说、讲。",
+     "lagrimando：lagrimare（流泪）的动名词，“流着泪”。",
+     "volse：volgere（转）的远过去时。",
+     "per che = perciò。mi fece … più presto：使我更快。presto：迅速的。"
+    ],
+    "c": [
+     [
+      "天上的眼泪",
+      "有福的人本不该流泪，天堂里没有悲伤。贝雅特丽齐的眼泪是为但丁流的，是爱。"
+     ],
+     [
+      "转开眼睛",
+      "她为什么转开眼睛？一说是转向天上，一说是为了不让维吉尔看见她哭。诗里没有说。"
+     ],
+     [
+      "比命令更有力",
+      "维吉尔说，这眼泪让他来得更快。命令让人服从，眼泪让人急着去做。"
+     ]
+    ],
+    "pg": "第 115–117 行"
+   },
+   {
+    "de": "E{=于是} venni{=我来} a{=到} te{=你} così{=就这样} com{=照}' ella{=她} volse{volle:=想要}: // d{=从}'inanzi{=面前} a{=…} quella{=那只} fiera{=野兽} ti{=你} levai{=救走} // che{rel:=它} del{=…的} bel{=美丽的} monte{=山} il{=那} corto{=近的} andar{=路} ti{=你} tolse{=夺走}.",
+    "zh": "于是我照她的意愿来到你这里，把你从那只野兽面前救走；是它夺走了你登上美丽山峰的近路。",
+    "n": [
+     "E venni a te（于是我来到你这里）così com' ella volse（照她所愿）。",
+     "d'inanzi a quella fiera ti levai：我把你从那只野兽面前救走。",
+     "第 120 行修饰 fiera：che del bel monte il corto andar ti tolse（它夺走了你登上美丽山峰的近路）。",
+     "换成今天的意大利语：E venni da te così come ella volle: ti tolsi da davanti a quella fiera che ti impedì la via breve verso il bel monte.",
+     "volse：这里是 volere（想要）的古体远过去时，= volle。和第 116 行“转”的 volse 同形。",
+     "d'inanzi a = dinanzi a（在……面前）。levai：levare（拿起、救走）的远过去时。",
+     "il corto andar：近路，不定式 andar 作名词。",
+     "tolse：togliere（夺走）的远过去时，不规则。"
+    ],
+    "c": [
+     [
+      "两个 volse",
+      "第 116 行的 volse 是“转”（volgere），第 118 行的 volse 是“想要”（volere 的古体），两个同形的词在韵脚上押韵。又是一处同音韵。"
+     ],
+     [
+      "近路",
+      "直接登山是近路。母狼夺走了近路，但丁只能走远路：穿过地狱。"
+     ],
+     [
+      "故事讲完",
+      "维吉尔的转述到这里结束。从第 52 行起，他讲了将近七十行。"
+     ]
+    ],
+    "pg": "第 118–120 行"
+   },
+   {
+    "de": "Dunque{=那么}: che{=怎么} è{=回事}? perché{=为什么}, perché{=为什么} restai{=你停下}, // perché{=为什么} tanta{=那么多的} viltà{=怯懦} nel{=在} core{=心里} allette{=你容留}, // perché{=为什么} ardire{=勇气} e{=和} franchezza{=果敢} non{=不} hai{=你有},",
+    "zh": "那么，这是怎么了？为什么，为什么你停下来？为什么让那么多怯懦住在心里？为什么你没有勇气和果敢，",
+    "n": [
+     "Dunque: che è?（那么，怎么回事？）",
+     "接着是四个 perché：perché restai（为什么停下），perché tanta viltà nel core allette（为什么在心里容留那么多怯懦）。",
+     "第三个：perché ardire e franchezza non hai（为什么没有勇气和果敢）。原因在下一节。",
+     "换成今天的意大利语：Dunque, che cosa c'è? Perché, perché ti fermi, perché accogli tanta viltà nel cuore, perché non hai ardire e franchezza,",
+     "restai：这里是 re- + stai，“你停住”，现在时第二人称，不是远过去时的“我停下”。",
+     "allette：allettare（容留、招引）的现在时第二人称，古体。core = cuore。",
+     "ardire：勇气，不定式作名词。franchezza：果敢、坦然。hai：avere 的现在时第二人称。"
+    ],
+    "c": [
+     [
+      "四个为什么",
+      "维吉尔的语气从讲故事变成了责问。perché 一连四次，一次比一次逼近。"
+     ],
+     [
+      "restai",
+      "这个词容易看错：它不是“我停下了”，而是“你停住”。上下文是对“你”说的。"
+     ],
+     [
+      "勇气和果敢",
+      "ardire e franchezza：和第 45 行的 viltade（怯懦）正相反。几行之后，但丁会用 ardire 和 franca 来描写自己。"
+     ]
+    ],
+    "pg": "第 121–123 行"
+   },
+   {
+    "de": "poscia{=既然} che{cong:=（既然）} tai{=这样的} tre{=三位} donne{=女子} benedette{=蒙福的} // curan{=关心} di{=…} te{=你} ne{in:=在} la{=那} corte{=宫廷} del{=…的} cielo{=天}, // e{=而且} 'l{il:=那} mio{=我的} parlar{=话} tanto{=那么多} ben{=好处} ti{=给你} promette{=许诺}?».",
+    "zh": "既然有三位这样蒙福的女子在天庭里关心你，而且我的话向你许诺了那么多好处？”",
+    "n": [
+     "原因：poscia che tai tre donne benedette curan di te（既然三位这样蒙福的女子关心你）。",
+     "在哪里？ne la corte del cielo（在天上的宫廷里）。",
+     "第二个原因：e 'l mio parlar tanto ben ti promette（我的话向你许诺那么多好处）。",
+     "换成今天的意大利语：dal momento che tre donne così benedette si curano di te nella corte del cielo, e le mie parole ti promettono tanto bene?».",
+     "poscia che：这里是“既然”。tai = tali（这样的）。",
+     "curan = curano：curare di（关心、照顾）。",
+     "corte：宫廷。parlar：言辞，不定式作名词。promette：promettere（许诺）。"
+    ],
+    "c": [
+     [
+      "三位女子",
+      "圣母、露西亚、贝雅特丽齐。三是全诗的数字：三只野兽、三部篇、三韵句。"
+     ],
+     [
+      "天上的宫廷",
+      "天堂被说成一座宫廷。宫廷爱情的语言贯穿了整个第二歌。"
+     ],
+     [
+      "两个理由",
+      "有天意，有向导。维吉尔的论证到这里收尾，但丁没有理由再怕。"
+     ]
+    ],
+    "pg": "第 124–126 行"
+   }
+  ]
+ },
+ {
+  "h": "重新上路",
+  "t": "Quali fioretti",
+  "k": "127",
+  "s": [
+   {
+    "de": "Quali{=正如} fioretti{=小花} dal{=因} notturno{=夜里的} gelo{=寒霜} // chinati{=低垂} e{=和} chiusi{=闭合}, poi{=之后} che{cong:=（之后）} 'l{il:=那} sol{=太阳} li{acc:=它们} 'mbianca{=照亮}, // si{=（自己）} drizzan{=挺立} tutti{=全都} aperti{=张开} in{=在} loro{=它们的} stelo{=茎上},",
+    "zh": "就像小花被夜里的寒霜冻得低垂、闭合，等太阳把它们照亮，就全都张开，在茎上挺立起来，",
+    "n": [
+     "Quali fioretti：正如小花。下一节的 tal 回到正题。",
+     "fioretti 的状态：dal notturno gelo chinati e chiusi（因夜里的寒霜低垂、闭合）。",
+     "poi che 'l sol li 'mbianca（太阳照亮它们之后），si drizzan tutti aperti in loro stelo（它们全都张开，在茎上挺立）。",
+     "换成今天的意大利语：Come i fiorellini, piegati e chiusi dal gelo notturno, quando il sole li illumina si drizzano tutti aperti sul loro stelo,",
+     "fioretti：fiore（花）加上小称词尾 -etto，小花。",
+     "chinati e chiusi：两个过去分词，低垂的、闭合的。dal：因为（表示原因）。",
+     "li 'mbianca：照白它们。li 是宾格代词“它们”，'mbianca = imbianca。",
+     "si drizzan = si drizzano：drizzarsi（挺立）。stelo：花茎。"
+    ],
+    "c": [
+     [
+      "全诗最美的明喻之一",
+      "寒夜里低垂的小花，在晨光中重新挺立。寒夜是怯懦，阳光是维吉尔的话和天上的恩典。"
+     ],
+     [
+      "第一歌的阳光",
+      "这呼应第一歌第 16–18 行：太阳照上山肩，给了但丁第一次希望。"
+     ],
+     [
+      "时间",
+      "第二歌发生在黄昏，这个明喻却用早晨。它说的是心里的天亮。"
+     ]
+    ],
+    "pg": "第 127–129 行"
+   },
+   {
+    "de": "tal{=这样} mi{=（自己）} fec{=成了}' io{=我} di{=从} mia{=我的} virtude{=力量} stanca{=疲乏的}, // e{=并且} tanto{=那么多} buono{=美好的} ardire{=勇气} al{=到} cor{=心} mi{=我} corse{=涌来}, // ch{cong:=以至于}'i{io:=我}' cominciai{=开口说} come{=像} persona{=人} franca{=果敢的}:",
+    "zh": "我那疲乏的力量也像这样重新挺立；那么多美好的勇气涌上心头，我像一个果敢的人那样开口说：",
+    "n": [
+     "tal 回应 quali：tal mi fec' io di mia virtude stanca（我从疲乏的力量中也成了这样）。",
+     "e tanto buono ardire al cor mi corse（那么多美好的勇气涌到我心里）。",
+     "第 132 行是结果：ch'i' cominciai come persona franca（以至于我像一个果敢的人那样开口）。",
+     "换成今天的意大利语：così feci io con la mia forza stanca, e tanto buon coraggio mi corse al cuore, che cominciai come una persona sicura:",
+     "tal mi fec' io：我也成了这样，和第 40 行的句式相同。",
+     "virtude = virtù（力量），古体。stanca：疲乏的，阴性。",
+     "corse：correre（跑、涌）的远过去时，不规则。",
+     "franca：果敢的、自由的，阴性，和 persona 一致。"
+    ],
+    "c": [
+     [
+      "对称",
+      "第 40 行 tal mi fec' ïo 写的是退缩，这里 tal mi fec' io 写的是振作。同一个句式，方向相反，第二歌就是在这两句之间完成的。"
+     ],
+     [
+      "勇气",
+      "ardire：维吉尔刚问“为什么你没有勇气”，答案就在这里出现了。"
+     ],
+     [
+      "果敢",
+      "franca 和第 123 行的 franchezza 同源。维吉尔要的东西，但丁一下子都有了。"
+     ]
+    ],
+    "pg": "第 130–132 行"
+   },
+   {
+    "de": "«Oh{=啊} pietosa{=慈悲的} colei{=那位} che{rel:=她} mi{=我} soccorse{=救助}! // e{=还有} te{=你} cortese{=高贵的} ch{rel:=你}'ubidisti{=服从了} tosto{=立刻} // a{=对} le{=那些} vere{=真诚的} parole{=话} che{rel:=它们} ti{=对你} porse{=说出}!",
+    "zh": "“啊，救助我的她多么慈悲！还有你，多么高贵，立刻听从了她对你说的真话！",
+    "n": [
+     "第一声感叹：Oh pietosa colei che mi soccorse（啊，救助我的她多么慈悲）。",
+     "第二声感叹：e te cortese（还有你，高贵的人），ch'ubidisti tosto（你立刻服从了）。",
+     "服从了什么？a le vere parole che ti porse（她对你说的真话）。",
+     "换成今天的意大利语：«Oh pietosa colei che mi soccorse! E tu, cortese, che obbedisti subito alle parole vere che ti rivolse!",
+     "pietosa：慈悲的、怜悯的。colei：那位（女子），阴性的 colui。",
+     "soccorse：soccorrere（救助）的远过去时。",
+     "te cortese：感叹时用重读形式 te。ubidisti：obbedire 的远过去时第二人称，-isti。tosto：立刻。",
+     "porse：porgere（递、说出）的远过去时。"
+    ],
+    "c": [
+     [
+      "先她后你",
+      "但丁先感谢贝雅特丽齐，再感谢维吉尔。顺序就是恩典来的顺序。"
+     ],
+     [
+      "pietosa",
+      "慈悲。第 5 行但丁准备承受的是 pietate（他对受苦者的怜悯），这里他感谢的是贝雅特丽齐对他的怜悯。"
+     ],
+     [
+      "porse",
+      "第一歌第 52 行，母狼 porse（带来）沉重的恐惧；这里，贝雅特丽齐 porse（递出）真言。同一个动词，送来的东西正相反。"
+     ]
+    ],
+    "pg": "第 133–135 行"
+   },
+   {
+    "de": "Tu{=你} m{=我}'hai{=已} con{=用} disiderio{=渴望} il{=那} cor{=心} disposto{=准备好} // sì{=如此} al{=对于} venir{=前往} con{=用} le{=那些} parole{=话} tue{=你的}, // ch{cong:=以至于}'i{io:=我}' son{=已} tornato{=回到} nel{=到} primo{=最初的} proposto{=决心}.",
+    "zh": "你用你的话让我心里充满渴望，准备好前往，我又回到了最初的决心。",
+    "n": [
+     "Tu m'hai … il cor disposto：你已经让我的心准备好了。中间插进 con disiderio（用渴望）。",
+     "sì al venir con le parole tue：用你的话，让我如此准备好前往。",
+     "第 138 行是结果：ch'i' son tornato nel primo proposto（以至于我回到了最初的决心）。",
+     "换成今天的意大利语：Tu mi hai disposto il cuore con desiderio ad andare, con le tue parole, così che sono tornato al mio primo proposito.",
+     "m'hai … disposto：近过去时，avere + 过去分词，中间插进了别的成分。",
+     "disiderio = desiderio（渴望），古体。",
+     "son tornato：tornare 用 essere 作助动词。",
+     "proposto = proposito（决心、打算）。"
+    ],
+    "c": [
+     [
+      "回到原点",
+      "第一歌结尾的决心，经过一整歌的动摇，回来了。这就是第二歌的全部弧线：决心、怀疑、故事、决心。"
+     ],
+     [
+      "现在",
+      "近过去时 m'hai disposto、son tornato：但丁说的是此刻，我已经回来了。"
+     ],
+     [
+      "渴望",
+      "disiderio 取代了恐惧。在但丁那里，人往前走，靠的是渴望。"
+     ]
+    ],
+    "pg": "第 136–138 行"
+   },
+   {
+    "de": "Or{=现在} va{=走吧}, ch{cong:=因为}'un{=一个} sol{=唯一的} volere{=意志} è{=是} d{=…的}'ambedue{=我们两个}: // tu{=你（是）} duca{=领路人}, tu{=你（是）} segnore{=主人} e{=和} tu{=你（是）} maestro{=老师}». // Così{=这样} li{pron:=对他} dissi{=我说}; e{=而} poi{=当} che{cong:=（当）} mosso{=动身} fue{=他已},",
+    "zh": "现在走吧，因为我们两个只有一个意志：你是领路人，你是主人，你是老师。”我这样对他说；他动身之后，",
+    "n": [
+     "Or va：现在走吧。ch'un sol volere è d'ambedue：因为我们两个只有一个意志。",
+     "第 140 行：三个并列的称号，tu duca, tu segnore e tu maestro。",
+     "叙述：Così li dissi（我这样对他说）；e poi che mosso fue（他动身之后），主句在最后一行。",
+     "换成今天的意大利语：Ora va', perché una sola volontà è di entrambi: tu guida, tu signore e tu maestro». Così gli dissi; e dopo che si fu mosso,",
+     "va：andare 的命令式第二人称单数。",
+     "un sol volere：唯一的意志。volere 作名词。ambedue = entrambi（两个都）。",
+     "duca：领路人（来自拉丁语 dux）。segnore = signore。",
+     "li dissi = gli dissi：我对他说。fue = fu，古体，押韵用。"
+    ],
+    "c": [
+     [
+      "三个称号",
+      "领路人、主人、老师：此后全诗里，但丁就这样称呼维吉尔，最常用的是 duca 和 maestro。"
+     ],
+     [
+      "一个意志",
+      "向导和被引导者的意志合而为一。但丁不再犹豫，也不再是被拉着走。"
+     ],
+     [
+      "fue",
+      "fu 加上 -e，为了和 ambedue 押韵。中世纪诗里常这样给单音节词加一个元音。"
+     ]
+    ],
+    "pg": "第 139–141 行"
+   },
+   {
+    "de": "intrai{=我进入} per{=沿着} lo{=那条} cammino{=路} alto{=艰深的} e{=和} silvestro{=荒僻的}.",
+    "zh": "我走上了那条艰深而荒僻的路。",
+    "n": [
+     "主句：intrai per lo cammino（我走上那条路），alto e silvestro 修饰 cammino。",
+     "换成今天的意大利语：entrai per il cammino profondo e selvaggio.",
+     "intrai = entrai，和第一歌第 10 行的 v'intrai 同一个古体形式。",
+     "alto：高的，也可以是深的、艰险的。silvestro：林野的、荒僻的。"
+    ],
+    "c": [
+     [
+      "以动作收尾",
+      "和第一歌一样，第二歌以一个动作结束：他走进去了。"
+     ],
+     [
+      "alto",
+      "alto 既是“高”，也是“深”。这条路其实是往下走的，一直到地心。"
+     ],
+     [
+      "silvestro",
+      "silvestro 和 selva（森林）同源。第一歌但丁不知不觉走进了森林，第二歌结尾他有意识地走进一条“林野般的”路。这一次是自己选的。"
+     ]
+    ],
+    "pg": "第 142 行"
+   }
+  ]
  }
 ]
