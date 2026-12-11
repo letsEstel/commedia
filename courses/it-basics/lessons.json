@@ -8214,5 +8214,1049 @@
     "ans": 2
    }
   ]
+ },
+ {
+  "id": "t95",
+  "t": "第三歌第 1–3 行：经由我",
+  "de": "Per me si va ne la città dolente",
+  "min": 45,
+  "html": "<p>[[‘Per{=经过} me{=我} si{=（人们）} va{=走} ne{in:=进入} la{=那} città{=城} dolente{=痛苦的},]]</p><p>[[per{=经过} me{=我} si{=（人们）} va{=走} ne{in:=进入} l{lo:=那}'etterno{=永恒的} dolore{=痛苦},]]</p><p>[[per{=经过} me{=我} si{=（人们）} va{=走} tra{=到…中间} la{=那} perduta{=沉沦的} gente{=人群}.]]</p><p>“经过我，走进痛苦之城；经过我，走进永恒的痛苦；经过我，走到沉沦的人群中间。</p>\n<p>地狱之门上的铭文，全诗最有名的九行。说话的是门本身。学无人称 si va、排比、和 per me。</p>\n<h4>一、per me：经由我</h4>\n<p>Per me si va ne la città dolente：经由我，进入痛苦之城。per me：经过我、通过我。说话的“我”是门。</p>\n{{quiz:s1}}\n<h4>二、si va：无人称</h4>\n<p>si va：人们走、有人走。无人称 si + 第三人称单数动词，不说是谁（第 42 课的 si vegna）。铭文不对任何具体的人说话，对所有人说。</p>\n<h4>三、三次排比</h4>\n<p>三行都以 Per me si va 开头：città dolente（痛苦之城）、etterno dolore（永恒的痛苦）、perduta gente（沉沦的人群）。从地点，到感受，到人。</p>\n<ul><li>dolente：痛苦的（第 39 课的 dolenti）。</li><li>etterno：永恒的（第 38 课）。</li><li>perduta：失落的，perdere 的分词。</li></ul>\n{{quiz:s2}}\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍，连上第三歌前面学过的诗行。</p><p>读一读：去《地狱篇》第三歌，读第 1–3 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "w1r",
+    "sec": "s1",
+    "q": "说“我”的是谁？",
+    "de": "<<Per me>> si va",
+    "opts": [
+     "维吉尔",
+     "地狱之门",
+     "但丁"
+    ],
+    "why": "铭文刻在门上。",
+    "ans": 1
+   },
+   {
+    "id": "w2r",
+    "sec": "s1",
+    "q": "per me 是什么意思？",
+    "de": "<<Per me>>",
+    "opts": [
+     "经由我",
+     "为了我",
+     "对我来说"
+    ],
+    "why": "通过这扇门。",
+    "ans": 0
+   },
+   {
+    "id": "w3r",
+    "sec": "s2",
+    "q": "si va 是什么结构？",
+    "de": "Per me <<si va>>",
+    "opts": [
+     "反身：自己走",
+     "被动",
+     "无人称：人们走"
+    ],
+    "why": "不指定谁。",
+    "ans": 2
+   },
+   {
+    "id": "w4r",
+    "sec": "s2",
+    "q": "perduta 是什么形式？",
+    "de": "la <<perduta>> gente",
+    "opts": [
+     "动词现在时",
+     "过去分词作形容词",
+     "名词"
+    ],
+    "why": "perdere 的分词。",
+    "ans": 1
+   },
+   {
+    "id": "w5r",
+    "sec": "s3",
+    "q": "三行的共同开头是？",
+    "de": "Per me si va",
+    "opts": [
+     "Per me si va",
+     "Lasciate",
+     "Giustizia"
+    ],
+    "why": "排比。",
+    "ans": 0
+   },
+   {
+    "id": "w6r",
+    "sec": "s3",
+    "q": "città dolente 指什么？",
+    "de": "la <<città dolente>>",
+    "opts": [
+     "佛罗伦萨",
+     "罗马",
+     "地狱"
+    ],
+    "why": "痛苦之城。",
+    "ans": 2
+   }
+  ]
+ },
+ {
+  "id": "t96",
+  "t": "第三歌第 4–6 行：神圣的权能、至高的智慧、原初的爱",
+  "de": "Giustizia mosse il mio alto fattore",
+  "min": 40,
+  "html": "<p>[[Giustizia{=正义} mosse{=推动} il{=那} mio{=我的} alto{=崇高的} fattore{=造物主};]]</p><p>[[fecemi{=造了我} la{=那} divina{=神圣的} podestate{=权能},]]</p><p>[[la{=那} somma{=至高的} sapïenza{=智慧} e{=和} 'l{il:=那} primo{=最初的} amore{=爱}.]]</p><p>正义推动了我崇高的造物主；造我的，是神圣的权能、至高的智慧和最初的爱。</p>\n<p>学 fecemi、podestate、和三位一体。</p>\n<h4>一、Giustizia mosse il mio alto fattore</h4>\n<p>Giustizia mosse il mio alto fattore：正义推动了我崇高的创造者。又是 mosse（第 14、70 课）：推动创造的是正义。fattore：造物者（第 34 歌也有 contra 'l suo fattore）。</p>\n{{quiz:s1}}\n<h4>二、fecemi</h4>\n<p>fecemi la divina podestate：神圣的权能造了我。fecemi = mi fece，远过去时贴 mi（第 23 课的 rispuosemi）。podestate = podestà，权能。</p>\n<h4>三、la somma sapïenza e 'l primo amore</h4>\n<p>la somma sapïenza e 'l primo amore：至高的智慧和原初的爱。权能、智慧、爱：圣父、圣子、圣灵。地狱也是爱造的：这是全诗最难也最深的一句。</p>\n<p>somma：至高的。sapïenza：分音符（第 35 课）。</p>\n{{quiz:s2}}\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍，连上第三歌前面学过的诗行。</p><p>读一读：去《地狱篇》第三歌，读第 4–6 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "x1r",
+    "sec": "s1",
+    "q": "fattore 指谁？",
+    "de": "il mio alto <<fattore>>",
+    "opts": [
+     "农夫",
+     "上帝（创造者）",
+     "因素"
+    ],
+    "why": "造物者。",
+    "ans": 1
+   },
+   {
+    "id": "x2r",
+    "sec": "s1",
+    "q": "推动创造的是什么？",
+    "de": "<<Giustizia>> mosse",
+    "opts": [
+     "正义",
+     "愤怒",
+     "爱"
+    ],
+    "why": "第 4 行。",
+    "ans": 0
+   },
+   {
+    "id": "x3r",
+    "sec": "s2",
+    "q": "fecemi 拆开是？",
+    "de": "<<fecemi>>",
+    "opts": [
+     "mi fa",
+     "fare + mi",
+     "mi fece"
+    ],
+    "why": "远过去时贴 mi。",
+    "ans": 2
+   },
+   {
+    "id": "x4r",
+    "sec": "s2",
+    "q": "podestate 今天怎么写？",
+    "de": "la divina <<podestate>>",
+    "opts": [
+     "potenza",
+     "podestà",
+     "podere"
+    ],
+    "why": "权能。",
+    "ans": 1
+   },
+   {
+    "id": "x5r",
+    "sec": "s3",
+    "q": "三个词对应什么？",
+    "de": "podestate … sapïenza … amore",
+    "opts": [
+     "三位一体",
+     "三只野兽",
+     "三位女士"
+    ],
+    "why": "圣父、圣子、圣灵。",
+    "ans": 0
+   },
+   {
+    "id": "x6r",
+    "sec": "s3",
+    "q": "somma 是什么意思？",
+    "de": "la <<somma>> sapïenza",
+    "opts": [
+     "总和",
+     "加法",
+     "至高的"
+    ],
+    "why": "最高的。",
+    "ans": 2
+   }
+  ]
+ },
+ {
+  "id": "t97",
+  "t": "第三歌第 7–9 行：放弃一切希望",
+  "de": "Lasciate ogne speranza, voi ch'intrate",
+  "min": 45,
+  "html": "<p>[[Dinanzi{=在…之前} a{=…} me{=我} non{=不} fuor{=有} cose{=事物} create{=被造的}]]</p><p>[[se{=除了} non{=（除了）} etterne{=永恒的}, e{=而} io{=我} etterno{=永恒地} duro{=存在}.]]</p><p>[[Lasciate{=放弃} ogne{=一切} speranza{=希望}, voi{=你们} ch{rel:=你们}'intrate{=进来的}’.]]</p><p>在我之前没有被造之物，只有永恒之物，而我也永恒长存。进来的人，放弃一切希望吧。”</p>\n<p>铭文的最后一句。学 se non、duro、和 voi 的命令式。</p>\n<h4>一、non fuor cose create se non etterne</h4>\n<p>Dinanzi a me non fuor cose create se non etterne：在我之前，没有被造之物，除了永恒的东西。fuor = furono。se non：除了。永恒之物指天使、天和原初物质：地狱是在路西法堕落时造的。</p>\n{{quiz:s1}}\n<h4>二、e io etterno duro</h4>\n<p>e io etterno duro：而我永恒地存在。duro：durare（持续）现在时第一人称，不是形容词“硬”（第 66 课）。etterno 作副词用。</p>\n<h4>三、Lasciate ogne speranza, voi ch'intrate</h4>\n<p>Lasciate ogne speranza, voi ch'intrate：进来的人们，放弃一切希望。lasciate：voi 的命令式（第 49 课的 aiutate）。intrate = entrate。</p>\n<div class=\"tip\">这句话已经成为意大利语的成语，常被开玩笑地挂在考场、办公室门口。</div>\n{{quiz:s2}}\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍，连上第三歌前面学过的诗行。</p><p>读一读：去《地狱篇》第三歌，读第 7–9 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "y1r",
+    "sec": "s1",
+    "q": "se non 在这里是？",
+    "de": "<<se non>> etterne",
+    "opts": [
+     "否则",
+     "除了",
+     "如果不"
+    ],
+    "why": "只有永恒之物。",
+    "ans": 1
+   },
+   {
+    "id": "y2r",
+    "sec": "s1",
+    "q": "fuor 补全是？",
+    "de": "non <<fuor>> cose create",
+    "opts": [
+     "furono",
+     "fuori",
+     "fuoco"
+    ],
+    "why": "essere 远过去时。",
+    "ans": 0
+   },
+   {
+    "id": "y3r",
+    "sec": "s2",
+    "q": "duro 在这里是？",
+    "de": "io etterno <<duro>>",
+    "opts": [
+     "坚硬的",
+     "困难的",
+     "我持续"
+    ],
+    "why": "durare 第一人称。",
+    "ans": 2
+   },
+   {
+    "id": "y4r",
+    "sec": "s2",
+    "q": "lasciate 是谁的命令式？",
+    "de": "<<Lasciate>> ogne speranza",
+    "opts": [
+     "lui",
+     "voi",
+     "tu"
+    ],
+    "why": "你们放弃。",
+    "ans": 1
+   },
+   {
+    "id": "y5r",
+    "sec": "s3",
+    "q": "intrate 今天怎么写？",
+    "de": "voi ch'<<intrate>>",
+    "opts": [
+     "entrate",
+     "intorno",
+     "entrata"
+    ],
+    "why": "进入。",
+    "ans": 0
+   },
+   {
+    "id": "y6r",
+    "sec": "s3",
+    "q": "铭文共几行？",
+    "de": "Lasciate ogne speranza",
+    "opts": [
+     "三行",
+     "六行",
+     "九行"
+    ],
+    "why": "第 1–9 行。",
+    "ans": 2
+   }
+  ]
+ },
+ {
+  "id": "t98",
+  "t": "第三歌第 10–12 行：意思对我很难",
+  "de": "il senso lor m'è duro",
+  "min": 35,
+  "html": "<p>[[Queste{=这些} parole{=话} di{=…的} colore{=颜色} oscuro{=暗沉}]]</p><p>[[vid{=看见}' ïo{=我} scritte{=写着} al{=在} sommo{=顶上} d{=…的}'una{=一扇} porta{=门};]]</p><p>[[per{=于是} ch{cong:=（于是）}'io{=我}: «Maestro{=老师}, il{=那} senso{=意思} lor{=它们的} m{=对我}'è{=是} duro{=难受}».]]</p><p>我看见这些颜色暗沉的字，写在一扇门的顶上；于是我说：“老师，这些话的意思让我难受。”</p>\n<p>学 di colore oscuro、vid' ïo scritte、和 duro 的另一个意思。</p>\n<h4>一、di colore oscuro</h4>\n<p>Queste parole di colore oscuro：这些暗色的字。di + 名词描写特征（第 14 课的 a la gaetta pelle）。oscuro 既是颜色暗，也是意思难懂。</p>\n<h4>二、vid' ïo scritte</h4>\n<p>vid' ïo scritte al sommo d'una porta：我看见写在一扇门的顶上。vedere + 宾语 + 分词：看见……被写着。scritte 跟 parole 一致（阴性复数）。al sommo：在顶上。</p>\n{{quiz:s1}}\n<h4>三、il senso lor m'è duro</h4>\n<p>Maestro, il senso lor m'è duro：老师，它们的意思对我很难（或：很严酷）。这次的 duro 是形容词，和上一课的 duro（我持续）同形押韵——又一个同音韵。</p>\n{{quiz:s2}}\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍，连上第三歌前面学过的诗行。</p><p>读一读：去《地狱篇》第三歌，读第 10–12 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "z1r",
+    "sec": "s1",
+    "q": "di colore oscuro 修饰？",
+    "de": "parole <<di colore oscuro>>",
+    "opts": [
+     "Maestro",
+     "parole",
+     "porta"
+    ],
+    "why": "暗色的字。",
+    "ans": 1
+   },
+   {
+    "id": "z2r",
+    "sec": "s1",
+    "q": "scritte 为什么是 -e？",
+    "de": "vid' ïo <<scritte>>",
+    "opts": [
+     "跟 parole 一致",
+     "跟 porta 一致",
+     "跟 io 一致"
+    ],
+    "why": "阴性复数。",
+    "ans": 0
+   },
+   {
+    "id": "z3r",
+    "sec": "s2",
+    "q": "al sommo 是？",
+    "de": "<<al sommo>> d'una porta",
+    "opts": [
+     "总共",
+     "在梦里",
+     "在顶上"
+    ],
+    "why": "最高处。",
+    "ans": 2
+   },
+   {
+    "id": "z4r",
+    "sec": "s2",
+    "q": "这里的 duro 是？",
+    "de": "m'è <<duro>>",
+    "opts": [
+     "名词",
+     "形容词：难、严酷",
+     "动词：持续"
+    ],
+    "why": "同形押韵。",
+    "ans": 1
+   },
+   {
+    "id": "z5r",
+    "sec": "s3",
+    "q": "lor 指什么？",
+    "de": "il senso <<lor>>",
+    "opts": [
+     "那些字",
+     "那扇门",
+     "那些人"
+    ],
+    "why": "它们的意思。",
+    "ans": 0
+   },
+   {
+    "id": "z6r",
+    "sec": "s3",
+    "q": "oscuro 有几层意思？",
+    "de": "<<oscuro>>",
+    "opts": [
+     "只有颜色暗",
+     "只有可怕",
+     "颜色暗和意思难懂"
+    ],
+    "why": "双关。",
+    "ans": 2
+   }
+  ]
+ },
+ {
+  "id": "t99",
+  "t": "第三歌第 13–15 行：怯懦必须死在这里",
+  "de": "ogne viltà convien che qui sia morta",
+  "min": 35,
+  "html": "<p>[[Ed{=而} elli{=他} a{=对} me{=我}, come{=像} persona{=人} accorta{=明白的}:]]</p><p>[[«Qui{=这里} si{=（人们）} convien{=必须} lasciare{=放下} ogne{=一切} sospetto{=疑虑};]]</p><p>[[ogne{=一切} viltà{=怯懦} convien{=必须} che{cong:=（让）} qui{=在这里} sia{=是} morta{=死去的}.]]</p><p>他像一个明白人那样对我说：“在这里，必须放下一切疑虑；一切怯懦，都必须在这里死去。</p>\n<p>学 accorta、si convien、和 convien che + 虚拟式。</p>\n<h4>一、come persona accorta</h4>\n<p>Ed elli a me, come persona accorta：他像一个明察的人那样对我说。accorta：机敏、明察的。省略了动词“说”。</p>\n<h4>二、Qui si convien lasciare ogne sospetto</h4>\n<p>Qui si convien lasciare ogne sospetto：在这里必须抛开一切疑虑。si convien：无人称“必须”（第 31 课的 a te convien）。sospetto：疑虑、犹疑。</p>\n{{quiz:s1}}\n<h4>三、convien che qui sia morta</h4>\n<p>ogne viltà convien che qui sia morta：一切怯懦必须死在这里。convien che + 虚拟式（sia）。viltà：第 61 课的诊断，在这里被判了死刑。</p>\n<p>门上写“放弃希望”，维吉尔说“放弃疑虑和怯懦”：一个对罪人说，一个对旅人说。</p>\n{{quiz:s2}}\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍，连上第三歌前面学过的诗行。</p><p>读一读：去《地狱篇》第三歌，读第 13–15 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "A1r",
+    "sec": "s1",
+    "q": "accorta 是什么意思？",
+    "de": "persona <<accorta>>",
+    "opts": [
+     "同意的",
+     "明察的",
+     "缩短的"
+    ],
+    "why": "机敏。",
+    "ans": 1
+   },
+   {
+    "id": "A2r",
+    "sec": "s1",
+    "q": "si convien 是？",
+    "de": "Qui <<si convien>>",
+    "opts": [
+     "必须（无人称）",
+     "方便",
+     "聚会"
+    ],
+    "why": "无人称。",
+    "ans": 0
+   },
+   {
+    "id": "A3r",
+    "sec": "s2",
+    "q": "sospetto 在这里是？",
+    "de": "ogne <<sospetto>>",
+    "opts": [
+     "嫌疑犯",
+     "悬念",
+     "疑虑"
+    ],
+    "why": "犹疑。",
+    "ans": 2
+   },
+   {
+    "id": "A4r",
+    "sec": "s2",
+    "q": "convien che 后用？",
+    "de": "convien che qui <<sia>> morta",
+    "opts": [
+     "不定式",
+     "虚拟式",
+     "直陈式"
+    ],
+    "why": "必须……",
+    "ans": 1
+   },
+   {
+    "id": "A5r",
+    "sec": "s3",
+    "q": "viltà 在第几课出现过？",
+    "de": "ogne <<viltà>>",
+    "opts": [
+     "第 61 课",
+     "第 1 课",
+     "第 30 课"
+    ],
+    "why": "维吉尔的诊断。",
+    "ans": 0
+   },
+   {
+    "id": "A6r",
+    "sec": "s3",
+    "q": "维吉尔让但丁放弃什么？",
+    "de": "lasciare ogne sospetto",
+    "opts": [
+     "希望",
+     "生命",
+     "疑虑和怯懦"
+    ],
+    "why": "对旅人说。",
+    "ans": 2
+   }
+  ]
+ },
+ {
+  "id": "t100",
+  "t": "第三歌第 16–18 行：失去了理智之善的人",
+  "de": "il ben de l'intelletto",
+  "min": 40,
+  "html": "<p>[[Noi{=我们} siam{=已} venuti{=来到} al{=那} loco{=地方} ov{=在那里}' i{io:=我}' t{=对你}'ho{=已} detto{=说过}]]</p><p>[[che{cong:=（说）} tu{=你} vedrai{=将看见} le{=那些} genti{=人们} dolorose{=痛苦的}]]</p><p>[[c{rel:=他们}'hanno{=已} perduto{=失去} il{=那} ben{=善} de{=…的} l{lo:=那}'intelletto{=理智}».]]</p><p>我们已经来到我对你说过的地方，你将在这里看见痛苦的人们，他们已经失去了理智的善。”</p>\n<p>学 siam venuti、ov' i' t'ho detto、和 il ben de l'intelletto。</p>\n<h4>一、Noi siam venuti</h4>\n<p>Noi siam venuti al loco ov' i' t'ho detto：我们来到了我对你说过的地方。siam venuti：近过去时，venire 用 essere（第 92 课），复数 -i。ov' = ove。</p>\n{{quiz:s1}}\n<h4>二、che tu vedrai le genti dolorose</h4>\n<p>che tu vedrai le genti dolorose：你会看到痛苦的人群。vedrai：将来时（第 39 课）。dolorose：痛苦的，阴性复数。</p>\n<h4>三、il ben de l'intelletto</h4>\n<p>c'hanno perduto il ben de l'intelletto：他们失去了理智之善。理智之善 = 上帝（亚里士多德：真理是理智的善）。hanno perduto：近过去时，用 avere。</p>\n{{quiz:s2}}\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍，连上第三歌前面学过的诗行。</p><p>读一读：去《地狱篇》第三歌，读第 16–18 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "B1r",
+    "sec": "s1",
+    "q": "siam venuti 用哪个助动词？",
+    "de": "<<siam>> venuti",
+    "opts": [
+     "stare",
+     "essere",
+     "avere"
+    ],
+    "why": "移动用 essere。",
+    "ans": 1
+   },
+   {
+    "id": "B2r",
+    "sec": "s1",
+    "q": "venuti 为什么是 -i？",
+    "de": "siam <<venuti>>",
+    "opts": [
+     "主语 noi 是复数",
+     "修饰 loco",
+     "固定"
+    ],
+    "why": "跟主语一致。",
+    "ans": 0
+   },
+   {
+    "id": "B3r",
+    "sec": "s2",
+    "q": "vedrai 是哪个时态？",
+    "de": "tu <<vedrai>>",
+    "opts": [
+     "远过去时",
+     "现在时",
+     "将来时"
+    ],
+    "why": "vedere 的将来时。",
+    "ans": 2
+   },
+   {
+    "id": "B4r",
+    "sec": "s2",
+    "q": "dolorose 修饰？",
+    "de": "le genti <<dolorose>>",
+    "opts": [
+     "intelletto",
+     "genti",
+     "loco"
+    ],
+    "why": "阴性复数。",
+    "ans": 1
+   },
+   {
+    "id": "B5r",
+    "sec": "s3",
+    "q": "il ben de l'intelletto 指？",
+    "de": "<<il ben de l'intelletto>>",
+    "opts": [
+     "上帝（真理）",
+     "聪明",
+     "好成绩"
+    ],
+    "why": "理智之善。",
+    "ans": 0
+   },
+   {
+    "id": "B6r",
+    "sec": "s3",
+    "q": "hanno perduto 用哪个助动词？",
+    "de": "c'<<hanno>> perduto",
+    "opts": [
+     "essere",
+     "fare",
+     "avere"
+    ],
+    "why": "及物动词用 avere。",
+    "ans": 2
+   }
+  ]
+ },
+ {
+  "id": "t101",
+  "t": "第三歌第 19–21 行：他握住我的手",
+  "de": "mi mise dentro a le segrete cose",
+  "min": 35,
+  "html": "<p>[[E{=然后} poi{=当} che{cong:=（当）} la{=那} sua{=他的} mano{=手} a{=放到} la{=那} mia{=我的} puose{=放},]]</p><p>[[con{=带着} lieto{=愉快的} volto{=面容}, ond{=因此}' io{=我} mi{=（自己）} confortai{=安心},]]</p><p>[[mi{=把我} mise{=领进} dentro{=里面} a{=到} le{=那些} segrete{=隐秘的} cose{=事物}.]]</p><p>他把他的手放在我的手上，面带笑容，我因此安下心来；他把我领进了那些隐秘的事物之中。</p>\n<p>学 puose、mi confortai、和 segrete cose。</p>\n<h4>一、la sua mano a la mia puose</h4>\n<p>E poi che la sua mano a la mia puose：他把他的手放在我的手上之后。puose = pose（porre）。a la mia：省略了 mano。</p>\n{{quiz:s1}}\n<h4>二、con lieto volto, ond' io mi confortai</h4>\n<p>con lieto volto, ond' io mi confortai：面带喜色，我因此得到安慰。lieto：愉快的。confortarsi：得到安慰。ond' = onde，因此。</p>\n<h4>三、mi mise dentro a le segrete cose</h4>\n<p>mi mise dentro a le segrete cose：他把我引进了隐秘的事物。mise：mettere 远过去时，不规则。segrete：隐秘的、与世隔绝的。</p>\n{{quiz:s2}}\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍，连上第三歌前面学过的诗行。</p><p>读一读：去《地狱篇》第三歌，读第 19–21 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "C1r",
+    "sec": "s1",
+    "q": "puose 今天怎么写？",
+    "de": "a la mia <<puose>>",
+    "opts": [
+     "posò",
+     "pose",
+     "puoi"
+    ],
+    "why": "porre 远过去时。",
+    "ans": 1
+   },
+   {
+    "id": "C2r",
+    "sec": "s1",
+    "q": "a la mia 省略了什么？",
+    "de": "a la <<mia>>",
+    "opts": [
+     "mano",
+     "vita",
+     "anima"
+    ],
+    "why": "放在我的手上。",
+    "ans": 0
+   },
+   {
+    "id": "C3r",
+    "sec": "s2",
+    "q": "lieto 是什么意思？",
+    "de": "con <<lieto>> volto",
+    "opts": [
+     "轻的",
+     "读过的",
+     "愉快的"
+    ],
+    "why": "喜悦。",
+    "ans": 2
+   },
+   {
+    "id": "C4r",
+    "sec": "s2",
+    "q": "mi confortai 是？",
+    "de": "io <<mi confortai>>",
+    "opts": [
+     "我舒服了",
+     "我得到安慰",
+     "我安慰了他"
+    ],
+    "why": "反身。",
+    "ans": 1
+   },
+   {
+    "id": "C5r",
+    "sec": "s3",
+    "q": "mise 的不定式？",
+    "de": "mi <<mise>>",
+    "opts": [
+     "mettere",
+     "mirare",
+     "mancare"
+    ],
+    "why": "放、引进。",
+    "ans": 0
+   },
+   {
+    "id": "C6r",
+    "sec": "s3",
+    "q": "segrete cose 是？",
+    "de": "le <<segrete cose>>",
+    "opts": [
+     "秘书",
+     "秘密文件",
+     "隐秘的事物"
+    ],
+    "why": "与世隔绝之处。",
+    "ans": 2
+   }
+  ]
+ },
+ {
+  "id": "t102",
+  "t": "第三歌第 22–24 行：没有星星的空气",
+  "de": "per l'aere sanza stelle",
+  "min": 35,
+  "html": "<p>[[Quivi{=这里} sospiri{=叹息}, pianti{=哭泣} e{=和} alti{=高声的} guai{=哀号}]]</p><p>[[risonavan{=回荡} per{=在…中} l{lo:=那}'aere{=空气} sanza{=没有} stelle{=星星},]]</p><p>[[per{=因此} ch{cong:=（因此）}'io{=我} al{=在} cominciar{=开始时} ne{=为此} lagrimai{=流泪}.]]</p><p>这里叹息、哭泣和高声的哀号，在没有星星的空气里回荡，我一开始就为此流下泪来。</p>\n<p>地狱的第一个印象是声音。学名词并列、risonavan、和 ne lagrimai。</p>\n<h4>一、sospiri, pianti e alti guai</h4>\n<p>Quivi sospiri, pianti e alti guai：在那里叹息、哭泣和高声的哀号。三个名词并列作主语，没有冠词：一片混乱。guai：哀号（今天多指“麻烦”）。</p>\n{{quiz:s1}}\n<h4>二、risonavan per l'aere sanza stelle</h4>\n<p>risonavan per l'aere sanza stelle：在没有星星的空气中回荡。risonavan = risonavano。sanza stelle：全诗三篇都以 stelle 结尾；这里是星星的缺席。</p>\n<h4>三、ne lagrimai</h4>\n<p>per ch'io al cominciar ne lagrimai：所以我一开始就为此流泪。ne：为此（第 16 课）。al cominciar：一开始（第 11 课）。</p>\n{{quiz:s2}}\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍，连上第三歌前面学过的诗行。</p><p>读一读：去《地狱篇》第三歌，读第 22–24 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "D1r",
+    "sec": "s1",
+    "q": "guai 在这里是？",
+    "de": "alti <<guai>>",
+    "opts": [
+     "保镖",
+     "哀号",
+     "麻烦"
+    ],
+    "why": "古义。",
+    "ans": 1
+   },
+   {
+    "id": "D2r",
+    "sec": "s1",
+    "q": "三个名词为什么没有冠词？",
+    "de": "sospiri, pianti e alti guai",
+    "opts": [
+     "表现混乱一片",
+     "错误",
+     "因为是复数"
+    ],
+    "why": "修辞效果。",
+    "ans": 0
+   },
+   {
+    "id": "D3r",
+    "sec": "s2",
+    "q": "risonavan 补全是？",
+    "de": "<<risonavan>>",
+    "opts": [
+     "risonava",
+     "risuonano",
+     "risonavano"
+    ],
+    "why": "截尾。",
+    "ans": 2
+   },
+   {
+    "id": "D4r",
+    "sec": "s2",
+    "q": "sanza stelle 有什么意义？",
+    "de": "l'aere <<sanza stelle>>",
+    "opts": [
+     "阴天",
+     "星星缺席，与各篇结尾相对",
+     "夜晚"
+    ],
+    "why": "没有希望。",
+    "ans": 1
+   },
+   {
+    "id": "D5r",
+    "sec": "s3",
+    "q": "ne 在这里是？",
+    "de": "<<ne>> lagrimai",
+    "opts": [
+     "为此",
+     "在",
+     "其中"
+    ],
+    "why": "因此。",
+    "ans": 0
+   },
+   {
+    "id": "D6r",
+    "sec": "s3",
+    "q": "但丁对地狱的第一反应是？",
+    "de": "ne <<lagrimai>>",
+    "opts": [
+     "逃跑",
+     "愤怒",
+     "流泪"
+    ],
+    "why": "怜悯。",
+    "ans": 2
+   }
+  ]
+ },
+ {
+  "id": "t103",
+  "t": "第三歌第 25–27 行：各种语言，可怕的话",
+  "de": "Diverse lingue, orribili favelle",
+  "min": 35,
+  "html": "<p>[[Diverse{=各种} lingue{=语言}, orribili{=可怕的} favelle{=口音},]]</p><p>[[parole{=话语} di{=…的} dolore{=痛苦}, accenti{=语调} d{=…的}'ira{=愤怒},]]</p><p>[[voci{=声音} alte{=高的} e{=和} fioche{=嘶哑的}, e{=和} suon{=声响} di{=…的} man{=手} con{=和} elle{=它们一起}]]</p><p>各种语言，可怕的口音，痛苦的话语，愤怒的语调，高声和嘶哑的声音，还有夹在其中的拍手声，</p>\n<p>一长串名词，主语要到下一节才有动词。学 accenti、fioche、和 con elle。</p>\n<h4>一、名词串</h4>\n<p>Diverse lingue, orribili favelle, parole di dolore, accenti d'ira：各种语言，可怕的言语，痛苦的话，愤怒的声调。每对都是形容词 + 名词或名词 + di + 名词。favelle：言语（第 65 课）。</p>\n{{quiz:s1}}\n<h4>二、voci alte e fioche</h4>\n<p>voci alte e fioche：高亢和嘶哑的声音。fioche：嘶哑、微弱的（第 21 课的 fioco，这里阴性复数）。</p>\n<h4>三、suon di man con elle</h4>\n<p>e suon di man con elle：还有随之而来的击掌声。man = mani（复数也可截成 man）。con elle：伴随它们，elle = esse，指那些声音。</p>\n<p>动词 facevano 在下一节。</p>\n{{quiz:s2}}\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍，连上第三歌前面学过的诗行。</p><p>读一读：去《地狱篇》第三歌，读第 25–27 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "E1r",
+    "sec": "s1",
+    "q": "这一节有动词吗？",
+    "de": "Diverse lingue, orribili favelle",
+    "opts": [
+     "有两个",
+     "没有，在下一节",
+     "有"
+    ],
+    "why": "主语悬着。",
+    "ans": 1
+   },
+   {
+    "id": "E2r",
+    "sec": "s1",
+    "q": "accenti d'ira 是？",
+    "de": "<<accenti d'ira>>",
+    "opts": [
+     "愤怒的声调",
+     "重音符号",
+     "口音"
+    ],
+    "why": "语气。",
+    "ans": 0
+   },
+   {
+    "id": "E3r",
+    "sec": "s2",
+    "q": "fioche 是什么意思？",
+    "de": "voci alte e <<fioche>>",
+    "opts": [
+     "花",
+     "火",
+     "嘶哑微弱的"
+    ],
+    "why": "第 21 课的 fioco。",
+    "ans": 2
+   },
+   {
+    "id": "E4r",
+    "sec": "s2",
+    "q": "lingue 在这里是？",
+    "de": "Diverse <<lingue>>",
+    "opts": [
+     "舔",
+     "语言",
+     "舌头（只有）"
+    ],
+    "why": "各种语言。",
+    "ans": 1
+   },
+   {
+    "id": "E5r",
+    "sec": "s3",
+    "q": "elle 指什么？",
+    "de": "con <<elle>>",
+    "opts": [
+     "那些声音",
+     "那些手",
+     "她们"
+    ],
+    "why": "esse。",
+    "ans": 0
+   },
+   {
+    "id": "E6r",
+    "sec": "s3",
+    "q": "suon di man 是？",
+    "de": "<<suon di man>>",
+    "opts": [
+     "手的音乐",
+     "手机铃声",
+     "击掌声"
+    ],
+    "why": "拍手。",
+    "ans": 2
+   }
+  ]
+ },
+ {
+  "id": "t104",
+  "t": "第三歌第 28–30 行：像旋风里的沙子",
+  "de": "come la rena quando turbo spira",
+  "min": 35,
+  "html": "<p>[[facevano{=形成} un{=一场} tumulto{=喧嚣}, il{=那} qual{=它} s{=（自己）}'aggira{=旋转}]]</p><p>[[sempre{=永远} in{=在} quell{=那}' aura{=空气} sanza{=没有} tempo{=时间} tinta{=染黑的},]]</p><p>[[come{=像} la{=那} rena{=沙} quando{=当} turbo{=旋风} spira{=刮起}.]]</p><p>形成一场喧嚣，在那永远漆黑、没有时间的空气里不停旋转，像旋风刮起时的沙子。</p>\n<p>学 facevano un tumulto、s'aggira、和 turbo。</p>\n<h4>一、facevano un tumulto</h4>\n<p>facevano un tumulto, il qual s'aggira：形成一片喧嚣，它不停地旋转。facevano：上一节那一串名词的动词，复数。il qual 指 tumulto。aggirarsi：旋转、游荡。</p>\n{{quiz:s1}}\n<h4>二、sempre in quell' aura sanza tempo tinta</h4>\n<p>sempre in quell' aura sanza tempo tinta：永远在那永久黑暗的空气里。sanza tempo：没有时间（永远）。tinta：染色的、昏暗的。</p>\n<h4>三、come la rena quando turbo spira</h4>\n<p>come la rena quando turbo spira：像旋风吹起时的沙子。rena：沙。turbo：旋风。spira：吹（第 34 歌的 nebbia spira）。</p>\n{{quiz:s2}}\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍，连上第三歌前面学过的诗行。</p><p>读一读：去《地狱篇》第三歌，读第 28–30 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "F1r",
+    "sec": "s1",
+    "q": "facevano 的主语是？",
+    "de": "<<facevano>> un tumulto",
+    "opts": [
+     "风",
+     "上一节那一串名词",
+     "但丁"
+    ],
+    "why": "复数。",
+    "ans": 1
+   },
+   {
+    "id": "F2r",
+    "sec": "s1",
+    "q": "s'aggira 是什么意思？",
+    "de": "il qual <<s'aggira>>",
+    "opts": [
+     "旋转",
+     "绕开",
+     "激怒"
+    ],
+    "why": "aggirarsi。",
+    "ans": 0
+   },
+   {
+    "id": "F3r",
+    "sec": "s2",
+    "q": "sanza tempo 是？",
+    "de": "<<sanza tempo>>",
+    "opts": [
+     "没空",
+     "坏天气",
+     "永远（没有时间）"
+    ],
+    "why": "永恒。",
+    "ans": 2
+   },
+   {
+    "id": "F4r",
+    "sec": "s2",
+    "q": "tinta 是什么意思？",
+    "de": "sanza tempo <<tinta>>",
+    "opts": [
+     "颜色",
+     "昏暗的",
+     "墨水"
+    ],
+    "why": "染黑的。",
+    "ans": 1
+   },
+   {
+    "id": "F5r",
+    "sec": "s3",
+    "q": "rena 是什么？",
+    "de": "la <<rena>>",
+    "opts": [
+     "沙子",
+     "王后",
+     "肾"
+    ],
+    "why": "沙。",
+    "ans": 0
+   },
+   {
+    "id": "F6r",
+    "sec": "s3",
+    "q": "turbo 是什么？",
+    "de": "quando <<turbo>> spira",
+    "opts": [
+     "涡轮",
+     "浑浊",
+     "旋风"
+    ],
+    "why": "风暴。",
+    "ans": 2
+   }
+  ]
+ },
+ {
+  "id": "t105",
+  "t": "第三歌第 31–33 行：我听到的是什么",
+  "de": "che è quel ch'i' odo?",
+  "min": 35,
+  "html": "<p>[[E{=而} io{=我} ch{rel:=我}'avea{=有} d{=被}'error{=迷惑} la{=那} testa{=头} cinta{=缠绕},]]</p><p>[[dissi{=我说}: «Maestro{=老师}, che{=什么} è{=是} quel{=那个} ch{rel:=那}'i{io:=我}' odo{=听到}?]]</p><p>[[e{=而} che{=什么样的} gent{=人}' è{=是} che{rel:=他们} par{=显得} nel{=在} duol{=痛苦中} sì{=如此} vinta{=被压垮}?».]]</p><p>我的头被迷惑缠住，就说：“老师，我听到的是什么？这些在痛苦中显得如此被压垮的是什么人？”</p>\n<p>学 d'error la testa cinta、odo、和 vinta。</p>\n<h4>一、ch'avea d'error la testa cinta</h4>\n<p>E io ch'avea d'error la testa cinta：而我头脑被困惑缠绕。cinta：缠绕的（cingere 的分词）。error：困惑、错误（也有“游荡”的意思）。</p>\n{{quiz:s1}}\n<h4>二、che è quel ch'i' odo?</h4>\n<p>dissi: «Maestro, che è quel ch'i' odo?：我说：老师，我听到的是什么？odo：udire 现在时第一人称（第 82 课）。</p>\n<h4>三、nel duol sì vinta</h4>\n<p>e che gent' è che par nel duol sì vinta?：那些在痛苦中显得如此被压倒的是什么人？vinta：被战胜的（vincere 的分词）。gent' = gente，单数但指一群人。</p>\n{{quiz:s2}}\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍，连上第三歌前面学过的诗行。</p><p>读一读：去《地狱篇》第三歌，读第 31–33 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "G1r",
+    "sec": "s1",
+    "q": "cinta 是什么意思？",
+    "de": "la testa <<cinta>>",
+    "opts": [
+     "中国",
+     "缠绕的",
+     "腰带"
+    ],
+    "why": "cingere 分词。",
+    "ans": 1
+   },
+   {
+    "id": "G2r",
+    "sec": "s1",
+    "q": "error 在这里是？",
+    "de": "d'<<error>>",
+    "opts": [
+     "困惑",
+     "电脑错误",
+     "罪"
+    ],
+    "why": "迷惑。",
+    "ans": 0
+   },
+   {
+    "id": "G3r",
+    "sec": "s2",
+    "q": "odo 是谁？",
+    "de": "ch'i' <<odo>>",
+    "opts": [
+     "他",
+     "你",
+     "我"
+    ],
+    "why": "udire 第一人称。",
+    "ans": 2
+   },
+   {
+    "id": "G4r",
+    "sec": "s2",
+    "q": "che è quel 是？",
+    "de": "<<che è quel>> ch'i' odo",
+    "opts": [
+     "那么",
+     "那是什么",
+     "谁在那里"
+    ],
+    "why": "疑问。",
+    "ans": 1
+   },
+   {
+    "id": "G5r",
+    "sec": "s3",
+    "q": "vinta 是什么意思？",
+    "de": "sì <<vinta>>",
+    "opts": [
+     "被压倒的",
+     "赢了",
+     "葡萄酒"
+    ],
+    "why": "vincere 分词。",
+    "ans": 0
+   },
+   {
+    "id": "G6r",
+    "sec": "s3",
+    "q": "gent' 为什么动词用单数？",
+    "de": "che <<gent'>> è",
+    "opts": [
+     "错误",
+     "只有一个人",
+     "gente 是单数集合名词"
+    ],
+    "why": "集合名词。",
+    "ans": 2
+   }
+  ]
+ },
+ {
+  "id": "t106",
+  "t": "第三歌第 34–36 行：没有骂名也没有赞誉地活过",
+  "de": "sanza 'nfamia e sanza lodo",
+  "min": 45,
+  "html": "<p>[[Ed{=而} elli{=他} a{=对} me{=我}: «Questo{=这种} misero{=悲惨的} modo{=处境}]]</p><p>[[tegnon{=保持} l{le:=那些}'anime{=灵魂} triste{=可悲的} di{=…的} coloro{=那些人}]]</p><p>[[che{rel:=他们} visser{=活着} sanza{=没有} 'nfamia{=恶名} e{=和} sanza{=没有} lodo{=赞誉}.]]</p><p>他对我说：“落得这种悲惨处境的，是那些人可悲的灵魂：他们活着的时候，既没有恶名，也没有赞誉。</p>\n<p>中立者出场。学 tegnon、coloro che、和 visser。然后通读第三歌第 1–36 行。</p>\n<h4>一、Questo misero modo tegnon</h4>\n<p>Questo misero modo tegnon l'anime triste：悲惨的灵魂处在这种悲惨的状态。tegnon = tengono，tenere 现在时第三人称复数，古体。宾语 questo misero modo 放在句首。</p>\n{{quiz:s1}}\n<h4>二、di coloro che visser</h4>\n<p>di coloro che visser sanza 'nfamia e sanza lodo：那些活着既无骂名也无赞誉的人。coloro che（第 40 课）。visser = vissero，vivere 远过去时（第 24 课的 vissi）。'nfamia = infamia。lodo = lode。</p>\n<p>他们是中立者：一生不做恶也不行善，从不选择。连地狱都不收他们，只能留在门内的前厅。</p>\n<h4>三、通读</h4>\n<ol class=\"steps\"><li>背下铭文九行（第 1–9 行）。</li><li>找出所有声音的词：sospiri、pianti、guai、lingue、favelle、voci、suon。</li><li>找出三个 duro：etterno duro、m'è duro，以及它们的区别。</li></ol>\n{{quiz:s2}}\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍，连上第三歌前面学过的诗行。</p><p>读一读：去《地狱篇》第三歌，读第 34–36 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "H1r",
+    "sec": "s1",
+    "q": "tegnon 今天怎么写？",
+    "de": "<<tegnon>>",
+    "opts": [
+     "tenne",
+     "tengono",
+     "tengo"
+    ],
+    "why": "tenere 第三人称复数。",
+    "ans": 1
+   },
+   {
+    "id": "H2r",
+    "sec": "s1",
+    "q": "questo misero modo 是什么成分？",
+    "de": "<<Questo misero modo>> tegnon",
+    "opts": [
+     "宾语",
+     "主语",
+     "状语"
+    ],
+    "why": "宾语提前。",
+    "ans": 0
+   },
+   {
+    "id": "H3r",
+    "sec": "s2",
+    "q": "visser 补全是？",
+    "de": "che <<visser>>",
+    "opts": [
+     "visse",
+     "vivere",
+     "vissero"
+    ],
+    "why": "远过去时复数。",
+    "ans": 2
+   },
+   {
+    "id": "H4r",
+    "sec": "s2",
+    "q": "lodo 是什么意思？",
+    "de": "sanza <<lodo>>",
+    "opts": [
+     "法律判决",
+     "赞誉",
+     "泥"
+    ],
+    "why": "lode。",
+    "ans": 1
+   },
+   {
+    "id": "H5r",
+    "sec": "s3",
+    "q": "这些灵魂是谁？",
+    "de": "visser sanza 'nfamia e sanza lodo",
+    "opts": [
+     "中立者",
+     "异教徒",
+     "贪婪者"
+    ],
+    "why": "从不选择的人。",
+    "ans": 0
+   },
+   {
+    "id": "H6r",
+    "sec": "s3",
+    "q": "'nfamia 补全是？",
+    "de": "sanza <<'nfamia>>",
+    "opts": [
+     "infanzia",
+     "famiglia",
+     "infamia"
+    ],
+    "why": "骂名。",
+    "ans": 2
+   }
+  ]
  }
 ]
