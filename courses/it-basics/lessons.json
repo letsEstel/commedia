@@ -1080,5 +1080,1049 @@
     "ans": 2
    }
   ]
+ },
+ {
+  "id": "t13",
+  "t": "第 37–39 行：创世的早晨",
+  "de": "Temp' era dal principio del mattino",
+  "min": 45,
+  "html": "<p>[[Temp{=时候}' era{=是} dal{=从} principio{=开头} del{=…的} mattino{=早晨},]]</p><p>[[e{=而} 'l{il:=那} sol{=太阳} montava{=正在升起} 'n{=向} sù{=上} con{=和} quelle{=那些} stelle{=星辰}]]</p><p>[[ch{rel:=它们}'eran{=曾在} con{=和} lui{=它} quando{=当} l{lo:=那}'amor{=爱} divino{=神圣的}]]</p><p>那时正是清晨刚开始的时候，太阳正和那些星辰一同升起；当神圣的爱</p>\n<p>前十二课读完了豹。这一节诗人停下来看天色：是早晨，太阳和创世时的星座一起升起。新东西有三个：省音的 temp'、介词 da 和 con、以及一个跨行的句子。</p>\n<h4>一、temp' era：词尾元音被撇号吃掉</h4>\n<p>Temp' era dal principio del mattino = Tempo era dal principio del mattino，时候是早晨的开头。tempo 的 -o 碰上 era 的 e-，写成撇号，叫省音。</p>\n<p>前面学过的截尾（cammin、pensier）不写撇号，省音要写撇号。区别：截尾可以出现在辅音前，省音只出现在元音前。</p>\n<div class=\"scroll\"><table class=\"tbl\"><tbody>\n<tr><td>截尾</td><td>cammin、pensier、sol</td><td>去掉词尾元音，不写撇号</td></tr>\n<tr><td>省音</td><td>temp' era、ch'eran、l'amor</td><td>后一个词以元音开头，写撇号</td></tr>\n</tbody></table></div>\n{{quiz:s1}}\n<h4>二、dal、del：介词和冠词连写</h4>\n<p>第 1 课学过 nel = in + il。这一行又有两个：</p>\n<ul><li>[[dal]] = da + il，从。dal principio：从开头起，也就是“刚开头的时候”。</li><li>[[del]] = di + il，……的。del mattino：早晨的。</li></ul>\n<p>第 38 行的 'l sol = il sole：冠词 il 的 i 被省掉，名词 sole 截尾成 sol。'n sù = in su，向上。</p>\n<h4>三、未完成过去时：天色是背景</h4>\n<p>era、montava、eran 都是未完成过去时，讲当时的背景：天正亮，太阳正在升起。-ava 是 -are 动词的词尾：montare → montava。</p>\n<div class=\"tip\">未完成过去时的词尾很规则：-are → -ava，-ere → -eva，-ire → -iva。复数第三人称加 -no：montavano、erano。但丁常把 -no 截掉：eran。</div>\n{{quiz:s2}}\n<h4>四、一个跨过三韵节的句子</h4>\n<p>第 39 行停在 quando l'amor divino，句子没有完：下一节第一行才是动词 mosse（推动）。“当神的爱最初推动那些美的事物时”：中世纪相信宇宙在春天被创造，当时太阳在白羊座。现在太阳又和那些星星在一起，所以是春天。</p>\n<p>l'amor divino：形容词 divino 放在名词后面，这是意大利语的常规位置。</p>\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍。背的时候连上前面学过的诗行，一直从第 1 行背到第 39 行。</p><p>读一读：去《地狱篇》第一歌，读第 37–39 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "m1",
+    "sec": "s1",
+    "q": "temp' 补全是什么？",
+    "de": "<<Temp'>> era dal principio",
+    "opts": [
+     "tempio",
+     "tempo",
+     "tempi"
+    ],
+    "why": "省音：tempo 的 -o 碰上 era 的 e-，写成撇号。",
+    "ans": 1
+   },
+   {
+    "id": "m2",
+    "sec": "s1",
+    "q": "ch'eran 里的撇号省掉了什么？",
+    "de": "<<ch'>>eran con lui",
+    "opts": [
+     "che 的 e",
+     "chi 的 i",
+     "什么也没省"
+    ],
+    "why": "che + eran：che 的 -e 碰上 e-。",
+    "ans": 0
+   },
+   {
+    "id": "m3",
+    "sec": "s2",
+    "q": "dal 拆开是哪两个词？",
+    "de": "<<dal>> principio del mattino",
+    "opts": [
+     "di + il",
+     "da + la",
+     "da + il"
+    ],
+    "why": "da 碰到冠词 il，连写成 dal。",
+    "ans": 2
+   },
+   {
+    "id": "m4",
+    "sec": "s2",
+    "q": "montava 是哪个时态？",
+    "de": "'l sol <<montava>> 'n sù",
+    "opts": [
+     "现在时",
+     "未完成过去时",
+     "远过去时"
+    ],
+    "why": "-ava 是 -are 动词未完成过去时的词尾。",
+    "ans": 1
+   },
+   {
+    "id": "m5",
+    "sec": "s3",
+    "q": "eran 的完整形式是？",
+    "de": "ch'<<eran>> con lui",
+    "opts": [
+     "erano",
+     "era",
+     "eravamo"
+    ],
+    "why": "截尾：erano 去掉 -o。",
+    "ans": 0
+   },
+   {
+    "id": "m6",
+    "sec": "s3",
+    "q": "divino 修饰哪个词？",
+    "de": "l'amor <<divino>>",
+    "opts": [
+     "lui",
+     "stelle",
+     "amor"
+    ],
+    "why": "形容词放在名词后：神的爱。",
+    "ans": 2
+   }
+  ]
+ },
+ {
+  "id": "t14",
+  "t": "第 40–42 行：好好地希望",
+  "de": "sì ch'a bene sperar m'era cagione",
+  "min": 45,
+  "html": "<p>[[mosse{=推动} di{=…} prima{=最初} quelle{=那些} cose{=事物} belle{=美的};]]</p><p>[[sì{=所以} ch{cong:=（以至于）}'a{=对} bene{=好好地} sperar{=怀有希望} m{=对我}'era{=是} cagione{=理由}]]</p><p>[[di{=对于} quella{=那只} fiera{=野兽} a{=带着} la{=那} gaetta{=斑斓的} pelle{=毛皮}]]</p><p>最初推动那些美丽的事物时，它们就和太阳在一起。所以，对那只皮毛斑斓的野兽，</p>\n<p>这一节有三个新东西：远过去时第三人称 mosse、复数的冠词和形容词、一个主语放在很后面的长句。</p>\n<h4>一、mosse：不规则的远过去时</h4>\n<p>mosse di prima quelle cose belle：（神的爱）最初推动了那些美的事物。mosse 是 muovere（推动）的远过去时第三人称单数。</p>\n<p>很多常用动词的远过去时不规则，在但丁里常见的有：</p>\n<div class=\"scroll\"><table class=\"tbl\"><thead><tr><th>不定式</th><th>他 / 她</th></tr></thead><tbody>\n<tr><td>muovere 推动</td><td>mosse</td></tr>\n<tr><td>volgere 转</td><td>volse</td></tr>\n<tr><td>vedere 看</td><td>vide</td></tr>\n<tr><td>essere 是</td><td>fu</td></tr>\n</tbody></table></div>\n<p>它们的共同点：词干变了，词尾多是 -e。</p>\n{{quiz:s1}}\n<h4>二、quelle cose belle：复数一致</h4>\n<p>阴性复数，三个词都以 -e 结尾：quelle cose belle。quello（那个）的形式跟后面的名词变：quel、quello、quella、quei、quelli、quelle。上一节的 quelle stelle 也是阴性复数。</p>\n<h4>三、sì che：所以</h4>\n<p>sì ch'a bene sperar m'era cagione：所以……对我是好好地怀有希望的理由。sì che 引出结果，第 5 课学过 sì 是“如此”。</p>\n<ul><li>[[a bene sperar]]：a + 不定式，“去好好地希望”。bene 是副词，修饰 sperar。</li><li>[[m'era cagione]]：对我是理由。mi 是“对我”。</li></ul>\n{{quiz:s2}}\n<h4>四、主语在后面</h4>\n<p>m'era cagione 的主语是什么？要读到下一节第一行：l'ora del tempo e la dolce stagione（时辰和温柔的季节）。中间插进了 di quella fiera a la gaetta pelle：对于那只皮毛斑斓的野兽，也就是豹。</p>\n<p>整句：所以，时辰和季节，使我对那只皮毛斑斓的野兽怀着好的希望。诗歌里主语放在最后很常见，读的时候先找动词，再找能做它主语的名词。</p>\n<p>a la gaetta pelle：a 在这里表示特征，“带着斑斓皮毛的”。</p>\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍。背的时候连上前面学过的诗行，一直从第 1 行背到第 42 行。</p><p>读一读：去《地狱篇》第一歌，读第 40–42 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "n1",
+    "sec": "s1",
+    "q": "mosse 的不定式是？",
+    "de": "<<mosse>> di prima",
+    "opts": [
+     "morire",
+     "muovere",
+     "mostrare"
+    ],
+    "why": "muovere 的远过去时第三人称单数。",
+    "ans": 1
+   },
+   {
+    "id": "n2",
+    "sec": "s1",
+    "q": "mosse 讲的是什么样的动作？",
+    "de": "<<mosse>> di prima quelle cose belle",
+    "opts": [
+     "过去一次完成的动作",
+     "过去的背景状态",
+     "现在的动作"
+    ],
+    "why": "远过去时：创世是一次性的事件。",
+    "ans": 0
+   },
+   {
+    "id": "n3",
+    "sec": "s2",
+    "q": "belle 为什么以 -e 结尾？",
+    "de": "quelle cose <<belle>>",
+    "opts": [
+     "它是副词",
+     "它是单数",
+     "跟 cose（阴性复数）一致"
+    ],
+    "why": "形容词跟名词同性同数。",
+    "ans": 2
+   },
+   {
+    "id": "n4",
+    "sec": "s2",
+    "q": "bene 修饰什么？",
+    "de": "a <<bene>> sperar",
+    "opts": [
+     "fiera",
+     "sperar（希望）",
+     "cagione"
+    ],
+    "why": "副词修饰动词：好好地希望。",
+    "ans": 1
+   },
+   {
+    "id": "n5",
+    "sec": "s3",
+    "q": "m'era cagione 的主语在哪里？",
+    "de": "m'era <<cagione>>",
+    "opts": [
+     "下一节第一行",
+     "这一行开头",
+     "上一节"
+    ],
+    "why": "主语 l'ora del tempo e la dolce stagione 在第 43 行。",
+    "ans": 0
+   },
+   {
+    "id": "n6",
+    "sec": "s3",
+    "q": "这只野兽是哪一只？",
+    "de": "di quella <<fiera>> a la gaetta pelle",
+    "opts": [
+     "狮子",
+     "母狼",
+     "豹"
+    ],
+    "why": "斑斓的皮毛：第 33 行的 lonza。",
+    "ans": 2
+   }
+  ]
+ },
+ {
+  "id": "t15",
+  "t": "第 43–45 行：狮子出现",
+  "de": "la vista che m'apparve d'un leone",
+  "min": 45,
+  "html": "<p>[[l{la:=那}'ora{=时辰} del{=…的} tempo{=时日} e{=和} la{=那} dolce{=温柔的} stagione{=季节};]]</p><p>[[ma{=但} non{=不} sì{=如此} che{cong:=以至于} paura{=恐惧} non{=不} mi{=给我} desse{=带来}]]</p><p>[[la{=那} vista{=景象} che{rel:=它} m{=对我}'apparve{=出现} d{=…的}'un{=一头} leone{=狮子}.]]</p><p>这一天的时辰和温柔的季节，让我有理由怀着好的希望；但希望还不至于让我不害怕——一头狮子出现在我眼前。</p>\n<p>希望刚升起，狮子就出现了。新语法：虚拟式 desse，以及一个“不至于……”的结构。</p>\n<h4>一、两个主语连用</h4>\n<p>l'ora del tempo e la dolce stagione：时辰和温柔的季节。这是上一节动词 m'era 的主语。两个名词由 e 连起来，动词却用了单数 era：古代意大利语里，几个主语可以按最近的一个来配动词。</p>\n<p>dolce 以 -e 结尾，阴阳同形（第 2 课）。放在名词前面：形容词放在名词前，往往带感情色彩。</p>\n<h4>二、ma non sì che：但还不至于</h4>\n<p>ma non sì che paura non mi desse：但不至于让……不给我恐惧。直译很绕，意思是：希望还没大到让我不怕。</p>\n<p>结构是 non sì che + 否定：两个 non 抵消，结果是肯定的“我还是怕了”。</p>\n{{quiz:s1}}\n<h4>三、虚拟式：desse</h4>\n<p>desse 是 dare（给）的虚拟式未完成过去时。虚拟式用在“想象、可能、不确定”的从句里，sì che 后面接否定的结果时常用它。</p>\n<div class=\"scroll\"><table class=\"tbl\"><thead><tr><th></th><th>直陈式（事实）</th><th>虚拟式（可能）</th></tr></thead><tbody>\n<tr><td>dare 他给</td><td>dava</td><td>desse</td></tr>\n<tr><td>essere 他是</td><td>era</td><td>fosse</td></tr>\n<tr><td>venire 他来</td><td>veniva</td><td>venisse</td></tr>\n</tbody></table></div>\n<p>虚拟式未完成过去时很好认：词尾是双写的 s 加 e。下一节的 venisse、tremesse 也是。</p>\n{{quiz:s2}}\n<h4>四、la vista che m'apparve</h4>\n<p>la vista che m'apparve d'un leone：一头狮子出现在我眼前的景象。desse 的主语是 la vista（景象）：是景象给了我恐惧。</p>\n<ul><li>[[apparve]]：apparire（出现）的远过去时，不规则。</li><li>[[d'un leone]] = di un leone：一头狮子的。</li></ul>\n<div class=\"tip\">三只野兽：豹（lonza）、狮子（leone）、母狼（lupa）。传统解释是淫欲、骄傲、贪婪。</div>\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍。背的时候连上前面学过的诗行，一直从第 1 行背到第 45 行。</p><p>读一读：去《地狱篇》第一歌，读第 43–45 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "o1",
+    "sec": "s1",
+    "q": "ma non sì che … non 是什么意思？",
+    "de": "ma non sì che paura non mi desse",
+    "opts": [
+     "因为害怕",
+     "但还不至于不怕",
+     "但完全不怕"
+    ],
+    "why": "两个否定抵消：希望没大到让我不怕。",
+    "ans": 1
+   },
+   {
+    "id": "o2",
+    "sec": "s1",
+    "q": "dolce 修饰哪个词？",
+    "de": "la <<dolce>> stagione",
+    "opts": [
+     "stagione",
+     "ora",
+     "tempo"
+    ],
+    "why": "dolce stagione：温柔的季节，春天。",
+    "ans": 0
+   },
+   {
+    "id": "o3",
+    "sec": "s2",
+    "q": "desse 的不定式是？",
+    "de": "paura non mi <<desse>>",
+    "opts": [
+     "dire",
+     "dovere",
+     "dare"
+    ],
+    "why": "dare 的虚拟式未完成过去时。",
+    "ans": 2
+   },
+   {
+    "id": "o4",
+    "sec": "s2",
+    "q": "虚拟式未完成过去时的标记是？",
+    "de": "non mi <<desse>>",
+    "opts": [
+     "-ò",
+     "双写 s 加 e",
+     "-ava"
+    ],
+    "why": "desse、fosse、venisse 的词尾都是双写的 s 加 e。",
+    "ans": 1
+   },
+   {
+    "id": "o5",
+    "sec": "s3",
+    "q": "谁给了我恐惧？",
+    "de": "la <<vista>> che m'apparve",
+    "opts": [
+     "景象",
+     "季节",
+     "我"
+    ],
+    "why": "desse 的主语是 la vista。",
+    "ans": 0
+   },
+   {
+    "id": "o6",
+    "sec": "s3",
+    "q": "apparve 是什么意思？",
+    "de": "la vista che m'<<apparve>>",
+    "opts": [
+     "看见了",
+     "离开了",
+     "出现了"
+    ],
+    "why": "apparire 的远过去时。",
+    "ans": 2
+   }
+  ]
+ },
+ {
+  "id": "t16",
+  "t": "第 46–48 行：空气都在颤抖",
+  "de": "sì che parea che l'aere ne tremesse",
+  "min": 40,
+  "html": "<p>[[Questi{=这头（狮子）} parea{=似乎} che{cong:=（似乎）} contra{=冲着} me{=我} venisse{=来}]]</p><p>[[con{=带着} la{=那} test{=头}' alta{=高昂的} e{=和} con{=带着} rabbiosa{=狂暴的} fame{=饥饿},]]</p><p>[[sì{=以至于} che{cong:=（以至于）} parea{=似乎} che{cong:=（似乎）} l{lo:=那}'aere{=空气} ne{=因它} tremesse{=颤抖}.]]</p><p>它好像正冲着我扑来，昂着头，带着狂暴的饥饿，连空气都好像因它而颤抖。</p>\n<p>这一节只有一个句型，重复了两次：parea che + 虚拟式，“好像……”。</p>\n<h4>一、questi：这个</h4>\n<p>Questi parea che contra me venisse：这一位好像冲着我来。questi 是古代的单数主语代词，指人或拟人的东西，这里指狮子。今天说 questo。</p>\n<h4>二、parea che + 虚拟式</h4>\n<p>parere（显得、好像）后面跟 che 从句时，从句用虚拟式，因为“好像”的事不一定是真的：</p>\n<ul><li>[[parea che contra me venisse]]：好像它冲我来。venisse 是 venire 的虚拟式。</li><li>[[parea che l'aere ne tremesse]]：好像空气都为它颤抖。tremesse 是 tremare 的虚拟式。</li></ul>\n<p>parea = pareva，又是省掉 -v- 的未完成过去时（第 12 课的 partia）。</p>\n{{quiz:s1}}\n<h4>三、con 加名词：描写样子</h4>\n<p>con la test' alta e con rabbiosa fame：昂着头，带着狂暴的饥饿。con + 名词描写动作的方式。</p>\n<ul><li>[[test' alta]] = testa alta：省音，高昂的头。</li><li>[[rabbiosa fame]]：fame（饥饿）是阴性，所以形容词是 -a。</li></ul>\n{{quiz:s2}}\n<h4>四、ne：为此</h4>\n<p>l'aere ne tremesse：空气为它颤抖。ne 是小代词，指前面说过的东西，意思是“因此、为它”。aere 是 aria（空气）的古体。</p>\n<div class=\"tip\">ne 在但丁里有好几种用法：“为此”“从那里”“其中”，还可以是介词 in + 冠词（ne la = nella）。看上下文判断。</div>\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍。背的时候连上前面学过的诗行，一直从第 1 行背到第 48 行。</p><p>读一读：去《地狱篇》第一歌，读第 46–48 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "p1",
+    "sec": "s1",
+    "q": "questi 指谁？",
+    "de": "<<Questi>> parea che contra me venisse",
+    "opts": [
+     "太阳",
+     "狮子",
+     "但丁"
+    ],
+    "why": "古代的单数主语代词，指上一节的 leone。",
+    "ans": 1
+   },
+   {
+    "id": "p2",
+    "sec": "s1",
+    "q": "venisse 为什么用虚拟式？",
+    "de": "parea che contra me <<venisse>>",
+    "opts": [
+     "在 parea che 后面，事情不确定",
+     "因为是将来",
+     "因为是命令"
+    ],
+    "why": "“好像”的内容用虚拟式。",
+    "ans": 0
+   },
+   {
+    "id": "p3",
+    "sec": "s2",
+    "q": "test' 补全是？",
+    "de": "con la <<test'>> alta",
+    "opts": [
+     "testo",
+     "teste",
+     "testa"
+    ],
+    "why": "testa 的 -a 碰上 alta 的 a-。",
+    "ans": 2
+   },
+   {
+    "id": "p4",
+    "sec": "s2",
+    "q": "rabbiosa 为什么是 -a？",
+    "de": "con <<rabbiosa>> fame",
+    "opts": [
+     "它是副词",
+     "fame 是阴性",
+     "它修饰狮子"
+    ],
+    "why": "fame（饥饿）是阴性名词。",
+    "ans": 1
+   },
+   {
+    "id": "p5",
+    "sec": "s3",
+    "q": "aere 今天怎么说？",
+    "de": "l'<<aere>> ne tremesse",
+    "opts": [
+     "aria",
+     "aereo",
+     "terra"
+    ],
+    "why": "aere 是 aria 的古体，空气。",
+    "ans": 0
+   },
+   {
+    "id": "p6",
+    "sec": "s3",
+    "q": "parea 的完整形式？",
+    "de": "sì che <<parea>>",
+    "opts": [
+     "parve",
+     "pare",
+     "pareva"
+    ],
+    "why": "未完成过去时省掉 -v-。",
+    "ans": 2
+   }
+  ]
+ },
+ {
+  "id": "t17",
+  "t": "第 49–51 行：母狼",
+  "de": "Ed una lupa",
+  "min": 45,
+  "html": "<p>[[Ed{=还有} una{=一只} lupa{=母狼}, che{rel:=它} di{=以} tutte{=一切} brame{=贪欲}]]</p><p>[[sembiava{=看来} carca{=满载} ne{in:=在} la{=那} sua{=它的} magrezza{=消瘦里},]]</p><p>[[e{=并且} molte{=许多} genti{=人} fé{=使得} già{=已经} viver{=活得} grame{=悲惨},]]</p><p>还有一只母狼，瘦得皮包骨，看上去却满载着一切贪欲；它已经让许多人活得悲惨。</p>\n<p>第三只野兽，也是最可怕的一只。这一节学 ed、过去分词作形容词、以及 fare + 不定式。</p>\n<h4>一、ed：元音前的 e</h4>\n<p>Ed una lupa：还有一只母狼。e（和）在元音前常写成 ed，读起来不会两个元音撞在一起。同样，o（或者）在元音前写成 od（第 22 课会看到 od ombra）。</p>\n<h4>二、carca：满载的</h4>\n<p>che di tutte brame sembiava carca ne la sua magrezza：它瘦骨嶙峋，看来却满载着一切贪欲。</p>\n<ul><li>[[sembiava]] = sembrava，看起来。</li><li>[[carca]] = carica，满载的，阴性跟 lupa 一致。</li><li>[[di tutte brame]]：用一切贪欲。di 表示内容：满载着什么。</li><li>[[ne la sua magrezza]] = nella sua magrezza：在它的瘦里。</li></ul>\n<p>越吃越饿，越瘦越贪：这就是贪婪。</p>\n{{quiz:s1}}\n<h4>三、fare + 不定式：使某人做某事</h4>\n<p>e molte genti fé già viver grame：它已经使许多人活得悲惨。</p>\n<ul><li>[[fé]] = fece，fare 的远过去时第三人称单数，截尾并加重音。</li><li>fé viver：使……生活。fare + 不定式 = 让、使。</li><li>[[grame]]：悲惨的，阴性复数，跟 genti 一致。</li></ul>\n<div class=\"scroll\"><table class=\"tbl\"><tbody>\n<tr><td>fare + 不定式</td><td>使某人做</td><td>fé viver：使……活</td></tr>\n<tr><td>a + 不定式</td><td>去做</td><td>a dir：要说</td></tr>\n<tr><td>per + 不定式</td><td>正要；为了</td><td>fui per ritornar：正要回去</td></tr>\n</tbody></table></div>\n{{quiz:s2}}\n<h4>四、句子没有完</h4>\n<p>Ed una lupa 开头，到第 51 行还没有动词：这是一个悬着的主语。下一节用 questa（这一只）重新提起它，动词才出现。</p>\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍。背的时候连上前面学过的诗行，一直从第 1 行背到第 51 行。</p><p>读一读：去《地狱篇》第一歌，读第 49–51 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "q1",
+    "sec": "s1",
+    "q": "ed 为什么不写成 e？",
+    "de": "<<Ed>> una lupa",
+    "opts": [
+     "是古词“他”",
+     "后面是元音",
+     "表示强调"
+    ],
+    "why": "e 在元音前写成 ed。",
+    "ans": 1
+   },
+   {
+    "id": "q2",
+    "sec": "s1",
+    "q": "carca 今天怎么写？",
+    "de": "sembiava <<carca>>",
+    "opts": [
+     "carica",
+     "carta",
+     "cara"
+    ],
+    "why": "carca 是 carica 的古体，满载的。",
+    "ans": 0
+   },
+   {
+    "id": "q3",
+    "sec": "s2",
+    "q": "fé 的完整形式？",
+    "de": "molte genti <<fé>> già viver grame",
+    "opts": [
+     "fede",
+     "fu",
+     "fece"
+    ],
+    "why": "fare 的远过去时第三人称单数 fece，截尾。",
+    "ans": 2
+   },
+   {
+    "id": "q4",
+    "sec": "s2",
+    "q": "fé viver 是什么意思？",
+    "de": "<<fé>> già <<viver>> grame",
+    "opts": [
+     "相信生命",
+     "使……活",
+     "活了"
+    ],
+    "why": "fare + 不定式 = 使某人做。",
+    "ans": 1
+   },
+   {
+    "id": "q5",
+    "sec": "s3",
+    "q": "grame 跟哪个词一致？",
+    "de": "molte genti fé già viver <<grame>>",
+    "opts": [
+     "genti",
+     "lupa",
+     "brame"
+    ],
+    "why": "阴性复数，修饰 genti：许多人活得悲惨。",
+    "ans": 0
+   },
+   {
+    "id": "q6",
+    "sec": "s3",
+    "q": "这句话的动词在哪里？",
+    "de": "<<Ed una lupa>>",
+    "opts": [
+     "第 49 行",
+     "没有动词",
+     "下一节"
+    ],
+    "why": "主语悬着，下一节用 questa 重提，动词 porse 才出现。",
+    "ans": 2
+   }
+  ]
+ },
+ {
+  "id": "t18",
+  "t": "第 52–54 行：失去高处的希望",
+  "de": "ch'io perdei la speranza de l'altezza",
+  "min": 40,
+  "html": "<p>[[questa{=这只（母狼）} mi{=给我} porse{=带来} tanto{=那么多} di{=的} gravezza{=沉重}]]</p><p>[[con{=随着} la{=那} paura{=恐惧} ch{rel:=它}'uscia{=散发出来} di{=从} sua{=它的} vista{=样子},]]</p><p>[[ch{cong:=以至于}'io{=我} perdei{=失去} la{=那} speranza{=希望} de{=…的} l{la:=那}'altezza{=高处}.]]</p><p>它带着从它模样里散发出来的恐惧，给了我那样沉重的压迫，让我失去了登上高处的希望。</p>\n<p>母狼的句子在这里完成。学指示代词重提主语、以及 tanto … che 的结构。</p>\n<h4>一、questa：重提主语</h4>\n<p>questa mi porse tanto di gravezza：这一只给了我那么多的沉重。questa 把上一节悬着的 una lupa 接回来。说长句时先说主语，插入描写，再用代词重提：口语里也常这样。</p>\n<p>porse：porgere（递给、带来）的远过去时，不规则。</p>\n<h4>二、tanto di … che：那么多……以至于</h4>\n<p>tanto di gravezza：那么多的沉重。tanto di + 名词 = 那么多的。第 54 行的 ch'io perdei 是结果：以至于我失去了。</p>\n<p>第 7 行学过 tant'è amara che：同样是 tanto … che。</p>\n{{quiz:s1}}\n<h4>三、uscia：又是省掉 -v-</h4>\n<p>con la paura ch'uscia di sua vista：伴着从它样子里散发出来的恐惧。uscia = usciva，uscire（出去）的未完成过去时。di sua vista：从它的样子。</p>\n<p>注意：sua vista 前面没有冠词。古代意大利语里物主形容词前可以不加冠词。</p>\n{{quiz:s2}}\n<h4>四、perdei：规则的远过去时</h4>\n<p>ch'io perdei la speranza de l'altezza：以至于我失去了到达高处的希望。perdei 是 perdere 的远过去时第一人称：-ere 动词的规则词尾是 -ei。</p>\n<div class=\"scroll\"><table class=\"tbl\"><thead><tr><th>动词类</th><th>我（远过去时）</th></tr></thead><tbody>\n<tr><td>-are</td><td>-ai：ritrovai、guardai</td></tr>\n<tr><td>-ere</td><td>-ei：perdei</td></tr>\n<tr><td>-ire</td><td>-ii：partii</td></tr>\n</tbody></table></div>\n<p>de l'altezza = dell'altezza：山的高处，也就是得救。</p>\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍。背的时候连上前面学过的诗行，一直从第 1 行背到第 54 行。</p><p>读一读：去《地狱篇》第一歌，读第 52–54 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "r1",
+    "sec": "s1",
+    "q": "questa 指谁？",
+    "de": "<<questa>> mi porse",
+    "opts": [
+     "恐惧",
+     "母狼",
+     "狮子"
+    ],
+    "why": "重提上一节的 una lupa。",
+    "ans": 1
+   },
+   {
+    "id": "r2",
+    "sec": "s1",
+    "q": "tanto di gravezza 是什么意思？",
+    "de": "<<tanto di>> gravezza",
+    "opts": [
+     "那么多的沉重",
+     "很沉的东西",
+     "沉重地"
+    ],
+    "why": "tanto di + 名词 = 那么多的。",
+    "ans": 0
+   },
+   {
+    "id": "r3",
+    "sec": "s2",
+    "q": "uscia 的完整形式？",
+    "de": "ch'<<uscia>> di sua vista",
+    "opts": [
+     "uscì",
+     "esce",
+     "usciva"
+    ],
+    "why": "未完成过去时省掉 -v-。",
+    "ans": 2
+   },
+   {
+    "id": "r4",
+    "sec": "s2",
+    "q": "sua vista 里缺了什么？",
+    "de": "di <<sua>> vista",
+    "opts": [
+     "动词",
+     "冠词",
+     "介词"
+    ],
+    "why": "今天说 dalla sua vista；古代物主前可以不加冠词。",
+    "ans": 1
+   },
+   {
+    "id": "r5",
+    "sec": "s3",
+    "q": "perdei 是谁失去？",
+    "de": "ch'io <<perdei>>",
+    "opts": [
+     "我",
+     "他",
+     "我们"
+    ],
+    "why": "-ei 是 -ere 动词远过去时第一人称单数。",
+    "ans": 0
+   },
+   {
+    "id": "r6",
+    "sec": "s3",
+    "q": "de l'altezza 指什么？",
+    "de": "la speranza <<de l'altezza>>",
+    "opts": [
+     "天空",
+     "母狼的身高",
+     "山的高处"
+    ],
+    "why": "到达山顶的希望。",
+    "ans": 2
+   }
+  ]
+ },
+ {
+  "id": "t19",
+  "t": "第 55–57 行：输光的人",
+  "de": "E qual è quei che volontieri acquista",
+  "min": 45,
+  "html": "<p>[[E{=而} qual{=正如} è{=是} quei{=那个人} che{rel:=他} volontieri{=乐意地} acquista{=聚敛},]]</p><p>[[e{=而} giugne{=来到} 'l{il:=那} tempo{=时刻} che{rel:=它} perder{=失去} lo{pron:=他} face{=使},]]</p><p>[[che{rel:=他} 'n{=在} tutti{=所有} suoi{=他的} pensier{=思绪} piange{=哭泣} e{=并} s{=自己}'attrista{=悲伤};]]</p><p>就像一个乐于聚敛的人，到了让他失去一切的时刻，他满心都在哭泣、悲伤；</p>\n<p>一个比喻：像一个乐于聚敛的人，到了失去一切的时刻，满心哭泣。学 qual … tal、一般现在时、和反身动词。</p>\n<h4>一、qual … tal：正如……也</h4>\n<p>E qual è quei che volontieri acquista：正如那个乐于聚敛的人。下一节开头的 tal（这样）与它呼应：qual … tal = 正如……我也这样。这是但丁比喻的标准句式。</p>\n<p>quei：古代单数代词“那个人”，和 questi（这个人）相对。</p>\n{{quiz:s1}}\n<h4>二、比喻用现在时</h4>\n<p>acquista、giugne、face、piange：比喻里的人不是某次真实的经历，而是一般情况，所以用现在时。</p>\n<ul><li>[[giugne]] = giunge，到来。</li><li>[[face]] = fa，古体。perder lo face：使他失去。lo 是“他”。</li></ul>\n<p>注意：fare + 不定式在这里又出现了（第 17 课），只是 lo 插在中间：perder lo face = lo fa perdere。</p>\n{{quiz:s2}}\n<h4>三、反身动词：s'attrista</h4>\n<p>che 'n tutti suoi pensier piange e s'attrista：他在所有念头里哭泣、悲伤。s'attrista = si attrista，attristarsi（使自己悲伤）。</p>\n<p>反身动词在词典里以 -si 结尾：attristarsi、partirsi、ritrovarsi。变位时 si 变成跟主语一致的小代词：</p>\n<div class=\"scroll\"><table class=\"tbl\"><tbody>\n<tr><td>io</td><td>mi attristo</td></tr>\n<tr><td>tu</td><td>ti attristi</td></tr>\n<tr><td>lui</td><td>si attrista</td></tr>\n</tbody></table></div>\n<p>第 1 课的 mi ritrovai 就是 ritrovarsi。</p>\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍。背的时候连上前面学过的诗行，一直从第 1 行背到第 57 行。</p><p>读一读：去《地狱篇》第一歌，读第 55–57 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "s1q",
+    "sec": "s1",
+    "q": "qual 和下一节哪个词呼应？",
+    "de": "E <<qual>> è quei",
+    "opts": [
+     "quando",
+     "tal",
+     "che"
+    ],
+    "why": "qual … tal：正如……也这样。",
+    "ans": 1
+   },
+   {
+    "id": "s2q",
+    "sec": "s1",
+    "q": "quei 指谁？",
+    "de": "qual è <<quei>> che volontieri acquista",
+    "opts": [
+     "一个聚敛的人",
+     "但丁",
+     "母狼"
+    ],
+    "why": "比喻里的那个人。",
+    "ans": 0
+   },
+   {
+    "id": "s3q",
+    "sec": "s2",
+    "q": "为什么用现在时？",
+    "de": "che volontieri <<acquista>>",
+    "opts": [
+     "事情正在发生",
+     "表示将来",
+     "比喻说的是一般情况"
+    ],
+    "why": "比喻用一般现在时。",
+    "ans": 2
+   },
+   {
+    "id": "s4q",
+    "sec": "s2",
+    "q": "face 今天怎么说？",
+    "de": "perder lo <<face>>",
+    "opts": [
+     "faceva",
+     "fa",
+     "faccia"
+    ],
+    "why": "face 是 fa 的古体。",
+    "ans": 1
+   },
+   {
+    "id": "s5q",
+    "sec": "s3",
+    "q": "s'attrista 的不定式？",
+    "de": "piange e <<s'attrista>>",
+    "opts": [
+     "attristarsi",
+     "attristare",
+     "tristo"
+    ],
+    "why": "反身动词以 -si 结尾。",
+    "ans": 0
+   },
+   {
+    "id": "s6q",
+    "sec": "s3",
+    "q": "'n 是哪个词？",
+    "de": "che <<'n>> tutti suoi pensier",
+    "opts": [
+     "non",
+     "un",
+     "in"
+    ],
+    "why": "in 的 i 被省掉。",
+    "ans": 2
+   }
+  ]
+ },
+ {
+  "id": "t20",
+  "t": "第 58–60 行：太阳沉默的地方",
+  "de": "mi ripigneva là dove 'l sol tace",
+  "min": 40,
+  "html": "<p>[[tal{=这样} mi{=使我} fece{=使得} la{=那} bestia{=野兽} sanza{=没有} pace{=安宁},]]</p><p>[[che{rel:=它}, venendomi{=朝我走来} 'ncontro{=迎面}, a{=一} poco{=点} a{=一} poco{=点}]]</p><p>[[mi{=把我} ripigneva{=推回} là{=那里} dove{=在那里} 'l{il:=那} sol{=太阳} tace{=沉默}.]]</p><p>那不得安宁的野兽也让我变成这样：它迎面朝我走来，一点一点把我推回太阳沉默的地方。</p>\n<p>比喻的后半：母狼一点点把我推回太阳沉默的地方。学动名词和 a poco a poco。</p>\n<h4>一、tal：比喻落地</h4>\n<p>tal mi fece la bestia sanza pace：那没有安宁的野兽使我变成这样。tal 回应上一节的 qual。fece 是 fare 的远过去时（第 17 课的 fé 是它的截尾形式）。</p>\n<p>sanza = senza，没有。但丁常用 sanza。</p>\n{{quiz:s1}}\n<h4>二、动名词：-ando、-endo</h4>\n<p>venendomi 'ncontro：朝我迎面走来。venendo 是 venire 的动名词，表示同时进行的动作；mi 贴在后面：venendomi。</p>\n<div class=\"scroll\"><table class=\"tbl\"><tbody>\n<tr><td>-are</td><td>-ando</td><td>guardando</td></tr>\n<tr><td>-ere / -ire</td><td>-endo</td><td>venendo、piangendo</td></tr>\n</tbody></table></div>\n<p>小代词贴在动名词、不定式、命令式的后面，连写成一个词。</p>\n<h4>三、a poco a poco：一点一点</h4>\n<p>a poco a poco：一点点地。今天也这么说。ripigneva = respingeva，推回去，未完成过去时：持续的推。</p>\n{{quiz:s2}}\n<h4>四、太阳沉默</h4>\n<p>là dove 'l sol tace：太阳沉默的地方，也就是黑暗的森林。用听觉写视觉，叫通感。第 1 课的“黑暗的森林”在这里换了一种说法。</p>\n<p>tace：tacere（沉默）的现在时：那个地方的状态，一直如此。</p>\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍。背的时候连上前面学过的诗行，一直从第 1 行背到第 60 行。</p><p>读一读：去《地狱篇》第一歌，读第 58–60 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "t1q",
+    "sec": "s1",
+    "q": "sanza 今天怎么写？",
+    "de": "la bestia <<sanza>> pace",
+    "opts": [
+     "sana",
+     "senza",
+     "santa"
+    ],
+    "why": "sanza 是 senza 的古体，没有。",
+    "ans": 1
+   },
+   {
+    "id": "t2q",
+    "sec": "s1",
+    "q": "fece 的不定式？",
+    "de": "tal mi <<fece>>",
+    "opts": [
+     "fare",
+     "finire",
+     "fendere"
+    ],
+    "why": "fare 的远过去时第三人称单数。",
+    "ans": 0
+   },
+   {
+    "id": "t3q",
+    "sec": "s2",
+    "q": "venendomi 拆开是？",
+    "de": "<<venendomi>> 'ncontro",
+    "opts": [
+     "venire + mi",
+     "venendo + ci",
+     "venendo + mi"
+    ],
+    "why": "动名词后面贴上小代词 mi。",
+    "ans": 2
+   },
+   {
+    "id": "t4q",
+    "sec": "s2",
+    "q": "a poco a poco 是什么意思？",
+    "de": "<<a poco a poco>>",
+    "opts": [
+     "马上",
+     "一点一点地",
+     "很少"
+    ],
+    "why": "逐渐地。",
+    "ans": 1
+   },
+   {
+    "id": "t5q",
+    "sec": "s3",
+    "q": "dove 'l sol tace 指哪里？",
+    "de": "là dove 'l sol <<tace>>",
+    "opts": [
+     "黑暗的森林",
+     "山顶",
+     "天空"
+    ],
+    "why": "太阳沉默的地方：没有光。",
+    "ans": 0
+   },
+   {
+    "id": "t6q",
+    "sec": "s3",
+    "q": "ripigneva 是哪个时态？",
+    "de": "mi <<ripigneva>>",
+    "opts": [
+     "远过去时",
+     "现在时",
+     "未完成过去时"
+    ],
+    "why": "-eva 词尾：持续地推回。",
+    "ans": 2
+   }
+  ]
+ },
+ {
+  "id": "t21",
+  "t": "第 61–63 行：一个人出现了",
+  "de": "chi per lungo silenzio parea fioco",
+  "min": 45,
+  "html": "<p>[[Mentre{=正当} ch{cong:=（当）}'i{io:=我}' rovinava{=跌落} in{=向} basso{=低的} loco{=地方},]]</p><p>[[dinanzi{=在…前} a{=向} li{=那} occhi{=眼睛} mi{=对我} si{=（自己）} fu{=（被）} offerto{=呈现}]]</p><p>[[chi{=一个人} per{=因为} lungo{=长久的} silenzio{=沉默} parea{=显得} fioco{=微弱}.]]</p><p>正当我向低处跌落的时候，眼前出现了一个人，他因长久的沉默，显得声音微弱。</p>\n<p>正在往下跌的时候，一个人出现在眼前。学 mentre、被动结构 si fu offerto、以及作主语的 chi。</p>\n<h4>一、mentre che：正当</h4>\n<p>Mentre ch'i' rovinava in basso loco：正当我跌向低处的时候。mentre che = mentre，“正当”，后面常跟未完成过去时：背景动作。</p>\n<ul><li>[[i']] = io，截尾加撇号。</li><li>[[rovinava]]：rovinare，跌落，第一人称未完成过去时（古代 io 也用 -a 结尾，今天是 -o：rovinavo）。</li><li>[[in basso loco]]：向低处。loco = luogo，古体。</li></ul>\n{{quiz:s1}}\n<h4>二、mi si fu offerto：被呈现给我</h4>\n<p>dinanzi a li occhi mi si fu offerto：在我眼前出现了。offerto 是 offrire（提供）的过去分词；si fu offerto 是古代的被动 / 反身结构：“自己呈现了”。mi：给我。</p>\n<p>a li occhi = agli occhi。dinanzi：在前面（第 12 课）。</p>\n<h4>三、chi：那个……的人</h4>\n<p>chi per lungo silenzio parea fioco：一个因长久沉默而显得声音微弱的人。chi = colui che，“那个……的人”，自带先行词。</p>\n<div class=\"tip\">che 前面要有名词；chi 自己就是“那个人”。chi 也是疑问词“谁”。</div>\n{{quiz:s2}}\n<h4>四、沉默而微弱</h4>\n<p>per lungo silenzio：因为长久的沉默。per 表示原因。fioco：微弱的，嘶哑的。注家争论：是声音微弱，还是身影模糊？是维吉尔死后千年的沉默，还是人类长久没听理性的话？</p>\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍。背的时候连上前面学过的诗行，一直从第 1 行背到第 63 行。</p><p>读一读：去《地狱篇》第一歌，读第 61–63 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "u1",
+    "sec": "s1",
+    "q": "mentre 后面常用哪个时态？",
+    "de": "<<Mentre>> ch'i' rovinava",
+    "opts": [
+     "将来时",
+     "未完成过去时",
+     "远过去时"
+    ],
+    "why": "mentre 引出背景动作。",
+    "ans": 1
+   },
+   {
+    "id": "u2",
+    "sec": "s1",
+    "q": "loco 今天怎么写？",
+    "de": "in basso <<loco>>",
+    "opts": [
+     "luogo",
+     "lago",
+     "locale"
+    ],
+    "why": "loco 是 luogo 的古体。",
+    "ans": 0
+   },
+   {
+    "id": "u3",
+    "sec": "s2",
+    "q": "offerto 是什么形式？",
+    "de": "mi si fu <<offerto>>",
+    "opts": [
+     "名词",
+     "现在时",
+     "offrire 的过去分词"
+    ],
+    "why": "offrire → offerto。",
+    "ans": 2
+   },
+   {
+    "id": "u4",
+    "sec": "s2",
+    "q": "chi 在这里是什么意思？",
+    "de": "<<chi>> per lungo silenzio",
+    "opts": [
+     "因为",
+     "那个……的人",
+     "谁？"
+    ],
+    "why": "chi = colui che。",
+    "ans": 1
+   },
+   {
+    "id": "u5",
+    "sec": "s3",
+    "q": "per 在这里表示？",
+    "de": "<<per>> lungo silenzio",
+    "opts": [
+     "原因",
+     "目的",
+     "穿过"
+    ],
+    "why": "因为长久的沉默。",
+    "ans": 0
+   },
+   {
+    "id": "u6",
+    "sec": "s3",
+    "q": "fioco 修饰谁？",
+    "de": "parea <<fioco>>",
+    "opts": [
+     "沉默",
+     "眼睛",
+     "出现的那个人"
+    ],
+    "why": "那个人显得微弱。",
+    "ans": 2
+   }
+  ]
+ },
+ {
+  "id": "t22",
+  "t": "第 64–66 行：Miserere",
+  "de": "Miserere di me",
+  "min": 45,
+  "html": "<p>[[Quando{=当} vidi{=我看见} costui{=这个人} nel{=在…里} gran{=大的} diserto{=荒野},]]</p><p>[[«Miserere{=怜悯（拉丁语）} di{=对} me{=我}», gridai{=我喊道} a{=对} lui{=他},]]</p><p>[[«qual{=无论} che{=（何）} tu{=你} sii{=是}, od{=或者} ombra{=亡魂} od{=或者} omo{=人} certo{=真实的}!».]]</p><p>我在那片大荒野里看见他，就向他喊道：“可怜我吧，无论你是亡魂，还是真实的人！”</p>\n<p>但丁的第一句话，是一句拉丁文的祈祷。学 costui、命令式之外的祈求，以及 od … od。</p>\n<h4>一、costui：这个人</h4>\n<p>Quando vidi costui nel gran diserto：当我在大荒野里看见这个人。costui 是“这个人”，宾格也可用。diserto = deserto，荒野。gran = grande，截尾。</p>\n<h4>二、Miserere：拉丁语</h4>\n<p>Miserere di me：可怜我吧。Miserere 是拉丁语“怜悯”的命令式，来自《诗篇》第 51 篇。但丁在意大利语里嵌了一个拉丁词，后面却接意大利语的 di me。</p>\n<p>全诗第一句直接引语，就是一句求救的祷告。</p>\n{{quiz:s1}}\n<h4>三、gridai：远过去时第一人称</h4>\n<p>gridai a lui：我对他喊。-ai 是 -are 动词远过去时第一人称（第 1 课的 ritrovai）。</p>\n<h4>四、qual che tu sii：无论你是谁</h4>\n<p>qual che tu sii, od ombra od omo certo：无论你是什么，是亡魂还是真实的人。</p>\n<ul><li>qual che = qualunque，无论什么。后面用虚拟式。</li><li>[[sii]]：essere 的虚拟式现在时第二人称，今天是 sia。</li><li>od … od：或者……或者。od 是 o 在元音前的形式（第 17 课的 ed）。</li><li>[[omo]] = uomo，古体。[[certo]]：确实的，真实的。</li></ul>\n{{quiz:s2}}\n<h4>五、ombra：影子与亡魂</h4>\n<p>ombra 本义是影子，在《神曲》里指死者的灵魂：他们没有身体，像影子。全诗这个词出现上百次。</p>\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍。背的时候连上前面学过的诗行，一直从第 1 行背到第 66 行。</p><p>读一读：去《地狱篇》第一歌，读第 64–66 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "v1",
+    "sec": "s1",
+    "q": "Miserere 是哪种语言？",
+    "de": "«<<Miserere>> di me»",
+    "opts": [
+     "希腊语",
+     "拉丁语",
+     "意大利语"
+    ],
+    "why": "拉丁语，来自《诗篇》。",
+    "ans": 1
+   },
+   {
+    "id": "v2",
+    "sec": "s1",
+    "q": "diserto 今天怎么写？",
+    "de": "nel gran <<diserto>>",
+    "opts": [
+     "deserto",
+     "disegno",
+     "diritto"
+    ],
+    "why": "i 和 e 互换：deserto，荒野。",
+    "ans": 0
+   },
+   {
+    "id": "v3",
+    "sec": "s2",
+    "q": "sii 是哪个动词？",
+    "de": "qual che tu <<sii>>",
+    "opts": [
+     "sapere",
+     "stare",
+     "essere"
+    ],
+    "why": "essere 的虚拟式第二人称。",
+    "ans": 2
+   },
+   {
+    "id": "v4",
+    "sec": "s2",
+    "q": "od … od 是什么意思？",
+    "de": "<<od>> ombra <<od>> omo certo",
+    "opts": [
+     "既不……也不",
+     "或者……或者",
+     "和……和"
+    ],
+    "why": "o 在元音前写作 od。",
+    "ans": 1
+   },
+   {
+    "id": "v5",
+    "sec": "s3",
+    "q": "ombra 在《神曲》里常指？",
+    "de": "od <<ombra>>",
+    "opts": [
+     "亡魂",
+     "树荫",
+     "黑夜"
+    ],
+    "why": "死者的灵魂。",
+    "ans": 0
+   },
+   {
+    "id": "v6",
+    "sec": "s3",
+    "q": "omo 今天怎么写？",
+    "de": "od <<omo>> certo",
+    "opts": [
+     "omaggio",
+     "ormai",
+     "uomo"
+    ],
+    "why": "古体：omo = uomo。",
+    "ans": 2
+   }
+  ]
+ },
+ {
+  "id": "t23",
+  "t": "第 67–69 行：我曾经是人",
+  "de": "Non omo, omo già fui",
+  "min": 40,
+  "html": "<p>[[Rispuosemi{=他回答我}: «Non{=不（是）} omo{=人}, omo{=人} già{=曾经} fui{=我是},]]</p><p>[[e{=而} li{=那} parenti{=父母} miei{=我的} furon{=是} lombardi{=伦巴第人},]]</p><p>[[mantoani{=曼托瓦人} per{=按} patrïa{=故乡} ambedui{=两人都}.]]</p><p>他回答我：“不是人，我曾经是人；我的父母是伦巴第人，两人的故乡都是曼托瓦。</p>\n<p>维吉尔的第一句话：不是人，曾经是人。学远过去时 fui、复数的远过去时 furon、和形容词作表语。</p>\n<h4>一、rispuosemi：回答我</h4>\n<p>Rispuosemi = mi rispose，他回答我。远过去时后面也可以贴小代词：古代诗歌常这样写，今天不行。rispuose 是 rispose 的古体（rispondere）。</p>\n<h4>二、Non omo, omo già fui</h4>\n<p>Non omo, omo già fui：不是人，我曾经是人。省略了动词的第一句和完整的第二句并列。fui 是 essere 远过去时第一人称：已经结束的状态。</p>\n<p>这句话回答上一节的“或者亡魂，或者真人”：是亡魂。</p>\n{{quiz:s1}}\n<h4>三、furon：他们是</h4>\n<p>e li parenti miei furon lombardi：我的父母是伦巴第人。furon = furono，essere 远过去时第三人称复数。</p>\n<div class=\"scroll\"><table class=\"tbl\"><thead><tr><th>essere 远过去时</th><th></th></tr></thead><tbody>\n<tr><td>io fui</td><td>noi fummo</td></tr>\n<tr><td>tu fosti</td><td>voi foste</td></tr>\n<tr><td>lui fu</td><td>loro furono</td></tr>\n</tbody></table></div>\n<p>parenti：父母（不是“亲戚”）。li = i，古代的复数冠词。物主形容词 miei 放在名词后面。</p>\n{{quiz:s2}}\n<h4>四、mantoani per patrïa ambedui</h4>\n<p>mantoani per patrïa ambedui：两人都是曼托瓦人。per patrïa：按故乡。ambedui = ambedue，两人都。</p>\n<p>patrïa 上的两点叫分音符，表示 i 和 a 分开读，多一个音节：pa-tri-a。这是为了凑够十一个音节。</p>\n<div class=\"tip\">维吉尔生于曼托瓦附近，当时属于山南高卢；但丁按自己时代的说法称为伦巴第。</div>\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍。背的时候连上前面学过的诗行，一直从第 1 行背到第 69 行。</p><p>读一读：去《地狱篇》第一歌，读第 67–69 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "w1",
+    "sec": "s1",
+    "q": "Rispuosemi 拆开是？",
+    "de": "<<Rispuosemi>>",
+    "opts": [
+     "mi risposi",
+     "mi rispose",
+     "rispondi mi"
+    ],
+    "why": "远过去时 rispuose + 小代词 mi。",
+    "ans": 1
+   },
+   {
+    "id": "w2",
+    "sec": "s1",
+    "q": "omo già fui 是什么意思？",
+    "de": "omo già <<fui>>",
+    "opts": [
+     "我曾经是人",
+     "我将是人",
+     "我是人"
+    ],
+    "why": "fui：essere 远过去时第一人称。",
+    "ans": 0
+   },
+   {
+    "id": "w3",
+    "sec": "s2",
+    "q": "furon 的完整形式？",
+    "de": "<<furon>> lombardi",
+    "opts": [
+     "fuoro",
+     "fossero",
+     "furono"
+    ],
+    "why": "截尾：furono。",
+    "ans": 2
+   },
+   {
+    "id": "w4",
+    "sec": "s2",
+    "q": "parenti 在这里是？",
+    "de": "li <<parenti>> miei",
+    "opts": [
+     "朋友",
+     "父母",
+     "亲戚"
+    ],
+    "why": "古义和今天一样，常指父母。",
+    "ans": 1
+   },
+   {
+    "id": "w5",
+    "sec": "s3",
+    "q": "patrïa 上的分音符表示？",
+    "de": "per <<patrïa>>",
+    "opts": [
+     "i 和 a 分开读",
+     "重音在 i 上",
+     "要省略 i"
+    ],
+    "why": "分开读，多一个音节。",
+    "ans": 0
+   },
+   {
+    "id": "w6",
+    "sec": "s3",
+    "q": "ambedui 是什么意思？",
+    "de": "mantoani per patrïa <<ambedui>>",
+    "opts": [
+     "两次",
+     "两地",
+     "两人都"
+    ],
+    "why": "ambedue：两者都。",
+    "ans": 2
+   }
+  ]
+ },
+ {
+  "id": "t24",
+  "t": "第 70–72 行：虚假的神",
+  "de": "nel tempo de li dèi falsi e bugiardi",
+  "min": 50,
+  "html": "<p>[[Nacqui{=我出生} sub{=在…之下（拉丁语）} Iulio{=尤利乌斯} ancor{=尽管} che{cong:=（尽管）} fosse{=是} tardi{=晚},]]</p><p>[[e{=而} vissi{=我生活} a{=在} Roma{=罗马} sotto{=在…治下} 'l{il:=那} buono{=贤明的} Augusto{=奥古斯都}]]</p><p>[[nel{=在…里} tempo{=时代} de{=…的} li{=那些} dèi{=神} falsi{=虚假的} e{=和} bugiardi{=说谎的}.]]</p><p>我生在尤利乌斯的时代，虽然已经晚了；我在贤明的奥古斯都治下生活在罗马，那是虚假而说谎的诸神的时代。</p>\n<p>维吉尔的出生和时代。学 nacqui / vissi 两个不规则远过去时、ancor che + 虚拟式，然后把第 37–72 行通读一遍。</p>\n<h4>一、nacqui、vissi</h4>\n<p>Nacqui sub Iulio：我生于尤利乌斯治下。nacqui 是 nascere（出生）的远过去时第一人称；vissi 是 vivere（生活）的。两个都不规则，但很常见：</p>\n<div class=\"scroll\"><table class=\"tbl\"><tbody>\n<tr><td>nascere 出生</td><td>nacqui</td><td>nacque</td></tr>\n<tr><td>vivere 生活</td><td>vissi</td><td>visse</td></tr>\n<tr><td>vedere 看</td><td>vidi</td><td>vide</td></tr>\n</tbody></table></div>\n<p>sub 是拉丁语介词“在……之下”：维吉尔说话带一点拉丁味。</p>\n{{quiz:s1}}\n<h4>二、ancor che + 虚拟式：尽管</h4>\n<p>ancor che fosse tardi：尽管已经晚了。ancor che = anche se，尽管；后面用虚拟式 fosse。意思是：维吉尔出生（公元前 70 年）时恺撒还没掌权，他没来得及在恺撒治下成名。</p>\n<h4>三、冠词与形容词的位置</h4>\n<p>sotto 'l buono Augusto：在贤明的奥古斯都治下。专有名词前加冠词和形容词，表示评价。li dèi = gli dei，诸神。falsi e bugiardi：虚假而说谎的，两个形容词放在名词后，阳性复数 -i。</p>\n{{quiz:s2}}\n<h4>四、通读第 37–72 行</h4>\n<p>到这里，你读完了第一歌的一半。回到精读，按这个顺序再读一遍：</p>\n<ol class=\"steps\"><li>找出三只野兽出场的三行：lonza（第 32 行）、leone（第 45 行）、lupa（第 49 行）。</li><li>找出所有 parea / parve（显得）：诗人只能看到“好像”。</li><li>找出远过去时：mosse、apparve、porse、perdei、gridai、rispuose、fui、nacqui、vissi，连起来是情节。</li><li>读第 55–60 行的比喻，找出 qual 和 tal。</li><li>打开注解，读维吉尔的生平。</li></ol>\n<p>下一段（第 73 行起），维吉尔会问但丁为什么不爬那座山，但丁会认出他是谁。</p>\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍。背的时候连上前面学过的诗行，一直从第 1 行背到第 72 行。</p><p>读一读：去《地狱篇》第一歌，读第 70–72 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "x1",
+    "sec": "s1",
+    "q": "nacqui 的不定式？",
+    "de": "<<Nacqui>> sub Iulio",
+    "opts": [
+     "nominare",
+     "nascere",
+     "nascondere"
+    ],
+    "why": "nascere 的远过去时第一人称。",
+    "ans": 1
+   },
+   {
+    "id": "x2",
+    "sec": "s1",
+    "q": "sub 是哪种语言？",
+    "de": "Nacqui <<sub>> Iulio",
+    "opts": [
+     "拉丁语",
+     "意大利语",
+     "英语"
+    ],
+    "why": "拉丁语介词，在……之下。",
+    "ans": 0
+   },
+   {
+    "id": "x3",
+    "sec": "s2",
+    "q": "ancor che 后面为什么用 fosse？",
+    "de": "ancor che <<fosse>> tardi",
+    "opts": [
+     "表示将来",
+     "表示命令",
+     "“尽管”后接虚拟式"
+    ],
+    "why": "让步从句用虚拟式。",
+    "ans": 2
+   },
+   {
+    "id": "x4",
+    "sec": "s2",
+    "q": "vissi 是什么意思？",
+    "de": "e <<vissi>> a Roma",
+    "opts": [
+     "我赢了",
+     "我生活过",
+     "我看见"
+    ],
+    "why": "vivere 的远过去时第一人称。",
+    "ans": 1
+   },
+   {
+    "id": "x5",
+    "sec": "s3",
+    "q": "li dèi 今天怎么说？",
+    "de": "<<li dèi>> falsi e bugiardi",
+    "opts": [
+     "gli dei",
+     "i dio",
+     "le dee"
+    ],
+    "why": "古代复数冠词 li = gli。",
+    "ans": 0
+   },
+   {
+    "id": "x6",
+    "sec": "s3",
+    "q": "bugiardi 为什么是 -i？",
+    "de": "falsi e <<bugiardi>>",
+    "opts": [
+     "它是副词",
+     "它是阴性",
+     "跟 dèi（阳性复数）一致"
+    ],
+    "why": "形容词跟名词同性同数。",
+    "ans": 2
+   }
+  ]
  }
 ]
