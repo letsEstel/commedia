@@ -12216,5 +12216,701 @@
     "ans": 2
    }
   ]
+ },
+ {
+  "id": "t141",
+  "t": "第四歌第 1–3 行：一声惊雷",
+  "de": "Ruppemi l'alto sonno ne la testa",
+  "min": 40,
+  "html": "<p>[[Ruppemi{=打断了我的} l{lo:=那}'alto{=沉沉的} sonno{=睡眠} ne{in:=在} la{=那} testa{=头里}]]</p><p>[[un{=一声} greve{=沉重的} truono{=雷鸣}, sì{=以至于} ch{cong:=（以至于）}'io{=我} mi{=（自己）} riscossi{=惊醒}]]</p><p>[[come{=像} persona{=人} ch{rel:=他}'è{=被} per{=靠} forza{=强力} desta{=唤醒};]]</p><p>一声沉重的雷鸣打断了我头脑里沉沉的睡眠，我一下惊醒过来，像一个被强行叫醒的人；</p>\n<p>但丁醒来，已在河对岸。学 ruppemi、truono、和 mi riscossi。</p>\n<h4>一、Ruppemi l'alto sonno ne la testa un greve truono</h4>\n<p>Ruppemi l'alto sonno ne la testa un greve truono：一声沉重的雷打破了我脑中深沉的睡眠。ruppemi = mi ruppe，rompere 远过去时贴 mi（第 96 课的 fecemi）。主语 un greve truono 在第二行。truono = tuono。greve：第 109 课。</p>\n{{quiz:s1}}\n<h4>二、sì ch'io mi riscossi</h4>\n<p>sì ch'io mi riscossi come persona ch'è per forza desta：我惊醒了，像一个被硬生生弄醒的人。riscuotersi：惊醒。per forza：被迫。desta：醒的（第 12 课的 desto）。</p>\n{{quiz:s2}}\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍，连上第四歌前面学过的诗行。</p><p>读一读：去《地狱篇》第四歌，读第 1–3 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "q1t",
+    "sec": "s1",
+    "q": "Ruppemi 拆开是？",
+    "de": "<<Ruppemi>>",
+    "opts": [
+     "mi rompe",
+     "mi ruppe",
+     "rompe + mi"
+    ],
+    "why": "远过去时贴 mi。",
+    "ans": 1
+   },
+   {
+    "id": "q2t",
+    "sec": "s1",
+    "q": "主语是什么？",
+    "de": "un greve <<truono>>",
+    "opts": [
+     "truono（雷）",
+     "sonno",
+     "testa"
+    ],
+    "why": "在第二行。",
+    "ans": 0
+   },
+   {
+    "id": "q3t",
+    "sec": "s2",
+    "q": "truono 今天怎么写？",
+    "de": "un greve <<truono>>",
+    "opts": [
+     "trono",
+     "turno",
+     "tuono"
+    ],
+    "why": "雷。",
+    "ans": 2
+   },
+   {
+    "id": "q4t",
+    "sec": "s2",
+    "q": "mi riscossi 是什么意思？",
+    "de": "io <<mi riscossi>>",
+    "opts": [
+     "我摇头",
+     "我惊醒",
+     "我收钱"
+    ],
+    "why": "riscuotersi。",
+    "ans": 1
+   },
+   {
+    "id": "q5t",
+    "sec": "s3",
+    "q": "per forza 是？",
+    "de": "<<per forza>> desta",
+    "opts": [
+     "被迫",
+     "用力",
+     "当然"
+    ],
+    "why": "强行。",
+    "ans": 0
+   },
+   {
+    "id": "q6t",
+    "sec": "s3",
+    "q": "desta 是什么意思？",
+    "de": "per forza <<desta>>",
+    "opts": [
+     "右边",
+     "唤醒",
+     "醒的"
+    ],
+    "why": "第 12 课。",
+    "ans": 2
+   }
+  ]
+ },
+ {
+  "id": "t142",
+  "t": "第四歌第 4–6 行：我在哪里",
+  "de": "per conoscer lo loco dov' io fossi",
+  "min": 35,
+  "html": "<p>[[e{=于是} l{lo:=那}'occhio{=眼睛} riposato{=歇过的} intorno{=四周} mossi{=转动},]]</p><p>[[dritto{=笔直} levato{=站起}, e{=并} fiso{=定睛} riguardai{=细看}]]</p><p>[[per{=为了} conoscer{=认出} lo{=那} loco{=地方} dov{=在那里}' io{=我} fossi{=在}.]]</p><p>我站直身子，把歇过的眼睛向四周转动，定睛细看，想认出自己在什么地方。</p>\n<p>学 intorno mossi、fiso、和间接疑问的虚拟式 fossi。</p>\n<h4>一、l'occhio riposato intorno mossi</h4>\n<p>e l'occhio riposato intorno mossi：我向四周转动休息过的眼睛。mossi：muovere 远过去时第一人称（第 14 课 mosse）。riposato：休息过的。</p>\n<h4>二、dritto levato, e fiso riguardai</h4>\n<p>dritto levato, e fiso riguardai：直身站起，定睛细看。fiso：凝视地（形容词作副词）。riguardai：第 112 课。</p>\n{{quiz:s1}}\n<h4>三、dov' io fossi</h4>\n<p>per conoscer lo loco dov' io fossi：想知道我在什么地方。间接疑问里可以用虚拟式 fossi：不确定。</p>\n{{quiz:s2}}\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍，连上第四歌前面学过的诗行。</p><p>读一读：去《地狱篇》第四歌，读第 4–6 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "r1t",
+    "sec": "s1",
+    "q": "mossi 是谁？",
+    "de": "intorno <<mossi>>",
+    "opts": [
+     "你们",
+     "我",
+     "他"
+    ],
+    "why": "远过去时第一人称。",
+    "ans": 1
+   },
+   {
+    "id": "r2t",
+    "sec": "s1",
+    "q": "fiso 是什么意思？",
+    "de": "e <<fiso>> riguardai",
+    "opts": [
+     "凝视地",
+     "固定的价格",
+     "物理"
+    ],
+    "why": "定睛。",
+    "ans": 0
+   },
+   {
+    "id": "r3t",
+    "sec": "s2",
+    "q": "fossi 为什么是虚拟式？",
+    "de": "dov' io <<fossi>>",
+    "opts": [
+     "命令",
+     "将来",
+     "间接疑问，不确定"
+    ],
+    "why": "不知道在哪。",
+    "ans": 2
+   },
+   {
+    "id": "r4t",
+    "sec": "s2",
+    "q": "riposato 是什么意思？",
+    "de": "l'occhio <<riposato>>",
+    "opts": [
+     "回答的",
+     "休息过的",
+     "放回的"
+    ],
+    "why": "睡过。",
+    "ans": 1
+   },
+   {
+    "id": "r5t",
+    "sec": "s3",
+    "q": "dritto levato 是？",
+    "de": "<<dritto levato>>",
+    "opts": [
+     "直身站起",
+     "右边举起",
+     "权利取消"
+    ],
+    "why": "起身。",
+    "ans": 0
+   },
+   {
+    "id": "r6t",
+    "sec": "s3",
+    "q": "per conoscer 是？",
+    "de": "<<per conoscer>>",
+    "opts": [
+     "通过认识",
+     "因为知道",
+     "为了知道"
+    ],
+    "why": "目的。",
+    "ans": 2
+   }
+  ]
+ },
+ {
+  "id": "t143",
+  "t": "第四歌第 7–9 行：深渊的边缘",
+  "de": "su la proda mi trovai de la valle d'abisso dolorosa",
+  "min": 35,
+  "html": "<p>[[Vero{=真的} è{=是} che{cong:=（说）} 'n{=在} su{=…上} la{=那} proda{=边缘} mi{=（自己）} trovai{=发现}]]</p><p>[[de{=…的} la{=那} valle{=山谷} d{=…的}'abisso{=深渊} dolorosa{=痛苦的}]]</p><p>[[che{rel:=它} 'ntrono{=轰鸣} accoglie{=汇聚} d{=…的}'infiniti{=无数的} guai{=哀号}.]]</p><p>说真的，我发现自己正站在痛苦深渊的山谷边上，那山谷汇聚着无数哀号的轰鸣。</p>\n<p>学 vero è che、proda、和 'ntrono。</p>\n<h4>一、Vero è che</h4>\n<p>Vero è che 'n su la proda mi trovai：事实是，我发现自己在边缘上。vero è che：事实是、诚然。proda：边、岸。mi trovai：第 1 课的 mi ritrovai。</p>\n{{quiz:s1}}\n<h4>二、de la valle d'abisso dolorosa</h4>\n<p>de la valle d'abisso dolorosa：那痛苦的深渊之谷。形容词 dolorosa 修饰 valle，被 d'abisso 隔开。</p>\n<p>che 'ntrono accoglie d'infiniti guai：它汇聚无数哀号，轰响如雷。'ntrono：雷鸣（和开头的 truono 同根）。accoglie：收拢。guai：第 102 课。</p>\n{{quiz:s2}}\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍，连上第四歌前面学过的诗行。</p><p>读一读：去《地狱篇》第四歌，读第 7–9 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "s1t",
+    "sec": "s1",
+    "q": "vero è che 是？",
+    "de": "<<Vero è che>>",
+    "opts": [
+     "如果是真的",
+     "事实是",
+     "真的吗"
+    ],
+    "why": "诚然。",
+    "ans": 1
+   },
+   {
+    "id": "s2t",
+    "sec": "s1",
+    "q": "proda 是什么？",
+    "de": "la <<proda>>",
+    "opts": [
+     "边缘",
+     "船头（今义）",
+     "证明"
+    ],
+    "why": "岸边。",
+    "ans": 0
+   },
+   {
+    "id": "s3t",
+    "sec": "s2",
+    "q": "dolorosa 修饰？",
+    "de": "la valle d'abisso <<dolorosa>>",
+    "opts": [
+     "abisso",
+     "proda",
+     "valle"
+    ],
+    "why": "阴性单数。",
+    "ans": 2
+   },
+   {
+    "id": "s4t",
+    "sec": "s2",
+    "q": "'ntrono 是什么？",
+    "de": "che <<'ntrono>>",
+    "opts": [
+     "进入",
+     "雷鸣",
+     "宝座"
+    ],
+    "why": "雷鸣。",
+    "ans": 1
+   },
+   {
+    "id": "s5t",
+    "sec": "s3",
+    "q": "accoglie 是什么意思？",
+    "de": "<<accoglie>>",
+    "opts": [
+     "收拢",
+     "欢迎（只是）",
+     "摘"
+    ],
+    "why": "汇聚。",
+    "ans": 0
+   },
+   {
+    "id": "s6t",
+    "sec": "s3",
+    "q": "guai 在这里是？",
+    "de": "infiniti <<guai>>",
+    "opts": [
+     "麻烦",
+     "保镖",
+     "哀号"
+    ],
+    "why": "第 102 课。",
+    "ans": 2
+   }
+  ]
+ },
+ {
+  "id": "t144",
+  "t": "第四歌第 10–12 行：看不见底",
+  "de": "io non vi discernea alcuna cosa",
+  "min": 35,
+  "html": "<p>[[Oscura{=黑暗} e{=而且} profonda{=深} era{=是} e{=而且} nebulosa{=雾蒙蒙}]]</p><p>[[tanto{=如此} che{cong:=以至于}, per{=尽管} ficcar{=投向} lo{=那} viso{=目光} a{=到} fondo{=底},]]</p><p>[[io{=我} non{=不} vi{=在那里} discernea{=分辨出} alcuna{=任何} cosa{=东西}.]]</p><p>那山谷又黑又深，雾气弥漫，我把目光一直投到底，也分辨不出任何东西。</p>\n<p>学三个形容词、per + 不定式（尽管）、和 discernea。</p>\n<h4>一、Oscura e profonda era e nebulosa</h4>\n<p>Oscura e profonda era e nebulosa：它黑暗、深邃、雾气弥漫。三个形容词夹着动词 era，都是阴性，修饰 valle。</p>\n{{quiz:s1}}\n<h4>二、per ficcar lo viso a fondo</h4>\n<p>tanto che, per ficcar lo viso a fondo, io non vi discernea alcuna cosa：以至于尽管我把目光投向底部，也辨不出任何东西。per + 不定式在这里是“尽管”（让步）。ficcar lo viso：把目光钉住。discernea = discerneva。vi：在那里。</p>\n{{quiz:s2}}\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍，连上第四歌前面学过的诗行。</p><p>读一读：去《地狱篇》第四歌，读第 10–12 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "t1t",
+    "sec": "s1",
+    "q": "三个形容词修饰？",
+    "de": "<<Oscura e profonda>> era <<e nebulosa>>",
+    "opts": [
+     "cosa",
+     "valle",
+     "proda"
+    ],
+    "why": "阴性。",
+    "ans": 1
+   },
+   {
+    "id": "t2t",
+    "sec": "s1",
+    "q": "nebulosa 是什么意思？",
+    "de": "e <<nebulosa>>",
+    "opts": [
+     "雾气弥漫的",
+     "星云",
+     "模糊的想法"
+    ],
+    "why": "多雾。",
+    "ans": 0
+   },
+   {
+    "id": "t3t",
+    "sec": "s2",
+    "q": "这里的 per + 不定式是？",
+    "de": "<<per>> ficcar lo viso",
+    "opts": [
+     "为了",
+     "因为",
+     "尽管"
+    ],
+    "why": "让步。",
+    "ans": 2
+   },
+   {
+    "id": "t4t",
+    "sec": "s2",
+    "q": "ficcar lo viso 是？",
+    "de": "<<ficcar lo viso>>",
+    "opts": [
+     "面对面",
+     "定睛凝视",
+     "插脸"
+    ],
+    "why": "目光钉住。",
+    "ans": 1
+   },
+   {
+    "id": "t5t",
+    "sec": "s3",
+    "q": "discernea 今天怎么写？",
+    "de": "non vi <<discernea>>",
+    "opts": [
+     "discerneva",
+     "discese",
+     "discerno"
+    ],
+    "why": "省 -v-。",
+    "ans": 0
+   },
+   {
+    "id": "t6t",
+    "sec": "s3",
+    "q": "vi 在这里是？",
+    "de": "non <<vi>> discernea",
+    "opts": [
+     "你们",
+     "路",
+     "在那里"
+    ],
+    "why": "地点。",
+    "ans": 2
+   }
+  ]
+ },
+ {
+  "id": "t145",
+  "t": "第四歌第 13–15 行：维吉尔脸色惨白",
+  "de": "cominciò il poeta tutto smorto",
+  "min": 35,
+  "html": "<p>[[«Or{=现在} discendiam{=我们下去吧} qua{=这} giù{=下面} nel{=到} cieco{=盲目的} mondo{=世界}»,]]</p><p>[[cominciò{=开口说} il{=那} poeta{=诗人} tutto{=完全} smorto{=苍白}.]]</p><p>[[«Io{=我} sarò{=将是} primo{=第一个}, e{=而} tu{=你} sarai{=将是} secondo{=第二个}».]]</p><p>“现在我们下到这下面盲目的世界里去吧，”诗人面色惨白地说，“我走在前面，你跟在后面。”</p>\n<p>学 discendiam、smorto、和 primo / secondo。</p>\n<h4>一、Or discendiam</h4>\n<p>Or discendiam qua giù nel cieco mondo：现在我们下到这盲目的世界去吧。discendiam：noi 的命令式（第 111 课）。cieco：盲的（第 110 课）。</p>\n{{quiz:s1}}\n<h4>二、tutto smorto</h4>\n<p>cominciò il poeta tutto smorto：诗人面色惨白地说。smorto：惨白的。tutto 作副词：完全。</p>\n<h4>三、Io sarò primo, e tu sarai secondo</h4>\n<p>Io sarò primo, e tu sarai secondo：我走在前，你走在后。和第二歌最后的“你是领路人”相呼应，第 34 歌出地狱时也是 el primo e io secondo。</p>\n{{quiz:s2}}\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍，连上第四歌前面学过的诗行。</p><p>读一读：去《地狱篇》第四歌，读第 13–15 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "u1t",
+    "sec": "s1",
+    "q": "discendiam 是？",
+    "de": "Or <<discendiam>>",
+    "opts": [
+     "我下去",
+     "noi 的命令式",
+     "他们下去了"
+    ],
+    "why": "我们下去吧。",
+    "ans": 1
+   },
+   {
+    "id": "u2t",
+    "sec": "s1",
+    "q": "cieco mondo 指？",
+    "de": "nel <<cieco mondo>>",
+    "opts": [
+     "地狱",
+     "人间",
+     "盲人的世界"
+    ],
+    "why": "没有光。",
+    "ans": 0
+   },
+   {
+    "id": "u3t",
+    "sec": "s2",
+    "q": "smorto 是什么意思？",
+    "de": "tutto <<smorto>>",
+    "opts": [
+     "死了",
+     "熄灭",
+     "惨白的"
+    ],
+    "why": "面无血色。",
+    "ans": 2
+   },
+   {
+    "id": "u4t",
+    "sec": "s2",
+    "q": "tutto 在这里是？",
+    "de": "<<tutto>> smorto",
+    "opts": [
+     "所有人",
+     "副词：完全",
+     "一切"
+    ],
+    "why": "修饰形容词。",
+    "ans": 1
+   },
+   {
+    "id": "u5t",
+    "sec": "s3",
+    "q": "sarò、sarai 是？",
+    "de": "Io <<sarò>> … tu <<sarai>>",
+    "opts": [
+     "将来时",
+     "条件式",
+     "虚拟式"
+    ],
+    "why": "essere。",
+    "ans": 0
+   },
+   {
+    "id": "u6t",
+    "sec": "s3",
+    "q": "谁走在前？",
+    "de": "Io sarò primo",
+    "opts": [
+     "但丁",
+     "卡隆",
+     "维吉尔"
+    ],
+    "why": "领路人。",
+    "ans": 2
+   }
+  ]
+ },
+ {
+  "id": "t146",
+  "t": "第四歌第 16–18 行：你也害怕？",
+  "de": "se tu paventi che suoli al mio dubbiare esser conforto",
+  "min": 35,
+  "html": "<p>[[E{=而} io{=我}, che{rel:=我} del{=对…} color{=脸色} mi{=（自己）} fui{=已} accorto{=察觉},]]</p><p>[[dissi{=我说}: «Come{=怎么} verrò{=我将来}, se{=如果} tu{=你} paventi{=害怕}]]</p><p>[[che{rel:=你} suoli{=惯于} al{=对} mio{=我的} dubbiare{=犹疑} esser{=是} conforto{=安慰}?».]]</p><p>我察觉了他的脸色，就说：“你平时总在我犹疑时安慰我，如果连你都害怕了，我怎么还敢来？”</p>\n<p>学 mi fui accorto、paventi、和 suoli。</p>\n<h4>一、che del color mi fui accorto</h4>\n<p>E io, che del color mi fui accorto：而我注意到了他的脸色。accorgersi di：注意到。mi fui accorto：古代的先过去时，用 essere。</p>\n{{quiz:s1}}\n<h4>二、Come verrò, se tu paventi</h4>\n<p>dissi: «Come verrò, se tu paventi：我说：如果你都害怕，我怎么来？paventi：害怕（paventare）。verrò：将来时。</p>\n<p>che suoli al mio dubbiare esser conforto?：你一向是我犹疑时的安慰。suoli：习惯于（solere，第 33 歌的 solëa）。dubbiare：犹疑，不定式作名词。</p>\n{{quiz:s2}}\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍，连上第四歌前面学过的诗行。</p><p>读一读：去《地狱篇》第四歌，读第 16–18 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "v1t",
+    "sec": "s1",
+    "q": "mi fui accorto 是什么意思？",
+    "de": "<<mi fui accorto>>",
+    "opts": [
+     "我同意了",
+     "我注意到了",
+     "我被缩短"
+    ],
+    "why": "accorgersi。",
+    "ans": 1
+   },
+   {
+    "id": "v2t",
+    "sec": "s1",
+    "q": "color 指什么？",
+    "de": "del <<color>>",
+    "opts": [
+     "维吉尔的脸色",
+     "颜色（泛指）",
+     "那些人"
+    ],
+    "why": "惨白。",
+    "ans": 0
+   },
+   {
+    "id": "v3t",
+    "sec": "s2",
+    "q": "paventi 是什么意思？",
+    "de": "se tu <<paventi>>",
+    "opts": [
+     "地板",
+     "爸爸",
+     "害怕"
+    ],
+    "why": "paventare。",
+    "ans": 2
+   },
+   {
+    "id": "v4t",
+    "sec": "s2",
+    "q": "suoli 是什么意思？",
+    "de": "che <<suoli>>",
+    "opts": [
+     "地面",
+     "你习惯于",
+     "你独自"
+    ],
+    "why": "solere。",
+    "ans": 1
+   },
+   {
+    "id": "v5t",
+    "sec": "s3",
+    "q": "dubbiare 是？",
+    "de": "al mio <<dubbiare>>",
+    "opts": [
+     "犹疑（名词）",
+     "加倍",
+     "怀疑者"
+    ],
+    "why": "不定式作名词。",
+    "ans": 0
+   },
+   {
+    "id": "v6t",
+    "sec": "s3",
+    "q": "conforto 是什么意思？",
+    "de": "esser <<conforto>>",
+    "opts": [
+     "舒适的家具",
+     "比较",
+     "安慰"
+    ],
+    "why": "支撑。",
+    "ans": 2
+   }
+  ]
+ },
+ {
+  "id": "t147",
+  "t": "第四歌第 19–21 行：那不是恐惧，是怜悯",
+  "de": "quella pietà che tu per tema senti",
+  "min": 35,
+  "html": "<p>[[Ed{=而} elli{=他} a{=对} me{=我}: «L{la:=那}'angoscia{=痛苦} de{=…的} le{=那些} genti{=人们}]]</p><p>[[che{rel:=他们} son{=在} qua{=这} giù{=下面}, nel{=在} viso{=脸上} mi{=我的} dipigne{=画出}]]</p><p>[[quella{=那种} pietà{=怜悯} che{rel:=它} tu{=你} per{=当作} tema{=恐惧} senti{=感觉到}.]]</p><p>他对我说：“这下面那些人的痛苦，在我脸上画出了怜悯，你却把它当成了恐惧。</p>\n<p>学 dipigne、per tema、和 pietà。</p>\n<h4>一、L'angoscia de le genti … nel viso mi dipigne</h4>\n<p>L'angoscia de le genti che son qua giù, nel viso mi dipigne quella pietà：下面这些人的痛苦，在我脸上画出了那种怜悯。dipigne = dipinge，描画。mi：我的（脸上）。</p>\n{{quiz:s1}}\n<h4>二、che tu per tema senti</h4>\n<p>quella pietà che tu per tema senti：你误以为是恐惧的那种怜悯。per tema：当作恐惧（per 表示“当作”）。senti：感觉到、理解为。</p>\n<p>pietà：怜悯（第 48 课的 pietate；第 82 课的 pieta 是悲苦）。</p>\n{{quiz:s2}}\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍，连上第四歌前面学过的诗行。</p><p>读一读：去《地狱篇》第四歌，读第 19–21 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "w1t",
+    "sec": "s1",
+    "q": "dipigne 今天怎么写？",
+    "de": "nel viso mi <<dipigne>>",
+    "opts": [
+     "dice",
+     "dipinge",
+     "dipinto"
+    ],
+    "why": "描画。",
+    "ans": 1
+   },
+   {
+    "id": "w2t",
+    "sec": "s1",
+    "q": "angoscia 是什么？",
+    "de": "L'<<angoscia>>",
+    "opts": [
+     "痛苦",
+     "角落",
+     "鳗鱼"
+    ],
+    "why": "苦恼。",
+    "ans": 0
+   },
+   {
+    "id": "w3t",
+    "sec": "s2",
+    "q": "per tema 是？",
+    "de": "che tu <<per tema>> senti",
+    "opts": [
+     "因为恐惧",
+     "为了主题",
+     "当作恐惧"
+    ],
+    "why": "误解。",
+    "ans": 2
+   },
+   {
+    "id": "w4t",
+    "sec": "s2",
+    "q": "维吉尔脸色白是因为？",
+    "de": "quella pietà",
+    "opts": [
+     "寒冷",
+     "怜悯",
+     "恐惧"
+    ],
+    "why": "不是怕。",
+    "ans": 1
+   },
+   {
+    "id": "w5t",
+    "sec": "s3",
+    "q": "senti 在这里是？",
+    "de": "tu … <<senti>>",
+    "opts": [
+     "理解为",
+     "听",
+     "坐"
+    ],
+    "why": "感觉、以为。",
+    "ans": 0
+   },
+   {
+    "id": "w6t",
+    "sec": "s3",
+    "q": "pietà 和 pieta 的区别？",
+    "de": "quella <<pietà>>",
+    "opts": [
+     "没有区别",
+     "石头与怜悯",
+     "怜悯与悲苦"
+    ],
+    "why": "重音不同。",
+    "ans": 2
+   }
+  ]
+ },
+ {
+  "id": "t148",
+  "t": "第四歌第 22–24 行：进入第一圈",
+  "de": "nel primo cerchio che l'abisso cigne",
+  "min": 40,
+  "html": "<p>[[Andiam{=我们走吧}, ché{=因为} la{=那} via{=路} lunga{=长} ne{=我们} sospigne{=催促}».]]</p><p>[[Così{=这样} si{=（自己）} mise{=动身} e{=并} così{=这样} mi{=我} fé{=让} intrare{=进入}]]</p><p>[[nel{=到} primo{=第一} cerchio{=圈} che{rel:=它} l{lo:=那}'abisso{=深渊} cigne{=环绕}.]]</p><p>我们走吧，长路催着我们呢。”他就这样动身，也这样让我走进了环绕深渊的第一圈。</p>\n<p>学 andiam、ne sospigne、和 cigne。</p>\n<h4>一、Andiam, ché la via lunga ne sospigne</h4>\n<p>Andiam, ché la via lunga ne sospigne：走吧，长路催着我们。andiam：noi 的命令式。ne = ci，我们（第 52 课也见过 ne 作“我们”）。sospigne = sospinge，推着。</p>\n{{quiz:s1}}\n<h4>二、Così si mise e così mi fé intrare</h4>\n<p>Così si mise e così mi fé intrare：他就这样动身，也就这样让我进去。si mise：mettersi，动身。mi fé intrare：使我进入（fare + 不定式）。intrare：第 94 课的 intrai。</p>\n<h4>三、nel primo cerchio che l'abisso cigne</h4>\n<p>nel primo cerchio che l'abisso cigne：进入环绕深渊的第一圈。cigne = cinge，环绕（第 105 课的 cinta）。第一圈：灵薄狱，未受洗者和古代贤人。</p>\n<p>一百四十八课。下一课起，维吉尔会讲灵薄狱里的人：包括他自己。</p>\n{{quiz:s2}}\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍，连上第四歌前面学过的诗行。</p><p>读一读：去《地狱篇》第四歌，读第 22–24 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "x1t",
+    "sec": "s1",
+    "q": "andiam 是？",
+    "de": "<<Andiam>>",
+    "opts": [
+     "我走",
+     "noi 的命令式",
+     "他们走"
+    ],
+    "why": "我们走吧。",
+    "ans": 1
+   },
+   {
+    "id": "x2t",
+    "sec": "s1",
+    "q": "ne 在这里是？",
+    "de": "<<ne>> sospigne",
+    "opts": [
+     "我们（ci）",
+     "其中",
+     "在"
+    ],
+    "why": "宾语。",
+    "ans": 0
+   },
+   {
+    "id": "x3t",
+    "sec": "s2",
+    "q": "mi fé intrare 是？",
+    "de": "<<mi fé intrare>>",
+    "opts": [
+     "我进入了",
+     "相信我进入",
+     "让我进入"
+    ],
+    "why": "fare + 不定式。",
+    "ans": 2
+   },
+   {
+    "id": "x4t",
+    "sec": "s2",
+    "q": "si mise 在这里是？",
+    "de": "Così <<si mise>>",
+    "opts": [
+     "放置",
+     "动身",
+     "穿上"
+    ],
+    "why": "mettersi。",
+    "ans": 1
+   },
+   {
+    "id": "x5t",
+    "sec": "s3",
+    "q": "cigne 今天怎么写？",
+    "de": "l'abisso <<cigne>>",
+    "opts": [
+     "cinge",
+     "cielo",
+     "cinque"
+    ],
+    "why": "环绕。",
+    "ans": 0
+   },
+   {
+    "id": "x6t",
+    "sec": "s3",
+    "q": "第一圈是？",
+    "de": "nel <<primo cerchio>>",
+    "opts": [
+     "淫欲者",
+     "中立者",
+     "灵薄狱"
+    ],
+    "why": "未受洗者和贤人。",
+    "ans": 2
+   }
+  ]
  }
 ]
