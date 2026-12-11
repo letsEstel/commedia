@@ -2124,5 +2124,1049 @@
     "ans": 2
    }
   ]
+ },
+ {
+  "id": "t25",
+  "t": "第 73–75 行：特洛伊陷落",
+  "de": "Poeta fui, e cantai",
+  "min": 40,
+  "html": "<p>[[Poeta{=诗人} fui{=我是}, e{=并且} cantai{=我歌唱} di{=关于} quel{=那位} giusto{=正直的}]]</p><p>[[figliuol{=儿子} d{=…的}'Anchise{=安喀塞斯} che{rel:=他} venne{=来} di{=从} Troia{=特洛伊},]]</p><p>[[poi{=在…之后} che{cong:=（之后）} 'l{il:=那} superbo{=骄傲的} Ilïón{=伊利昂} fu{=被} combusto{=焚毁}.]]</p><p>我是诗人，歌唱了安喀塞斯那正直的儿子，他在骄傲的伊利昂被焚毁之后，从特洛伊来到这里。</p>\n<p>维吉尔说出自己的身份：诗人，歌唱过埃涅阿斯。学 cantare di、被动语态 fu combusto、和 poi che。</p>\n<h4>一、cantai di：歌唱</h4>\n<p>Poeta fui, e cantai di quel giusto figliuol d'Anchise：我是诗人，我歌唱了安喀塞斯那正直的儿子。cantare di + 名词：歌唱某人、以某人为题。cantai 是远过去时第一人称（-ai）。</p>\n<p>figliuol = figliolo，儿子，截尾。安喀塞斯的儿子就是埃涅阿斯，《埃涅阿斯纪》的主人公。</p>\n{{quiz:s1}}\n<h4>二、che venne di Troia</h4>\n<p>che venne di Troia：他从特洛伊来。venne 是 venire 的远过去时第三人称，不规则。di 在这里是“从”（今天多用 da）。</p>\n<div class=\"scroll\"><table class=\"tbl\"><tbody>\n<tr><td>venire 来</td><td>venni（我）</td><td>venne（他）</td></tr>\n<tr><td>volere 想要</td><td>volli</td><td>volle</td></tr>\n<tr><td>tenere 持</td><td>tenni</td><td>tenne</td></tr>\n</tbody></table></div>\n{{quiz:s2}}\n<h4>三、被动：fu combusto</h4>\n<p>poi che 'l superbo Ilïón fu combusto：在骄傲的伊利昂被焚毁之后。essere + 过去分词 = 被动：fu combusto，被烧毁了。combusto 是拉丁化的过去分词（今天说 bruciato）。</p>\n<ul><li>poi che：在……之后（这里是时间，有时是原因“既然”）。</li><li>[[Ilïón]]：伊利昂，特洛伊的别名；分音符表示 ï 和 o 分开读。</li><li>[[superbo]]：骄傲的。特洛伊的骄傲带来了毁灭。</li></ul>\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍。背的时候连上前面学过的诗行，一直从第 1 行背到第 75 行。</p><p>读一读：去《地狱篇》第一歌，读第 73–75 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "y1",
+    "sec": "s1",
+    "q": "cantai di 是什么意思？",
+    "de": "<<cantai di>> quel giusto",
+    "opts": [
+     "从……唱",
+     "歌唱了",
+     "唱给"
+    ],
+    "why": "cantare di + 人：以某人为题歌唱。",
+    "ans": 1
+   },
+   {
+    "id": "y2",
+    "sec": "s1",
+    "q": "安喀塞斯的儿子是谁？",
+    "de": "figliuol d'<<Anchise>>",
+    "opts": [
+     "埃涅阿斯",
+     "维吉尔",
+     "奥古斯都"
+    ],
+    "why": "《埃涅阿斯纪》的主人公。",
+    "ans": 0
+   },
+   {
+    "id": "y3",
+    "sec": "s2",
+    "q": "venne 的不定式？",
+    "de": "che <<venne>> di Troia",
+    "opts": [
+     "vedere",
+     "vendere",
+     "venire"
+    ],
+    "why": "venire 的远过去时第三人称。",
+    "ans": 2
+   },
+   {
+    "id": "y4",
+    "sec": "s2",
+    "q": "di Troia 的 di 是？",
+    "de": "venne <<di>> Troia",
+    "opts": [
+     "关于",
+     "从",
+     "的"
+    ],
+    "why": "表示来源，今天多用 da。",
+    "ans": 1
+   },
+   {
+    "id": "y5",
+    "sec": "s3",
+    "q": "fu combusto 是什么语态？",
+    "de": "'l superbo Ilïón <<fu combusto>>",
+    "opts": [
+     "被动",
+     "主动",
+     "反身"
+    ],
+    "why": "essere + 过去分词：被焚毁。",
+    "ans": 0
+   },
+   {
+    "id": "y6",
+    "sec": "s3",
+    "q": "Ilïón 指哪座城？",
+    "de": "'l superbo <<Ilïón>>",
+    "opts": [
+     "罗马",
+     "曼托瓦",
+     "特洛伊"
+    ],
+    "why": "伊利昂是特洛伊的别名。",
+    "ans": 2
+   }
+  ]
+ },
+ {
+  "id": "t26",
+  "t": "第 76–78 行：为什么不上山",
+  "de": "perché non sali il dilettoso monte",
+  "min": 40,
+  "html": "<p>[[Ma{=但} tu{=你} perché{=为什么} ritorni{=回到} a{=到} tanta{=这么多的} noia{=苦恼}?]]</p><p>[[perché{=为什么} non{=不} sali{=登上} il{=那座} dilettoso{=令人喜悦的} monte{=山}]]</p><p>[[ch{rel:=它}'è{=是} principio{=开端} e{=和} cagion{=原因} di{=…的} tutta{=一切} gioia{=喜乐}?».]]</p><p>可是你为什么要回到这么多苦恼里去？为什么不登上那座令人喜悦的山？它是一切喜乐的开端和原因。”</p>\n<p>维吉尔反问但丁。学疑问句 perché、现在时第二人称、和 ch'è。</p>\n<h4>一、perché：为什么</h4>\n<p>Ma tu perché ritorni a tanta noia?：可你为什么回到那么大的烦恼里去？意大利语的疑问句不必倒装，语序和陈述句一样，靠问号和语调。perché 既是“为什么”，也是“因为”。</p>\n<p>noia：古义是痛苦、烦恼（今天多指“无聊”）。指黑暗的森林。</p>\n{{quiz:s1}}\n<h4>二、现在时第二人称：-i</h4>\n<p>ritorni、sali：你回去、你上去。现在时第二人称单数，所有动词都以 -i 结尾：</p>\n<div class=\"scroll\"><table class=\"tbl\"><tbody>\n<tr><td>ritornare</td><td>tu ritorni</td></tr>\n<tr><td>salire</td><td>tu sali</td></tr>\n<tr><td>vedere</td><td>tu vedi</td></tr>\n</tbody></table></div>\n<p>维吉尔用 tu 称呼但丁；下一课但丁也用 tu 回答他，但带着敬意。</p>\n<h4>三、il dilettoso monte</h4>\n<p>il dilettoso monte ch'è principio e cagion di tutta gioia：那令人愉悦的山，它是一切喜乐的开端和原因。</p>\n<ul><li>[[dilettoso]]：令人愉悦的，dilettare（使愉悦）加上表示“充满”的后缀。</li><li>[[ch'è]] = che è：che 指 monte。</li><li>[[principio e cagion]]：开端和原因，一对近义词，中世纪哲学的说法。</li></ul>\n{{quiz:s2}}\n<p>这是第一歌第 13 行起出现的那座山：照着阳光的山顶，象征德性与幸福。</p>\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍。背的时候连上前面学过的诗行，一直从第 1 行背到第 78 行。</p><p>读一读：去《地狱篇》第一歌，读第 76–78 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "z1",
+    "sec": "s1",
+    "q": "意大利语疑问句的语序？",
+    "de": "Ma tu <<perché>> ritorni",
+    "opts": [
+     "动词放最后",
+     "和陈述句一样",
+     "必须倒装"
+    ],
+    "why": "不用倒装，靠问号和语调。",
+    "ans": 1
+   },
+   {
+    "id": "z2",
+    "sec": "s1",
+    "q": "noia 在这里是？",
+    "de": "a tanta <<noia>>",
+    "opts": [
+     "痛苦",
+     "无聊",
+     "夜晚"
+    ],
+    "why": "古义：烦恼、痛苦。",
+    "ans": 0
+   },
+   {
+    "id": "z3",
+    "sec": "s2",
+    "q": "sali 是谁上？",
+    "de": "perché non <<sali>>",
+    "opts": [
+     "我",
+     "他",
+     "你"
+    ],
+    "why": "现在时第二人称单数以 -i 结尾。",
+    "ans": 2
+   },
+   {
+    "id": "z4",
+    "sec": "s2",
+    "q": "dilettoso 是什么意思？",
+    "de": "il <<dilettoso>> monte",
+    "opts": [
+     "遥远的",
+     "令人愉悦的",
+     "被爱的"
+    ],
+    "why": "由 dilettare（使愉悦）构成：令人愉悦的。",
+    "ans": 1
+   },
+   {
+    "id": "z5",
+    "sec": "s3",
+    "q": "ch'è 的 che 指什么？",
+    "de": "monte <<ch'è>> principio",
+    "opts": [
+     "monte",
+     "noia",
+     "tu"
+    ],
+    "why": "关系代词指前面的山。",
+    "ans": 0
+   },
+   {
+    "id": "z6",
+    "sec": "s3",
+    "q": "principio e cagion 是？",
+    "de": "<<principio e cagion>> di tutta gioia",
+    "opts": [
+     "原则和理由",
+     "王子和城堡",
+     "开端和原因"
+    ],
+    "why": "一切喜乐的开端和原因。",
+    "ans": 2
+   }
+  ]
+ },
+ {
+  "id": "t27",
+  "t": "第 79–81 行：你就是维吉尔？",
+  "de": "Or se' tu quel Virgilio",
+  "min": 40,
+  "html": "<p>[[«Or{=那么} se{sei:=是}' tu{=你} quel{=那位} Virgilio{=维吉尔} e{=和} quella{=那} fonte{=泉源}]]</p><p>[[che{rel:=它} spandi{=涌出} di{=…的} parlar{=言辞} sì{=如此} largo{=宽阔的} fiume{=河流}?»,]]</p><p>[[rispuos{=回答}' io{=我} lui{=他} con{=带着} vergognosa{=羞愧的} fronte{=额头}.]]</p><p>“那么，你就是那位维吉尔，就是那涌出如此宽阔的言辞之河的泉源吗？”我带着羞愧的神色回答他。</p>\n<p>但丁认出了维吉尔。学倒装的疑问句、quel 加专有名词、和比喻 fonte / fiume。</p>\n<h4>一、Or se' tu …?</h4>\n<p>Or se' tu quel Virgilio：那么你就是那位维吉尔？se' = sei，你是。这里主语 tu 放在动词后面：表示惊讶的问句可以倒装。</p>\n<p>quel Virgilio：那位维吉尔，quello 加专有名词，表示“大名鼎鼎的那位”。</p>\n{{quiz:s1}}\n<h4>二、泉水与河流</h4>\n<p>quella fonte che spandi di parlar sì largo fiume：那涌出如此宽阔的言语之河的泉源。</p>\n<ul><li>[[spandi]]：你涌出，第二人称（che 指 fonte，而 fonte 就是“你”，所以动词用第二人称）。</li><li>[[di parlar]]：言语的。parlar 是不定式作名词。</li><li>[[sì largo fiume]]：如此宽阔的河。</li></ul>\n<p>维吉尔是泉，他的诗是河：雄辩的比喻。</p>\n{{quiz:s2}}\n<h4>三、rispuos' io lui</h4>\n<p>rispuos' io lui con vergognosa fronte：我红着脸回答他。lui 前没有 a：古代 lui 可以直接作间接宾语（= a lui）。vergognosa fronte：羞愧的额头，就是脸红。</p>\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍。背的时候连上前面学过的诗行，一直从第 1 行背到第 81 行。</p><p>读一读：去《地狱篇》第一歌，读第 79–81 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "aa1",
+    "sec": "s1",
+    "q": "se' 补全是？",
+    "de": "Or <<se'>> tu",
+    "opts": [
+     "sé",
+     "sei",
+     "se"
+    ],
+    "why": "essere 第二人称 sei，截掉 i。",
+    "ans": 1
+   },
+   {
+    "id": "aa2",
+    "sec": "s1",
+    "q": "quel Virgilio 的 quel 表示？",
+    "de": "<<quel>> Virgilio",
+    "opts": [
+     "那位著名的",
+     "那里的",
+     "谁"
+    ],
+    "why": "quello + 人名：大名鼎鼎的那位。",
+    "ans": 0
+   },
+   {
+    "id": "aa3",
+    "sec": "s2",
+    "q": "spandi 为什么用第二人称？",
+    "de": "che <<spandi>>",
+    "opts": [
+     "因为是命令",
+     "主语是 fiume",
+     "fonte 指的就是“你”"
+    ],
+    "why": "che 指 fonte，fonte 就是 tu。",
+    "ans": 2
+   },
+   {
+    "id": "aa4",
+    "sec": "s2",
+    "q": "fiume 比喻什么？",
+    "de": "sì largo <<fiume>>",
+    "opts": [
+     "眼泪",
+     "维吉尔的诗",
+     "阿尔诺河"
+    ],
+    "why": "泉是诗人，河是他的言语。",
+    "ans": 1
+   },
+   {
+    "id": "aa5",
+    "sec": "s3",
+    "q": "rispuos' io lui 的 lui 相当于？",
+    "de": "rispuos' io <<lui>>",
+    "opts": [
+     "a lui",
+     "lui 是主语",
+     "di lui"
+    ],
+    "why": "古代 lui 可直接作间接宾语。",
+    "ans": 0
+   },
+   {
+    "id": "aa6",
+    "sec": "s3",
+    "q": "vergognosa fronte 是什么样子？",
+    "de": "con <<vergognosa fronte>>",
+    "opts": [
+     "愤怒",
+     "骄傲",
+     "羞愧脸红"
+    ],
+    "why": "羞愧的额头。",
+    "ans": 2
+   }
+  ]
+ },
+ {
+  "id": "t28",
+  "t": "第 82–84 行：长久的学习和爱",
+  "de": "vagliami 'l lungo studio e 'l grande amore",
+  "min": 45,
+  "html": "<p>[[«O{=啊} de{=…的} li{=那些} altri{=其他} poeti{=诗人} onore{=荣耀} e{=和} lume{=明灯},]]</p><p>[[vagliami{=愿…帮助我} 'l{il:=那} lungo{=长久的} studio{=研读} e{=和} 'l{il:=那} grande{=深厚的} amore{=爱}]]</p><p>[[che{rel:=它} m{=使我}'ha{=已} fatto{=使} cercar{=钻研} lo{=那} tuo{=你的} volume{=书卷}.]]</p><p>“啊，众诗人的荣耀和明灯，愿我长久的研读和深厚的爱帮助我；正是它们让我钻研你的书卷。</p>\n<p>但丁向维吉尔致敬。学呼格、虚拟式表祝愿、和近过去时 ha fatto。</p>\n<h4>一、O … onore e lume</h4>\n<p>O de li altri poeti onore e lume：哦，其他诗人的荣耀和光明。O + 称呼，是呼唤人的语气。de li = degli。</p>\n<h4>二、vagliami：愿……对我有用</h4>\n<p>vagliami 'l lungo studio e 'l grande amore：愿长久的学习和巨大的爱对我有用。vaglia 是 valere（有价值）的虚拟式现在时，虚拟式放在句首表示祝愿；mi 贴在后面。</p>\n<div class=\"tip\">句首的虚拟式 = 但愿。但丁的 vagliami 就是这种用法。</div>\n{{quiz:s1}}\n<h4>三、近过去时：ha fatto</h4>\n<p>che m'ha fatto cercar lo tuo volume：它使我寻找你的书卷。ha fatto 是近过去时：avere + 过去分词，表示过去发生、和现在有关的事。这是本课第一次正式出现近过去时，今天的口语主要用它。</p>\n<div class=\"scroll\"><table class=\"tbl\"><tbody>\n<tr><td>远过去时</td><td>fece</td><td>很久以前、已经结束</td></tr>\n<tr><td>近过去时</td><td>ha fatto</td><td>和现在仍有联系</td></tr>\n</tbody></table></div>\n<p>fatto cercar：又是 fare + 不定式（第 17 课）。lo tuo volume：古代冠词 lo 也用在辅音前。</p>\n{{quiz:s2}}\n<p>studio 在这里是“热心的钻研”，volume 是“书卷”，指《埃涅阿斯纪》。</p>\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍。背的时候连上前面学过的诗行，一直从第 1 行背到第 84 行。</p><p>读一读：去《地狱篇》第一歌，读第 82–84 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "bb1",
+    "sec": "s1",
+    "q": "vagliami 表达什么？",
+    "de": "<<vagliami>> 'l lungo studio",
+    "opts": [
+     "事实",
+     "祝愿：但愿对我有用",
+     "命令"
+    ],
+    "why": "句首的虚拟式表示祝愿。",
+    "ans": 1
+   },
+   {
+    "id": "bb2",
+    "sec": "s1",
+    "q": "vaglia 的不定式？",
+    "de": "<<vagliami>>",
+    "opts": [
+     "valere",
+     "volere",
+     "vedere"
+    ],
+    "why": "valere 的虚拟式现在时。",
+    "ans": 0
+   },
+   {
+    "id": "bb3",
+    "sec": "s2",
+    "q": "ha fatto 是哪个时态？",
+    "de": "che m'<<ha fatto>>",
+    "opts": [
+     "远过去时",
+     "将来时",
+     "近过去时"
+    ],
+    "why": "avere + 过去分词。",
+    "ans": 2
+   },
+   {
+    "id": "bb4",
+    "sec": "s2",
+    "q": "fatto cercar 是？",
+    "de": "m'ha <<fatto cercar>>",
+    "opts": [
+     "找到了",
+     "使我寻找",
+     "寻找了"
+    ],
+    "why": "fare + 不定式。",
+    "ans": 1
+   },
+   {
+    "id": "bb5",
+    "sec": "s3",
+    "q": "volume 指什么？",
+    "de": "lo tuo <<volume>>",
+    "opts": [
+     "书卷",
+     "音量",
+     "体积"
+    ],
+    "why": "维吉尔的《埃涅阿斯纪》。",
+    "ans": 0
+   },
+   {
+    "id": "bb6",
+    "sec": "s3",
+    "q": "de li altri poeti 今天怎么写？",
+    "de": "O <<de li>> altri poeti",
+    "opts": [
+     "dei",
+     "delle",
+     "degli"
+    ],
+    "why": "di + gli = degli。",
+    "ans": 2
+   }
+  ]
+ },
+ {
+  "id": "t29",
+  "t": "第 85–87 行：我的老师",
+  "de": "Tu se' lo mio maestro e 'l mio autore",
+  "min": 40,
+  "html": "<p>[[Tu{=你} se{sei:=是}' lo{=那} mio{=我的} maestro{=老师} e{=和} 'l{il:=那} mio{=我的} autore{=作者},]]</p><p>[[tu{=你} se{sei:=是}' solo{=唯一} colui{=那个人} da{=从} cu{=他}' io{=我} tolsi{=取得}]]</p><p>[[lo{=那} bello{=美的} stilo{=文体} che{rel:=它} m{=给我}'ha{=已} fatto{=带来} onore{=荣誉}.]]</p><p>你是我的老师，我的作者；只有你，我从你那里学来了美的文体，它给我带来了荣誉。</p>\n<p>学重复的 tu se'、colui da cui、以及远过去时 tolsi。</p>\n<h4>一、排比</h4>\n<p>Tu se' lo mio maestro e 'l mio autore、tu se' solo colui：两次 tu se'，排比加强语气。autore 在中世纪是“权威”：可以引用、可以效法的作者。</p>\n<h4>二、colui da cu' io tolsi</h4>\n<p>tu se' solo colui da cu' io tolsi lo bello stilo：你就是我从他那里取得美的风格的唯一那个人。</p>\n<ul><li>[[colui]]：那个人（宾格形式，和 costui 对应）。</li><li>[[da cu']] = da cui，从他那里。cui 是介词后的关系代词。</li><li>[[tolsi]]：togliere（拿取）的远过去时第一人称，不规则。</li></ul>\n{{quiz:s1}}\n<div class=\"scroll\"><table class=\"tbl\"><tbody>\n<tr><td>che</td><td>作主语、宾语</td><td>la selva che…</td></tr>\n<tr><td>cui</td><td>在介词后</td><td>da cui、per cui、a cui</td></tr>\n</tbody></table></div>\n{{quiz:s2}}\n<h4>三、lo bello stilo</h4>\n<p>lo bello stilo che m'ha fatto onore：给我带来荣誉的美的风格。stilo = stile。在 1300 年，但丁只写过抒情诗，“美的风格”指的是他的高雅诗风。又一个近过去时：ha fatto。</p>\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍。背的时候连上前面学过的诗行，一直从第 1 行背到第 87 行。</p><p>读一读：去《地狱篇》第一歌，读第 85–87 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "cc1",
+    "sec": "s1",
+    "q": "tolsi 的不定式？",
+    "de": "da cu' io <<tolsi>>",
+    "opts": [
+     "tornare",
+     "togliere",
+     "toccare"
+    ],
+    "why": "togliere 的远过去时第一人称。",
+    "ans": 1
+   },
+   {
+    "id": "cc2",
+    "sec": "s1",
+    "q": "cu' 补全是？",
+    "de": "da <<cu'>> io tolsi",
+    "opts": [
+     "cui",
+     "cuore",
+     "cura"
+    ],
+    "why": "cui 截掉 i。",
+    "ans": 0
+   },
+   {
+    "id": "cc3",
+    "sec": "s2",
+    "q": "什么时候用 cui 而不是 che？",
+    "de": "da <<cu'>> io tolsi",
+    "opts": [
+     "作主语",
+     "作宾语",
+     "在介词后"
+    ],
+    "why": "介词 + cui。",
+    "ans": 2
+   },
+   {
+    "id": "cc4",
+    "sec": "s2",
+    "q": "autore 在中世纪指？",
+    "de": "'l mio <<autore>>",
+    "opts": [
+     "出版人",
+     "权威",
+     "演员"
+    ],
+    "why": "可以效法和引用的作者。",
+    "ans": 1
+   },
+   {
+    "id": "cc5",
+    "sec": "s3",
+    "q": "stilo 今天怎么说？",
+    "de": "lo bello <<stilo>>",
+    "opts": [
+     "stile",
+     "stilla",
+     "studio"
+    ],
+    "why": "stile，风格。",
+    "ans": 0
+   },
+   {
+    "id": "cc6",
+    "sec": "s3",
+    "q": "m'ha fatto onore 是什么意思？",
+    "de": "che <<m'ha fatto onore>>",
+    "opts": [
+     "使我尊敬",
+     "我做了荣誉的事",
+     "给我带来了荣誉"
+    ],
+    "why": "近过去时：给我带来荣誉。",
+    "ans": 2
+   }
+  ]
+ },
+ {
+  "id": "t30",
+  "t": "第 88–90 行：救救我",
+  "de": "aiutami da lei, famoso saggio",
+  "min": 40,
+  "html": "<p>[[Vedi{=你看} la{=那} bestia{=野兽} per{=因为} cu{=它}' io{=我} mi{=（自己）} volsi{=转身};]]</p><p>[[aiutami{=帮帮我} da{=对付} lei{=它}, famoso{=著名的} saggio{=智者},]]</p><p>[[ch{cong:=因为}'ella{=它} mi{=使我} fa{=使} tremar{=颤抖} le{=那些} vene{=血管} e{=和} i{art:=那些} polsi{=脉搏}».]]</p><p>你看那只野兽，我就是因为它才转身回来的；著名的智者，帮我摆脱它吧，它让我的血管和脉搏都在颤抖。”</p>\n<p>学命令式 vedi、aiutami，以及 fare tremar。</p>\n<h4>一、命令式</h4>\n<p>Vedi la bestia：你看那野兽。aiutami da lei：帮我摆脱它。tu 的命令式：-are 动词用 -a（aiuta），其他用 -i（vedi）。小代词贴在命令式后面：aiuta + mi = aiutami。</p>\n<div class=\"scroll\"><table class=\"tbl\"><tbody>\n<tr><td>aiutare</td><td>aiuta!</td><td>aiutami!</td></tr>\n<tr><td>vedere</td><td>vedi!</td><td>vedi la bestia!</td></tr>\n</tbody></table></div>\n{{quiz:s1}}\n<h4>二、per cu' io mi volsi</h4>\n<p>la bestia per cu' io mi volsi：因为它我转身回来的野兽。per cui：因为它（上一课的 cui）。mi volsi：volgersi（转身）的远过去时。</p>\n<p>famoso saggio：著名的智者。saggio 是名词“智者”。</p>\n<h4>三、mi fa tremar le vene e i polsi</h4>\n<p>ch'ella mi fa tremar le vene e i polsi：因为它让我的血管和脉搏都颤抖。fa tremar：fare + 不定式；mi 表示“我的”（第 12 课）。ella = essa，它（阴性）。</p>\n{{quiz:s2}}\n<p>vene e polsi：中世纪医学认为恐惧会让血液退回心脏，血管和脉搏都震颤。</p>\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍。背的时候连上前面学过的诗行，一直从第 1 行背到第 90 行。</p><p>读一读：去《地狱篇》第一歌，读第 88–90 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "dd1",
+    "sec": "s1",
+    "q": "aiutami 拆开是？",
+    "de": "<<aiutami>> da lei",
+    "opts": [
+     "aiuta + me",
+     "aiuta + mi",
+     "aiutare + mi"
+    ],
+    "why": "命令式后贴小代词。",
+    "ans": 1
+   },
+   {
+    "id": "dd2",
+    "sec": "s1",
+    "q": "vedi 在这里是？",
+    "de": "<<Vedi>> la bestia",
+    "opts": [
+     "命令式",
+     "疑问",
+     "过去时"
+    ],
+    "why": "你看！",
+    "ans": 0
+   },
+   {
+    "id": "dd3",
+    "sec": "s2",
+    "q": "per cu' 是什么意思？",
+    "de": "la bestia <<per cu'>> io mi volsi",
+    "opts": [
+     "为了谁",
+     "穿过",
+     "因为它"
+    ],
+    "why": "per cui：因为它。",
+    "ans": 2
+   },
+   {
+    "id": "dd4",
+    "sec": "s2",
+    "q": "ella 指谁？",
+    "de": "ch'<<ella>> mi fa tremar",
+    "opts": [
+     "但丁",
+     "母狼",
+     "维吉尔"
+    ],
+    "why": "阴性代词，指 la bestia。",
+    "ans": 1
+   },
+   {
+    "id": "dd5",
+    "sec": "s3",
+    "q": "fa tremar 是？",
+    "de": "mi <<fa tremar>>",
+    "opts": [
+     "使颤抖",
+     "做颤抖",
+     "颤抖着做"
+    ],
+    "why": "fare + 不定式。",
+    "ans": 0
+   },
+   {
+    "id": "dd6",
+    "sec": "s3",
+    "q": "saggio 在这里是？",
+    "de": "famoso <<saggio>>",
+    "opts": [
+     "随笔",
+     "尝试",
+     "智者（名词）"
+    ],
+    "why": "famoso saggio：著名的智者。",
+    "ans": 2
+   }
+  ]
+ },
+ {
+  "id": "t31",
+  "t": "第 91–93 行：另一条路",
+  "de": "A te convien tenere altro vïaggio",
+  "min": 40,
+  "html": "<p>[[«A{=对} te{=你} convien{=必须} tenere{=走} altro{=另一条} vïaggio{=路}»,]]</p><p>[[rispuose{=他回答}, poi{=在…之后} che{cong:=（之后）} lagrimar{=流泪} mi{=我} vide{=他看见},]]</p><p>[[«se{=如果} vuo{=你想}' campar{=逃出} d{=从}'esto{=这个} loco{=地方} selvaggio{=荒野的};]]</p><p>“你必须走另一条路，”他看见我流泪，回答说，“如果你想逃出这片荒野；</p>\n<p>维吉尔的回答：要走另一条路。学 convenire、vide + 不定式、se 条件句。</p>\n<h4>一、a te convien：你必须</h4>\n<p>A te convien tenere altro vïaggio：你应当走另一条路。convenire a qualcuno + 不定式 = 某人应当做。这是无人称结构：主语是“走另一条路”这件事。</p>\n<p>vïaggio：分音符，vi-ag-gio 读成三个音节。</p>\n{{quiz:s1}}\n<h4>二、mi vide lagrimar</h4>\n<p>poi che lagrimar mi vide：在他看见我流泪之后。vedere + 不定式 = 看见某人做某事。mi 是宾语“我”。lagrimar = lacrimare。</p>\n<h4>三、se vuo'：如果你想</h4>\n<p>se vuo' campar d'esto loco selvaggio：如果你想逃离这荒野之地。vuo' = vuoi，你想。campar：逃脱、保全性命。esto = questo（第 2 课的 esta）。</p>\n<p>维吉尔的话被 rispuose 隔开：前一行说结论，后一行说条件。</p>\n{{quiz:s2}}\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍。背的时候连上前面学过的诗行，一直从第 1 行背到第 93 行。</p><p>读一读：去《地狱篇》第一歌，读第 91–93 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "ee1",
+    "sec": "s1",
+    "q": "a te convien 是什么意思？",
+    "de": "<<A te convien>> tenere",
+    "opts": [
+     "你同意",
+     "你应当",
+     "你方便"
+    ],
+    "why": "convenire a + 人 + 不定式。",
+    "ans": 1
+   },
+   {
+    "id": "ee2",
+    "sec": "s1",
+    "q": "vïaggio 读几个音节？",
+    "de": "altro <<vïaggio>>",
+    "opts": [
+     "三个",
+     "两个",
+     "四个"
+    ],
+    "why": "分音符：vi-ag-gio。",
+    "ans": 0
+   },
+   {
+    "id": "ee3",
+    "sec": "s2",
+    "q": "lagrimar mi vide 是？",
+    "de": "<<lagrimar mi vide>>",
+    "opts": [
+     "我看见他流泪",
+     "流泪看见我",
+     "看见我流泪"
+    ],
+    "why": "vedere + 不定式。",
+    "ans": 2
+   },
+   {
+    "id": "ee4",
+    "sec": "s2",
+    "q": "vuo' 补全是？",
+    "de": "se <<vuo'>> campar",
+    "opts": [
+     "vuoto",
+     "vuoi",
+     "vuole"
+    ],
+    "why": "volere 第二人称 vuoi。",
+    "ans": 1
+   },
+   {
+    "id": "ee5",
+    "sec": "s3",
+    "q": "esto 今天怎么说？",
+    "de": "d'<<esto>> loco",
+    "opts": [
+     "questo",
+     "esso",
+     "este"
+    ],
+    "why": "古体，等于 questo。",
+    "ans": 0
+   },
+   {
+    "id": "ee6",
+    "sec": "s3",
+    "q": "campar 在这里是？",
+    "de": "se vuo' <<campar>>",
+    "opts": [
+     "露营",
+     "种田",
+     "逃脱"
+    ],
+    "why": "campare：逃生、保全性命。",
+    "ans": 2
+   }
+  ]
+ },
+ {
+  "id": "t32",
+  "t": "第 94–96 行：母狼杀人",
+  "de": "ma tanto lo 'mpedisce che l'uccide",
+  "min": 40,
+  "html": "<p>[[ché{=因为} questa{=这只} bestia{=野兽}, per{=为了} la{=那} qual{=它} tu{=你} gride{=呼救},]]</p><p>[[non{=不} lascia{=让} altrui{=别人} passar{=通过} per{=沿着} la{=那} sua{=它的} via{=路},]]</p><p>[[ma{=而是} tanto{=那样} lo{pron:=他} 'mpedisce{=阻挡} che{cong:=以至于} l{pron:=他}'uccide{=杀死};]]</p><p>因为这只让你呼救的野兽，不让任何人从它的路上通过，而是一直阻挡，直到把人杀死；</p>\n<p>学 altrui、lo 作宾语、以及 tanto … che 再一次。</p>\n<h4>一、per la qual tu gride</h4>\n<p>questa bestia, per la qual tu gride：你为之喊叫的这只野兽。la quale = cui，带冠词的关系代词，用在介词后，比 cui 更清楚性数。gride = gridi，你喊叫（古代第二人称也用 -e）。</p>\n{{quiz:s1}}\n<h4>二、altrui：别人</h4>\n<p>non lascia altrui passar per la sua via：不让别人从它的路上通过。altrui 是“别人”，不变形。lasciare + 不定式 = 让某人做（和 fare + 不定式对照：fare 是迫使，lasciare 是允许）。</p>\n<h4>三、lo 'mpedisce … l'uccide</h4>\n<p>ma tanto lo 'mpedisce che l'uccide：而是阻挡他，直到杀死他。lo = 他（宾格），指 altrui。'mpedisce = impedisce，现在时第三人称，第 12 课的 'mpediva 是同一个词。</p>\n<div class=\"tip\">-ire 动词有一类在变位时词干后多出 i、s、c 三个字母：impedire → impedisce。</div>\n{{quiz:s2}}\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍。背的时候连上前面学过的诗行，一直从第 1 行背到第 96 行。</p><p>读一读：去《地狱篇》第一歌，读第 94–96 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "ff1",
+    "sec": "s1",
+    "q": "la qual 在这里相当于？",
+    "de": "per <<la qual>> tu gride",
+    "opts": [
+     "quale？",
+     "cui",
+     "che 作主语"
+    ],
+    "why": "介词后的关系代词。",
+    "ans": 1
+   },
+   {
+    "id": "ff2",
+    "sec": "s1",
+    "q": "gride 今天怎么写？",
+    "de": "tu <<gride>>",
+    "opts": [
+     "gridi",
+     "grida",
+     "gridò"
+    ],
+    "why": "古代第二人称 -e。",
+    "ans": 0
+   },
+   {
+    "id": "ff3",
+    "sec": "s2",
+    "q": "altrui 是什么意思？",
+    "de": "non lascia <<altrui>> passar",
+    "opts": [
+     "另一个",
+     "高处",
+     "别人"
+    ],
+    "why": "不变形的代词。",
+    "ans": 2
+   },
+   {
+    "id": "ff4",
+    "sec": "s2",
+    "q": "lasciare + 不定式是？",
+    "de": "non <<lascia>> altrui <<passar>>",
+    "opts": [
+     "迫使",
+     "让某人做",
+     "离开去做"
+    ],
+    "why": "允许某人做。",
+    "ans": 1
+   },
+   {
+    "id": "ff5",
+    "sec": "s3",
+    "q": "'mpedisce 补全是？",
+    "de": "tanto lo <<'mpedisce>>",
+    "opts": [
+     "impedisce",
+     "impediva",
+     "impedì"
+    ],
+    "why": "省掉词首的 i。",
+    "ans": 0
+   },
+   {
+    "id": "ff6",
+    "sec": "s3",
+    "q": "lo 指谁？",
+    "de": "tanto <<lo>> 'mpedisce",
+    "opts": [
+     "母狼",
+     "路",
+     "altrui（别人）"
+    ],
+    "why": "宾格“他”。",
+    "ans": 2
+   }
+  ]
+ },
+ {
+  "id": "t33",
+  "t": "第 97–99 行：越吃越饿",
+  "de": "e dopo 'l pasto ha più fame che pria",
+  "min": 35,
+  "html": "<p>[[e{=而且} ha{=有} natura{=本性} sì{=如此} malvagia{=恶毒} e{=和} ria{=邪恶},]]</p><p>[[che{cong:=以至于} mai{=从} non{=不} empie{=填满} la{=那} bramosa{=贪婪的} voglia{=欲望},]]</p><p>[[e{=而且} dopo{=在…之后} 'l{il:=那} pasto{=进食} ha{=有} più{=更} fame{=饥饿} che{cong:=比} pria{=之前}.]]</p><p>它的本性那样恶毒邪恶，贪婪的欲望永远填不满，吃饱之后比之前更饿。</p>\n<p>学比较级 più … che、mai non、和 sì … che 结果句。</p>\n<h4>一、sì malvagia e ria … che</h4>\n<p>e ha natura sì malvagia e ria, che mai non empie la bramosa voglia：它本性如此恶毒，以至于永远填不满贪婪的欲望。sì + 形容词 + che：如此……以至于。</p>\n<p>mai non：从不。古代常把 mai 放在 non 前，今天说 non … mai。empie = riempie，填满。</p>\n{{quiz:s1}}\n<h4>二、比较级</h4>\n<p>ha più fame che pria：比之前更饿。più … che：比……更。pria = prima，之前。</p>\n<div class=\"scroll\"><table class=\"tbl\"><tbody>\n<tr><td>più … che / di</td><td>比……更</td></tr>\n<tr><td>meno … che / di</td><td>比……更少</td></tr>\n</tbody></table></div>\n<p>dopo 'l pasto：饭后。avere fame：饿（直译：有饥饿）。</p>\n{{quiz:s2}}\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍。背的时候连上前面学过的诗行，一直从第 1 行背到第 99 行。</p><p>读一读：去《地狱篇》第一歌，读第 97–99 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "gg1",
+    "sec": "s1",
+    "q": "mai non 今天的语序？",
+    "de": "che <<mai non>> empie",
+    "opts": [
+     "non mai",
+     "non … mai",
+     "mai … non"
+    ],
+    "why": "今天说 non empie mai。",
+    "ans": 1
+   },
+   {
+    "id": "gg2",
+    "sec": "s1",
+    "q": "empie 是什么意思？",
+    "de": "mai non <<empie>>",
+    "opts": [
+     "填满",
+     "清空",
+     "开始"
+    ],
+    "why": "empiere = riempire。",
+    "ans": 0
+   },
+   {
+    "id": "gg3",
+    "sec": "s2",
+    "q": "più … che 是？",
+    "de": "ha <<più>> fame <<che>> pria",
+    "opts": [
+     "越来越",
+     "最",
+     "比……更"
+    ],
+    "why": "比较级。",
+    "ans": 2
+   },
+   {
+    "id": "gg4",
+    "sec": "s2",
+    "q": "pria 今天怎么说？",
+    "de": "che <<pria>>",
+    "opts": [
+     "pure",
+     "prima",
+     "poi"
+    ],
+    "why": "古体：之前。",
+    "ans": 1
+   },
+   {
+    "id": "gg5",
+    "sec": "s3",
+    "q": "ha fame 是？",
+    "de": "ha più <<fame>>",
+    "opts": [
+     "饿",
+     "有名",
+     "做饭"
+    ],
+    "why": "avere fame = 饿。",
+    "ans": 0
+   },
+   {
+    "id": "gg6",
+    "sec": "s3",
+    "q": "ria 是什么意思？",
+    "de": "sì malvagia e <<ria>>",
+    "opts": [
+     "笑",
+     "河",
+     "邪恶的"
+    ],
+    "why": "reo 的阴性，罪恶的。",
+    "ans": 2
+   }
+  ]
+ },
+ {
+  "id": "t34",
+  "t": "第 100–102 行：猎犬",
+  "de": "infin che 'l veltro verrà",
+  "min": 45,
+  "html": "<p>[[Molti{=许多} son{=是} li{=那些} animali{=动物} a{=与} cui{=它们} s{=自己}'ammoglia{=交配},]]</p><p>[[e{=而且} più{=更多} saranno{=将会是} ancora{=还}, infin{=直到} che{cong:=（直到）} 'l{il:=那} veltro{=猎犬}]]</p><p>[[verrà{=将来到}, che{rel:=它} la{pron:=它（母狼）} farà{=将使} morir{=死去} con{=带着} doglia{=痛苦}.]]</p><p>和它交配的动物很多，以后还会更多，直到猎犬到来，让它痛苦地死去。</p>\n<p>维吉尔预言一只猎犬会来杀死母狼。学将来时，以及全诗最著名的谜之一。</p>\n<h4>一、将来时：saranno、verrà、farà</h4>\n<p>这一节有三个将来时：più saranno ancora（还会更多）、verrà（会来）、la farà morir（会使它死）。将来时的标志是词尾里的 r 加重音的 à：</p>\n<div class=\"scroll\"><table class=\"tbl\"><tbody>\n<tr><td>essere</td><td>sarà</td><td>saranno</td></tr>\n<tr><td>venire</td><td>verrà</td><td>verranno</td></tr>\n<tr><td>fare</td><td>farà</td><td>faranno</td></tr>\n</tbody></table></div>\n{{quiz:s1}}\n<h4>二、a cui s'ammoglia</h4>\n<p>Molti son li animali a cui s'ammoglia：和它交配的动物很多。ammogliarsi：结婚、交配。贪婪和许多别的恶结合在一起。</p>\n<h4>三、il veltro：谜</h4>\n<p>infin che 'l veltro verrà：直到猎犬到来。veltro 是一种灵缇猎犬。它是谁？七百年来没有定论：一位皇帝、一位教宗、斯卡拉家族的坎格兰德、基督的再临……但丁故意没说。</p>\n<p>con doglia：带着痛苦。doglia = dolore。</p>\n{{quiz:s2}}\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍。背的时候连上前面学过的诗行，一直从第 1 行背到第 102 行。</p><p>读一读：去《地狱篇》第一歌，读第 100–102 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "hh1",
+    "sec": "s1",
+    "q": "verrà 是哪个时态？",
+    "de": "'l veltro <<verrà>>",
+    "opts": [
+     "虚拟式",
+     "将来时",
+     "远过去时"
+    ],
+    "why": "venire 的将来时。",
+    "ans": 1
+   },
+   {
+    "id": "hh2",
+    "sec": "s1",
+    "q": "saranno 的不定式？",
+    "de": "più <<saranno>> ancora",
+    "opts": [
+     "essere",
+     "sapere",
+     "salire"
+    ],
+    "why": "essere 将来时第三人称复数。",
+    "ans": 0
+   },
+   {
+    "id": "hh3",
+    "sec": "s2",
+    "q": "veltro 是什么？",
+    "de": "'l <<veltro>>",
+    "opts": [
+     "狼",
+     "马",
+     "猎犬"
+    ],
+    "why": "灵缇猎犬。",
+    "ans": 2
+   },
+   {
+    "id": "hh4",
+    "sec": "s2",
+    "q": "la farà morir 是？",
+    "de": "che <<la farà morir>>",
+    "opts": [
+     "它会死去",
+     "会使它死",
+     "会杀了她做"
+    ],
+    "why": "fare + 不定式的将来时。",
+    "ans": 1
+   },
+   {
+    "id": "hh5",
+    "sec": "s3",
+    "q": "doglia 今天怎么说？",
+    "de": "con <<doglia>>",
+    "opts": [
+     "dolore",
+     "doglia 就是今天的写法",
+     "voglia"
+    ],
+    "why": "痛苦。",
+    "ans": 0
+   },
+   {
+    "id": "hh6",
+    "sec": "s3",
+    "q": "infin che 是什么意思？",
+    "de": "<<infin che>> 'l veltro verrà",
+    "opts": [
+     "最后",
+     "既然",
+     "直到"
+    ],
+    "why": "infino che = finché。",
+    "ans": 2
+   }
+  ]
+ },
+ {
+  "id": "t35",
+  "t": "第 103–105 行：不以土地为食",
+  "de": "ma sapïenza, amore e virtute",
+  "min": 40,
+  "html": "<p>[[Questi{=它} non{=不} ciberà{=将以…为食} terra{=土地} né{=也不} peltro{=锡（钱财）},]]</p><p>[[ma{=而是} sapïenza{=智慧}, amore{=爱} e{=和} virtute{=德性},]]</p><p>[[e{=而} sua{=它的} nazion{=出身} sarà{=将是} tra{=在…之间} feltro{=毡子} e{=和} feltro{=毡子}.]]</p><p>它不以土地和钱财为食，而以智慧、爱和德性为食；它的出身将在毡子与毡子之间。</p>\n<p>猎犬的品格。学 né、将来时 ciberà、以及第二个谜 feltro e feltro。</p>\n<h4>一、non … né</h4>\n<p>Questi non ciberà terra né peltro：它不会以土地或锡为食。non … né：既不……也不。terra 指领土，peltro（锡合金）指钱：猎犬不贪权也不贪财。</p>\n<p>ciberà：cibare（以……为食）的将来时。</p>\n{{quiz:s1}}\n<h4>二、ma：而是</h4>\n<p>ma sapïenza, amore e virtute：而是智慧、爱和德性。virtute = virtù，古体。三个词对应三位一体：圣子的智慧、圣灵的爱、圣父的力量（virtù 本义是力量）。</p>\n<h4>三、tra feltro e feltro</h4>\n<p>e sua nazion sarà tra feltro e feltro：它的出身将在毡与毡之间。又是谜：两个地名费尔特雷（Feltre 和 Montefeltro）之间？毡制的投票箱？方济各会的粗毡衣（贫穷）？至今没有共识。</p>\n<p>nazion = nascita，出身、诞生。</p>\n{{quiz:s2}}\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍。背的时候连上前面学过的诗行，一直从第 1 行背到第 105 行。</p><p>读一读：去《地狱篇》第一歌，读第 103–105 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "ii1",
+    "sec": "s1",
+    "q": "non … né 是？",
+    "de": "non ciberà terra <<né>> peltro",
+    "opts": [
+     "或者",
+     "既不……也不",
+     "不……而是"
+    ],
+    "why": "否定的并列。",
+    "ans": 1
+   },
+   {
+    "id": "ii2",
+    "sec": "s1",
+    "q": "peltro 象征什么？",
+    "de": "terra né <<peltro>>",
+    "opts": [
+     "钱财",
+     "土地",
+     "战争"
+    ],
+    "why": "锡合金：金钱。",
+    "ans": 0
+   },
+   {
+    "id": "ii3",
+    "sec": "s2",
+    "q": "virtute 今天怎么写？",
+    "de": "amore e <<virtute>>",
+    "opts": [
+     "virtute 就是今天的写法",
+     "vita",
+     "virtù"
+    ],
+    "why": "古体：virtute = virtù。",
+    "ans": 2
+   },
+   {
+    "id": "ii4",
+    "sec": "s2",
+    "q": "ciberà 是哪个时态？",
+    "de": "non <<ciberà>>",
+    "opts": [
+     "现在时",
+     "将来时",
+     "过去时"
+    ],
+    "why": "词尾 r 加重音 à：将来时。",
+    "ans": 1
+   },
+   {
+    "id": "ii5",
+    "sec": "s3",
+    "q": "nazion 在这里是？",
+    "de": "sua <<nazion>>",
+    "opts": [
+     "出身",
+     "国家",
+     "民族主义"
+    ],
+    "why": "古义：诞生、出身。",
+    "ans": 0
+   },
+   {
+    "id": "ii6",
+    "sec": "s3",
+    "q": "feltro e feltro 有定论吗？",
+    "de": "tra <<feltro e feltro>>",
+    "opts": [
+     "有，指两座城",
+     "有，指教宗",
+     "没有"
+    ],
+    "why": "全诗著名的谜。",
+    "ans": 2
+   }
+  ]
+ },
+ {
+  "id": "t36",
+  "t": "第 106–108 行：卑微的意大利",
+  "de": "Di quella umile Italia fia salute",
+  "min": 45,
+  "html": "<p>[[Di{=对于} quella{=那个} umile{=卑微的} Italia{=意大利} fia{=将是} salute{=救星}]]</p><p>[[per{=为了} cui{=它} morì{=死了} la{=那} vergine{=处女} Cammilla{=卡米拉},]]</p><p>[[Eurialo{=欧律阿罗斯} e{=和} Turno{=图尔努斯} e{=和} Niso{=尼索斯} di{=因} ferute{=伤口}.]]</p><p>它将是那卑微的意大利的救星；处女卡米拉、欧律阿罗斯、图尔努斯和尼索斯，都是为了这个意大利负伤而死。</p>\n<p>猎犬将拯救意大利。学 fia、per cui、以及维吉尔史诗里的四个死者。最后通读第 73–108 行。</p>\n<h4>一、fia：将是</h4>\n<p>Di quella umile Italia fia salute：它将是那卑微的意大利的拯救。fia = sarà，essere 将来时的古体。salute：拯救（今天多指健康）。</p>\n<p>umile Italia：卑微、低洼的意大利。这个词来自《埃涅阿斯纪》，本指海岸低平。</p>\n{{quiz:s1}}\n<h4>二、per cui morì</h4>\n<p>per cui morì la vergine Cammilla, Eurialo e Turno e Niso di ferute：为了它，处女卡米拉、欧律阿罗斯、图尔努斯和尼索斯都因伤而死。四个人都是《埃涅阿斯纪》里的人物，两边的人都有：卡米拉、图尔努斯是意大利人，欧律阿罗斯、尼索斯是特洛伊人。</p>\n<ul><li>morì：morire 的远过去时第三人称单数；四个主语，动词却用单数（第 15 课）。</li><li>ferute = ferite，伤。di 表示原因。</li></ul>\n{{quiz:s2}}\n<h4>三、通读第 73–108 行</h4>\n<ol class=\"steps\"><li>标出维吉尔的话从哪里开始、到哪里结束（第 67–111 行）。</li><li>找出但丁对维吉尔说的话（第 79–90 行）：称呼、致敬、求救三部分。</li><li>找出所有将来时：saranno、verrà、farà、ciberà、sarà、fia。</li><li>读注解里关于猎犬的各种解释。</li></ol>\n<p>下一段，维吉尔会说出他的计划：带但丁穿过地狱和炼狱，然后另一位灵魂会带他上天堂。</p>\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍。背的时候连上前面学过的诗行，一直从第 1 行背到第 108 行。</p><p>读一读：去《地狱篇》第一歌，读第 106–108 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "jj1",
+    "sec": "s1",
+    "q": "fia 今天怎么说？",
+    "de": "<<fia>> salute",
+    "opts": [
+     "figlia",
+     "sarà",
+     "fa"
+    ],
+    "why": "essere 将来时的古体。",
+    "ans": 1
+   },
+   {
+    "id": "jj2",
+    "sec": "s1",
+    "q": "salute 在这里是？",
+    "de": "fia <<salute>>",
+    "opts": [
+     "拯救",
+     "健康",
+     "问候"
+    ],
+    "why": "古义：拯救。",
+    "ans": 0
+   },
+   {
+    "id": "jj3",
+    "sec": "s2",
+    "q": "per cui 指？",
+    "de": "<<per cui>> morì",
+    "opts": [
+     "因为猎犬",
+     "通过谁",
+     "为了意大利"
+    ],
+    "why": "cui 指 Italia。",
+    "ans": 2
+   },
+   {
+    "id": "jj4",
+    "sec": "s2",
+    "q": "ferute 今天怎么写？",
+    "de": "Niso di <<ferute>>",
+    "opts": [
+     "fiere",
+     "ferite",
+     "ferme"
+    ],
+    "why": "伤。",
+    "ans": 1
+   },
+   {
+    "id": "jj5",
+    "sec": "s3",
+    "q": "这四个人出自哪部书？",
+    "de": "Eurialo e Turno e Niso",
+    "opts": [
+     "《埃涅阿斯纪》",
+     "《圣经》",
+     "《伊利亚特》"
+    ],
+    "why": "维吉尔的史诗。",
+    "ans": 0
+   },
+   {
+    "id": "jj6",
+    "sec": "s3",
+    "q": "umile 在这里是？",
+    "de": "quella <<umile>> Italia",
+    "opts": [
+     "谦虚的人",
+     "潮湿的",
+     "低平卑微的"
+    ],
+    "why": "来自维吉尔的史诗，本指海岸低平。",
+    "ans": 2
+   }
+  ]
  }
 ]

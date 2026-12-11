@@ -63,6 +63,7 @@ L.append({"id": "t1", "t": "第 1–3 行：幽暗的森林", "de": "Nel mezzo d
 
 exec(pathlib.Path(__file__).with_name("lessons_2_12.py").read_text(encoding="utf8"))
 exec(pathlib.Path(__file__).with_name("lessons_13_24.py").read_text(encoding="utf8"))
+exec(pathlib.Path(__file__).with_name("lessons_25_36.py").read_text(encoding="utf8"))
 
 out = []
 for l in L:
