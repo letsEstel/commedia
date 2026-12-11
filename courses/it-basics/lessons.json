@@ -11346,5 +11346,875 @@
     "ans": 2
    }
   ]
+ },
+ {
+  "id": "t131",
+  "t": "第三歌第 109–111 行：炭火般的眼睛",
+  "de": "Caron dimonio, con occhi di bragia",
+  "min": 35,
+  "html": "<p>[[Caron{=卡戎} dimonio{=魔鬼}, con{=带着} occhi{=眼睛} di{=像} bragia{=炭火},]]</p><p>[[loro{=对她们} accennando{=示意}, tutte{=全部} le{pron:=她们} raccoglie{=收拢};]]</p><p>[[batte{=打} col{=用} remo{=桨} qualunque{=任何人} s{=（自己）}'adagia{=磨蹭}.]]</p><p>魔鬼卡戎，眼睛像炭火，向她们示意，把她们全都收拢；谁磨蹭，他就用桨打谁。</p>\n<p>学 accennando、le raccoglie、和 qualunque。</p>\n<h4>一、Caron dimonio</h4>\n<p>Caron dimonio, con occhi di bragia：魔鬼卡隆，眼睛像炭火。dimonio = demonio：但丁把古典神话里的人物变成了基督教的魔鬼。bragia = brace，炭火。</p>\n{{quiz:s1}}\n<h4>二、loro accennando, tutte le raccoglie</h4>\n<p>loro accennando, tutte le raccoglie：向她们打手势，把她们全部收拢。accennando：动名词，示意。loro：向她们（间接宾语，不加 a）。</p>\n<h4>三、batte col remo qualunque s'adagia</h4>\n<p>batte col remo qualunque s'adagia：用桨打任何一个磨蹭的人。qualunque：任何一个（不变形）。adagiarsi：慢吞吞、躺下。remo：桨。</p>\n{{quiz:s2}}\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍，连上第三歌前面学过的诗行。</p><p>读一读：去《地狱篇》第三歌，读第 109–111 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "g1s",
+    "sec": "s1",
+    "q": "dimonio 今天怎么写？",
+    "de": "Caron <<dimonio>>",
+    "opts": [
+     "dono",
+     "demonio",
+     "donna"
+    ],
+    "why": "魔鬼。",
+    "ans": 1
+   },
+   {
+    "id": "g2s",
+    "sec": "s1",
+    "q": "bragia 是什么？",
+    "de": "occhi di <<bragia>>",
+    "opts": [
+     "炭火",
+     "裤子",
+     "勇敢"
+    ],
+    "why": "brace。",
+    "ans": 0
+   },
+   {
+    "id": "g3s",
+    "sec": "s2",
+    "q": "accennando 是？",
+    "de": "loro <<accennando>>",
+    "opts": [
+     "点燃",
+     "提到",
+     "示意（动名词）"
+    ],
+    "why": "打手势。",
+    "ans": 2
+   },
+   {
+    "id": "g4s",
+    "sec": "s2",
+    "q": "le raccoglie 的 le 指？",
+    "de": "tutte <<le>> raccoglie",
+    "opts": [
+     "眼睛",
+     "灵魂们",
+     "桨"
+    ],
+    "why": "阴性复数。",
+    "ans": 1
+   },
+   {
+    "id": "g5s",
+    "sec": "s3",
+    "q": "qualunque 是什么意思？",
+    "de": "<<qualunque>> s'adagia",
+    "opts": [
+     "任何一个",
+     "某一个",
+     "无论如何"
+    ],
+    "why": "不变形。",
+    "ans": 0
+   },
+   {
+    "id": "g6s",
+    "sec": "s3",
+    "q": "remo 是什么？",
+    "de": "col <<remo>>",
+    "opts": [
+     "罗慕路斯",
+     "远的",
+     "桨"
+    ],
+    "why": "划船用。",
+    "ans": 2
+   }
+  ]
+ },
+ {
+  "id": "t132",
+  "t": "第三歌第 112–114 行：秋天的落叶",
+  "de": "Come d'autunno si levan le foglie",
+  "min": 40,
+  "html": "<p>[[Come{=正如} d{=在}'autunno{=秋天} si{=（自己）} levan{=飘落} le{=那些} foglie{=叶子}]]</p><p>[[l{la:=那}'una{=一片} appresso{=接着} de{=…} l{la:=那}'altra{=另一片}, fin{=直到} che{cong:=（直到）} 'l{il:=那} ramo{=树枝}]]</p><p>[[vede{=看见} a{=在} la{=那} terra{=地上} tutte{=全部} le{=那些} sue{=它的} spoglie{=衣裳},]]</p><p>就像秋天的叶子，一片接着一片飘落，直到树枝看见它所有的衣裳都落在地上，</p>\n<p>维吉尔《埃涅阿斯纪》第六卷的落叶比喻，但丁改写。学 si levan、l'una appresso de l'altra、和 spoglie。</p>\n<h4>一、Come d'autunno si levan le foglie</h4>\n<p>Come d'autunno si levan le foglie：就像秋天树叶一片片落下。d'autunno：在秋天（di 表时间）。si levan：脱离（levarsi，第 86 课的 levai）。</p>\n{{quiz:s1}}\n<h4>二、l'una appresso de l'altra</h4>\n<p>l'una appresso de l'altra, fin che 'l ramo vede a la terra tutte le sue spoglie：一片接一片，直到树枝看见自己所有的衣裳都落在地上。l'una … l'altra：一个……另一个。appresso：紧接着。spoglie：衣裳、遗物。树枝“看见”：拟人。</p>\n<div class=\"tip\">维吉尔的原文比喻的是死者的数目之多；但丁比喻的是一个接一个、自愿脱落。</div>\n{{quiz:s2}}\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍，连上第三歌前面学过的诗行。</p><p>读一读：去《地狱篇》第三歌，读第 112–114 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "h1s",
+    "sec": "s1",
+    "q": "d'autunno 的 di 表示？",
+    "de": "<<d'>>autunno",
+    "opts": [
+     "来源",
+     "时间",
+     "所属"
+    ],
+    "why": "在秋天。",
+    "ans": 1
+   },
+   {
+    "id": "h2s",
+    "sec": "s1",
+    "q": "si levan 在这里是？",
+    "de": "<<si levan>> le foglie",
+    "opts": [
+     "脱落",
+     "起床",
+     "举起"
+    ],
+    "why": "离开树枝。",
+    "ans": 0
+   },
+   {
+    "id": "h3s",
+    "sec": "s2",
+    "q": "l'una … l'altra 是？",
+    "de": "<<l'una>> appresso de <<l'altra>>",
+    "opts": [
+     "这个和那个",
+     "第一和第二",
+     "一个接一个"
+    ],
+    "why": "逐一。",
+    "ans": 2
+   },
+   {
+    "id": "h4s",
+    "sec": "s2",
+    "q": "spoglie 是什么？",
+    "de": "le sue <<spoglie>>",
+    "opts": [
+     "脱衣",
+     "衣裳（叶子）",
+     "战利品"
+    ],
+    "why": "遗物。",
+    "ans": 1
+   },
+   {
+    "id": "h5s",
+    "sec": "s3",
+    "q": "这个比喻来自哪里？",
+    "de": "Come d'autunno",
+    "opts": [
+     "《埃涅阿斯纪》第六卷",
+     "《圣经》",
+     "荷马"
+    ],
+    "why": "维吉尔。",
+    "ans": 0
+   },
+   {
+    "id": "h6s",
+    "sec": "s3",
+    "q": "ramo 是什么？",
+    "de": "'l <<ramo>>",
+    "opts": [
+     "铜",
+     "分支机构",
+     "树枝"
+    ],
+    "why": "枝。",
+    "ans": 2
+   }
+  ]
+ },
+ {
+  "id": "t133",
+  "t": "第三歌第 115–117 行：像鸟听见召唤",
+  "de": "per cenni come augel per suo richiamo",
+  "min": 35,
+  "html": "<p>[[similemente{=同样} il{=那} mal{=坏的} seme{=种子} d{=…的}'Adamo{=亚当}]]</p><p>[[gittansi{=纷纷跳下} di{=从} quel{=那} lito{=岸} ad{=一} una{=个} ad{=一} una{=个},]]</p><p>[[per{=按照} cenni{=示意} come{=像} augel{=鸟} per{=按照} suo{=它的} richiamo{=呼唤}.]]</p><p>亚当的坏种子也是这样，看着示意，一个一个从岸上跳下去，像鸟儿听从诱鸟的呼唤。</p>\n<p>学 similemente、gittansi、和 augel。</p>\n<h4>一、similemente il mal seme d'Adamo</h4>\n<p>similemente il mal seme d'Adamo：亚当的坏种子也同样。similemente = similmente。mal seme d'Adamo：亚当的坏子孙，罪人。seme：第 129 课。</p>\n{{quiz:s1}}\n<h4>二、gittansi di quel lito ad una ad una</h4>\n<p>gittansi di quel lito ad una ad una：一个接一个从那岸上跳下去。gittansi = si gettano（第 28 课 andovvi 那种贴法）。lito = lido，岸。ad una ad una：一个一个（第 24 课 a poco a poco 的句式）。</p>\n<h4>三、come augel per suo richiamo</h4>\n<p>per cenni come augel per suo richiamo：看手势，像鸟听见诱鸟的召唤。augel = uccello。richiamo：诱鸟哨。</p>\n{{quiz:s2}}\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍，连上第三歌前面学过的诗行。</p><p>读一读：去《地狱篇》第三歌，读第 115–117 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "i1s",
+    "sec": "s1",
+    "q": "similemente 今天怎么写？",
+    "de": "<<similemente>>",
+    "opts": [
+     "simile",
+     "similmente",
+     "semplice"
+    ],
+    "why": "同样地。",
+    "ans": 1
+   },
+   {
+    "id": "i2s",
+    "sec": "s1",
+    "q": "mal seme d'Adamo 指？",
+    "de": "il <<mal seme d'Adamo>>",
+    "opts": [
+     "罪人",
+     "苹果",
+     "蛇"
+    ],
+    "why": "亚当的坏子孙。",
+    "ans": 0
+   },
+   {
+    "id": "i3s",
+    "sec": "s2",
+    "q": "gittansi 拆开是？",
+    "de": "<<gittansi>>",
+    "opts": [
+     "si getta",
+     "gettare + si",
+     "si gettano"
+    ],
+    "why": "跳下。",
+    "ans": 2
+   },
+   {
+    "id": "i4s",
+    "sec": "s2",
+    "q": "lito 今天怎么写？",
+    "de": "di quel <<lito>>",
+    "opts": [
+     "luce",
+     "lido",
+     "lato"
+    ],
+    "why": "岸。",
+    "ans": 1
+   },
+   {
+    "id": "i5s",
+    "sec": "s3",
+    "q": "augel 今天怎么说？",
+    "de": "come <<augel>>",
+    "opts": [
+     "uccello",
+     "angelo",
+     "aurora"
+    ],
+    "why": "鸟。",
+    "ans": 0
+   },
+   {
+    "id": "i6s",
+    "sec": "s3",
+    "q": "richiamo 是什么？",
+    "de": "per suo <<richiamo>>",
+    "opts": [
+     "回忆",
+     "电话",
+     "诱鸟的召唤"
+    ],
+    "why": "鸟哨。",
+    "ans": 2
+   }
+  ]
+ },
+ {
+  "id": "t134",
+  "t": "第三歌第 118–120 行：这边又聚了新的一群",
+  "de": "anche di qua nuova schiera s'auna",
+  "min": 35,
+  "html": "<p>[[Così{=就这样} sen{=离去} vanno{=他们走} su{=在…上} per{=沿着} l{la:=那}'onda{=波浪} bruna{=昏暗的},]]</p><p>[[e{=而} avanti{=在…之前} che{cong:=（之前）} sien{=他们已} di{=在} là{=那边} discese{=下船},]]</p><p>[[anche{=又} di{=在} qua{=这边} nuova{=新的} schiera{=一群} s{=（自己）}'auna{=聚集}.]]</p><p>他们就这样渡过昏暗的波浪；还没在对岸下船，这边又聚起了新的一群。</p>\n<p>学 sen vanno、avanti che + 虚拟式、和 s'auna。</p>\n<h4>一、Così sen vanno su per l'onda bruna</h4>\n<p>Così sen vanno su per l'onda bruna：他们就这样在黑暗的水波上离去。sen vanno = se ne vanno（第 47 课的 se n'andava）。onda：波浪。bruna：暗色的（第二歌第一行的 aere bruno）。</p>\n{{quiz:s1}}\n<h4>二、avanti che sien di là discese</h4>\n<p>e avanti che sien di là discese：在他们还没在对岸下船之前。avanti che = prima che + 虚拟式（第 50 课）。sien = siano。discese：下船的，阴性复数（anime）。</p>\n<h4>三、nuova schiera s'auna</h4>\n<p>anche di qua nuova schiera s'auna：这边又聚起了新的一群。s'auna：聚集（adunarsi）。schiera：第 81 课。永无止境的死亡。</p>\n{{quiz:s2}}\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍，连上第三歌前面学过的诗行。</p><p>读一读：去《地狱篇》第三歌，读第 118–120 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "j1s",
+    "sec": "s1",
+    "q": "sen vanno 补全是？",
+    "de": "<<sen vanno>>",
+    "opts": [
+     "sono andati",
+     "se ne vanno",
+     "senza vanno"
+    ],
+    "why": "离去。",
+    "ans": 1
+   },
+   {
+    "id": "j2s",
+    "sec": "s1",
+    "q": "onda bruna 是？",
+    "de": "l'<<onda bruna>>",
+    "opts": [
+     "黑暗的水波",
+     "棕色头发",
+     "暗流"
+    ],
+    "why": "冥河。",
+    "ans": 0
+   },
+   {
+    "id": "j3s",
+    "sec": "s2",
+    "q": "avanti che 后用？",
+    "de": "avanti che <<sien>>",
+    "opts": [
+     "直陈式",
+     "将来时",
+     "虚拟式"
+    ],
+    "why": "之前。",
+    "ans": 2
+   },
+   {
+    "id": "j4s",
+    "sec": "s2",
+    "q": "sien 今天怎么写？",
+    "de": "<<sien>>",
+    "opts": [
+     "siete",
+     "siano",
+     "sono"
+    ],
+    "why": "虚拟式复数。",
+    "ans": 1
+   },
+   {
+    "id": "j5s",
+    "sec": "s3",
+    "q": "s'auna 是什么意思？",
+    "de": "nuova schiera <<s'auna>>",
+    "opts": [
+     "聚集",
+     "一个",
+     "加入"
+    ],
+    "why": "adunarsi。",
+    "ans": 0
+   },
+   {
+    "id": "j6s",
+    "sec": "s3",
+    "q": "di qua 和 di là 是？",
+    "de": "<<di là>> … <<di qua>>",
+    "opts": [
+     "这里和那里（时间）",
+     "上面下面",
+     "对岸和这边"
+    ],
+    "why": "两岸。",
+    "ans": 2
+   }
+  ]
+ },
+ {
+  "id": "t135",
+  "t": "第三歌第 121–123 行：死在神怒中的人",
+  "de": "quelli che muoion ne l'ira di Dio",
+  "min": 35,
+  "html": "<p>[[«Figliuol{=孩子} mio{=我的}», disse{=说} 'l{il:=那位} maestro{=老师} cortese{=亲切的},]]</p><p>[[«quelli{=那些人} che{rel:=他们} muoion{=死} ne{in:=在} l{la:=那}'ira{=愤怒} di{=…的} Dio{=神}]]</p><p>[[tutti{=全都} convegnon{=聚集} qui{=这里} d{=从}'ogne{=每个} paese{=地方};]]</p><p>“我的孩子，”亲切的老师说，“凡是死在上帝愤怒之中的人，都从各地聚到这里；</p>\n<p>学 figliuol mio、muoion、和 convegnon。</p>\n<h4>一、Figliuol mio</h4>\n<p>«Figliuol mio», disse 'l maestro cortese：“我的孩子，”宽厚的老师说。维吉尔第一次这样称呼但丁。figliuol：第 25 课。</p>\n{{quiz:s1}}\n<h4>二、quelli che muoion ne l'ira di Dio</h4>\n<p>quelli che muoion ne l'ira di Dio：那些死在神怒中的人。muoion = muoiono，morire 现在时复数，不规则。</p>\n<h4>三、tutti convegnon qui d'ogne paese</h4>\n<p>tutti convegnon qui d'ogne paese：都从各地汇聚到这里。convegnon = convengono，convenire 的本义：聚到一起。</p>\n{{quiz:s2}}\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍，连上第三歌前面学过的诗行。</p><p>读一读：去《地狱篇》第三歌，读第 121–123 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "k1s",
+    "sec": "s1",
+    "q": "figliuol mio 是？",
+    "de": "<<Figliuol mio>>",
+    "opts": [
+     "我的朋友",
+     "我的孩子",
+     "我的儿子（亲生）"
+    ],
+    "why": "亲切的称呼。",
+    "ans": 1
+   },
+   {
+    "id": "k2s",
+    "sec": "s1",
+    "q": "cortese 修饰？",
+    "de": "'l maestro <<cortese>>",
+    "opts": [
+     "maestro",
+     "Dio",
+     "figliuol"
+    ],
+    "why": "宽厚的老师。",
+    "ans": 0
+   },
+   {
+    "id": "k3s",
+    "sec": "s2",
+    "q": "muoion 今天怎么写？",
+    "de": "quelli che <<muoion>>",
+    "opts": [
+     "muovere",
+     "morirono",
+     "muoiono"
+    ],
+    "why": "morire 现在时复数。",
+    "ans": 2
+   },
+   {
+    "id": "k4s",
+    "sec": "s2",
+    "q": "ne l'ira di Dio 是？",
+    "de": "<<ne l'ira di Dio>>",
+    "opts": [
+     "因神而怒",
+     "在神怒中（未悔改）",
+     "被神杀死"
+    ],
+    "why": "死于罪中。",
+    "ans": 1
+   },
+   {
+    "id": "k5s",
+    "sec": "s3",
+    "q": "convegnon 的本义？",
+    "de": "tutti <<convegnon>>",
+    "opts": [
+     "聚到一起",
+     "必须",
+     "方便"
+    ],
+    "why": "convenire。",
+    "ans": 0
+   },
+   {
+    "id": "k6s",
+    "sec": "s3",
+    "q": "d'ogne paese 是？",
+    "de": "<<d'ogne paese>>",
+    "opts": [
+     "每个村庄的",
+     "每个国家",
+     "从各地"
+    ],
+    "why": "来源。",
+    "ans": 2
+   }
+  ]
+ },
+ {
+  "id": "t136",
+  "t": "第三歌第 124–126 行：恐惧变成了渴望",
+  "de": "sì che la tema si volve in disio",
+  "min": 35,
+  "html": "<p>[[e{=而且} pronti{=急切} sono{=他们是} a{=去} trapassar{=渡过} lo{=那条} rio{=河},]]</p><p>[[ché{=因为} la{=那} divina{=神圣的} giustizia{=正义} li{acc:=他们} sprona{=鞭策},]]</p><p>[[sì{=以至于} che{cong:=（以至于）} la{=那} tema{=恐惧} si{=（自己）} volve{=转变} in{=成} disio{=渴望}.]]</p><p>他们急着渡过这条河，因为神圣的正义在鞭策他们，以至于恐惧变成了渴望。</p>\n<p>学 pronti a、rio、sprona、和 si volve in。</p>\n<h4>一、e pronti sono a trapassar lo rio</h4>\n<p>e pronti sono a trapassar lo rio：他们急于渡过这条河。pronti a + 不定式。rio：河（诗语）。这回答了但丁第 73–75 行的问题。</p>\n{{quiz:s1}}\n<h4>二、la divina giustizia li sprona</h4>\n<p>ché la divina giustizia li sprona：因为神的正义鞭策着他们。sprona：用马刺催（sprone：马刺）。</p>\n<h4>三、la tema si volve in disio</h4>\n<p>sì che la tema si volve in disio：以至于恐惧变成了渴望。tema：恐惧（第 63 课）。si volve in：转变为。disio：渴望（第 70 课）。罪人自己渴望受罚：最可怕的心理学。</p>\n{{quiz:s2}}\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍，连上第三歌前面学过的诗行。</p><p>读一读：去《地狱篇》第三歌，读第 124–126 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "l1s",
+    "sec": "s1",
+    "q": "rio 在这里是？",
+    "de": "lo <<rio>>",
+    "opts": [
+     "笑",
+     "河",
+     "邪恶的"
+    ],
+    "why": "诗语。",
+    "ans": 1
+   },
+   {
+    "id": "l2s",
+    "sec": "s1",
+    "q": "pronti a 是？",
+    "de": "<<pronti sono a>> trapassar",
+    "opts": [
+     "急于",
+     "准备好的饭",
+     "立刻"
+    ],
+    "why": "准备做。",
+    "ans": 0
+   },
+   {
+    "id": "l3s",
+    "sec": "s2",
+    "q": "sprona 是什么意思？",
+    "de": "li <<sprona>>",
+    "opts": [
+     "浪费",
+     "喷",
+     "鞭策"
+    ],
+    "why": "用马刺催。",
+    "ans": 2
+   },
+   {
+    "id": "l4s",
+    "sec": "s2",
+    "q": "谁鞭策他们？",
+    "de": "la divina giustizia",
+    "opts": [
+     "魔鬼",
+     "神的正义",
+     "卡隆"
+    ],
+    "why": "第 4 行的“正义”。",
+    "ans": 1
+   },
+   {
+    "id": "l5s",
+    "sec": "s3",
+    "q": "si volve in 是？",
+    "de": "<<si volve in>> disio",
+    "opts": [
+     "转变为",
+     "飞向",
+     "包裹在"
+    ],
+    "why": "变成。",
+    "ans": 0
+   },
+   {
+    "id": "l6s",
+    "sec": "s3",
+    "q": "tema 在这里是？",
+    "de": "la <<tema>>",
+    "opts": [
+     "主题",
+     "作文",
+     "恐惧"
+    ],
+    "why": "第 63 课。",
+    "ans": 2
+   }
+  ]
+ },
+ {
+  "id": "t137",
+  "t": "第三歌第 127–129 行：卡隆的话是好兆头",
+  "de": "che 'l suo dir suona",
+  "min": 35,
+  "html": "<p>[[Quinci{=从这里} non{=不} passa{=经过} mai{=从来} anima{=灵魂} buona{=善良的};]]</p><p>[[e{=所以} però{=因此}, se{=如果} Caron{=卡戎} di{=对} te{=你} si{=（自己）} lagna{=抱怨},]]</p><p>[[ben{=很} puoi{=你能} sapere{=知道} omai{=现在} che{=什么} 'l{il:=那} suo{=他的} dir{=话} suona{=意味着}».]]</p><p>善良的灵魂从来不从这里经过；所以，如果卡戎冲着你抱怨，你现在应该明白他的话是什么意思了。”</p>\n<p>学 mai anima buona、si lagna、和 suona。</p>\n<h4>一、Quinci non passa mai anima buona</h4>\n<p>Quinci non passa mai anima buona：从这里从来没有善的灵魂经过。quinci：从这里（第 127 课是“于是”）。</p>\n{{quiz:s1}}\n<h4>二、se Caron di te si lagna</h4>\n<p>e però, se Caron di te si lagna：所以，如果卡隆抱怨你。lagnarsi di：抱怨……。però：所以（古义，今天是“但是”）。</p>\n<h4>三、che 'l suo dir suona</h4>\n<p>ben puoi sapere omai che 'l suo dir suona：你现在可以明白他的话意味着什么。suona：意味着（本义：发出声响）。卡隆拒绝渡他，正说明但丁是善的灵魂。</p>\n{{quiz:s2}}\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍，连上第三歌前面学过的诗行。</p><p>读一读：去《地狱篇》第三歌，读第 127–129 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "m1s",
+    "sec": "s1",
+    "q": "quinci 在这里是？",
+    "de": "<<Quinci>> non passa",
+    "opts": [
+     "五",
+     "从这里",
+     "于是"
+    ],
+    "why": "地点。",
+    "ans": 1
+   },
+   {
+    "id": "m2s",
+    "sec": "s1",
+    "q": "anima buona 指？",
+    "de": "<<anima buona>>",
+    "opts": [
+     "善的灵魂",
+     "好人（活着）",
+     "好胃口"
+    ],
+    "why": "得救者。",
+    "ans": 0
+   },
+   {
+    "id": "m3s",
+    "sec": "s2",
+    "q": "si lagna 是什么意思？",
+    "de": "di te <<si lagna>>",
+    "opts": [
+     "流泪",
+     "躺下",
+     "抱怨"
+    ],
+    "why": "lagnarsi。",
+    "ans": 2
+   },
+   {
+    "id": "m4s",
+    "sec": "s2",
+    "q": "però 在这里是？",
+    "de": "e <<però>>",
+    "opts": [
+     "也许",
+     "所以",
+     "但是"
+    ],
+    "why": "古义。",
+    "ans": 1
+   },
+   {
+    "id": "m5s",
+    "sec": "s3",
+    "q": "suona 在这里是？",
+    "de": "'l suo dir <<suona>>",
+    "opts": [
+     "意味着",
+     "演奏",
+     "响铃"
+    ],
+    "why": "含义。",
+    "ans": 0
+   },
+   {
+    "id": "m6s",
+    "sec": "s3",
+    "q": "卡隆的拒绝说明？",
+    "de": "se Caron di te si lagna",
+    "opts": [
+     "但丁有罪",
+     "卡隆恨维吉尔",
+     "但丁会得救"
+    ],
+    "why": "好兆头。",
+    "ans": 2
+   }
+  ]
+ },
+ {
+  "id": "t138",
+  "t": "第三歌第 130–132 行：大地震动",
+  "de": "la buia campagna tremò sì forte",
+  "min": 35,
+  "html": "<p>[[Finito{=说完} questo{=这些}, la{=那} buia{=黑暗的} campagna{=原野}]]</p><p>[[tremò{=颤抖} sì{=如此} forte{=剧烈}, che{cong:=以至于} de{=因} lo{=那} spavento{=惊恐}]]</p><p>[[la{=那} mente{=记忆} di{=用} sudore{=汗} ancor{=至今} mi{=使我} bagna{=浸湿}.]]</p><p>话刚说完，黑暗的原野就剧烈地震动起来；一想起那时的惊恐，至今还让我冷汗直流。</p>\n<p>学 finito questo、buia、和 mi bagna。</p>\n<h4>一、Finito questo</h4>\n<p>Finito questo, la buia campagna tremò sì forte：这话说完，黑暗的原野剧烈震动。finito questo：独立分词结构，“这个结束之后”。buia：黑暗的。campagna：原野。</p>\n{{quiz:s1}}\n<h4>二、de lo spavento la mente di sudore ancor mi bagna</h4>\n<p>che de lo spavento la mente di sudore ancor mi bagna：那恐惧，至今想起来还让我出一身汗。la mente：回忆（第 48 课的 mente）。bagna：浸湿。现在时：写作时的但丁仍在出汗。</p>\n{{quiz:s2}}\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍，连上第三歌前面学过的诗行。</p><p>读一读：去《地狱篇》第三歌，读第 130–132 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "n1s",
+    "sec": "s1",
+    "q": "Finito questo 是什么结构？",
+    "de": "<<Finito questo>>",
+    "opts": [
+     "疑问",
+     "独立分词结构",
+     "命令"
+    ],
+    "why": "这个结束后。",
+    "ans": 1
+   },
+   {
+    "id": "n2s",
+    "sec": "s1",
+    "q": "buia 是什么意思？",
+    "de": "la <<buia>> campagna",
+    "opts": [
+     "黑暗的",
+     "好的",
+     "牛"
+    ],
+    "why": "暗。",
+    "ans": 0
+   },
+   {
+    "id": "n3s",
+    "sec": "s2",
+    "q": "spavento 是什么？",
+    "de": "de lo <<spavento>>",
+    "opts": [
+     "空间",
+     "花费",
+     "恐惧"
+    ],
+    "why": "惊吓。",
+    "ans": 2
+   },
+   {
+    "id": "n4s",
+    "sec": "s2",
+    "q": "bagna 为什么是现在时？",
+    "de": "ancor mi <<bagna>>",
+    "opts": [
+     "将来",
+     "写作时仍在出汗",
+     "错误"
+    ],
+    "why": "回忆中。",
+    "ans": 1
+   },
+   {
+    "id": "n5s",
+    "sec": "s3",
+    "q": "sudore 是什么？",
+    "de": "di <<sudore>>",
+    "opts": [
+     "汗",
+     "南方",
+     "苏打"
+    ],
+    "why": "汗水。",
+    "ans": 0
+   },
+   {
+    "id": "n6s",
+    "sec": "s3",
+    "q": "tremò 是哪个时态？",
+    "de": "<<tremò>> sì forte",
+    "opts": [
+     "现在时",
+     "将来时",
+     "远过去时"
+    ],
+    "why": "-ò。",
+    "ans": 2
+   }
+  ]
+ },
+ {
+  "id": "t139",
+  "t": "第三歌第 133–135 行：一道红光",
+  "de": "che balenò una luce vermiglia",
+  "min": 35,
+  "html": "<p>[[La{=那} terra{=大地} lagrimosa{=满是泪水的} diede{=刮出} vento{=风},]]</p><p>[[che{rel:=它} balenò{=闪出} una{=一道} luce{=光} vermiglia{=朱红色的}]]</p><p>[[la{=那} qual{=它} mi{=我} vinse{=压倒} ciascun{=每一种} sentimento{=知觉};]]</p><p>满是泪水的大地刮起一阵风，风里闪出一道朱红色的光，压倒了我的一切知觉；</p>\n<p>学 lagrimosa、balenò、和 mi vinse。</p>\n<h4>一、La terra lagrimosa diede vento</h4>\n<p>La terra lagrimosa diede vento：泪水浸透的大地刮起了风。lagrimosa：充满眼泪的（和第 26 课的 dilettoso 同一个后缀）。diede：dare 远过去时。</p>\n{{quiz:s1}}\n<h4>二、che balenò una luce vermiglia</h4>\n<p>che balenò una luce vermiglia：一道红光闪了一下。balenò：闪电般闪过。vermiglia：朱红的（第 34 歌撒旦的脸也是 vermiglia）。</p>\n<h4>三、la qual mi vinse ciascun sentimento</h4>\n<p>la qual mi vinse ciascun sentimento：它征服了我的每一种知觉。vinse：vincere 远过去时。sentimento：知觉（第 33 歌）。</p>\n{{quiz:s2}}\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍，连上第三歌前面学过的诗行。</p><p>读一读：去《地狱篇》第三歌，读第 133–135 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "o1s",
+    "sec": "s1",
+    "q": "lagrimosa 是什么意思？",
+    "de": "La terra <<lagrimosa>>",
+    "opts": [
+     "湖",
+     "充满泪水的",
+     "流泪的人"
+    ],
+    "why": "充满泪水。",
+    "ans": 1
+   },
+   {
+    "id": "o2s",
+    "sec": "s1",
+    "q": "diede 的不定式？",
+    "de": "<<diede>> vento",
+    "opts": [
+     "dare",
+     "dire",
+     "dovere"
+    ],
+    "why": "远过去时。",
+    "ans": 0
+   },
+   {
+    "id": "o3s",
+    "sec": "s2",
+    "q": "balenò 是什么意思？",
+    "de": "che <<balenò>>",
+    "opts": [
+     "鲸鱼",
+     "跳舞",
+     "闪过"
+    ],
+    "why": "闪电。",
+    "ans": 2
+   },
+   {
+    "id": "o4s",
+    "sec": "s2",
+    "q": "vermiglia 是什么颜色？",
+    "de": "luce <<vermiglia>>",
+    "opts": [
+     "银",
+     "朱红",
+     "绿"
+    ],
+    "why": "红色。",
+    "ans": 1
+   },
+   {
+    "id": "o5s",
+    "sec": "s3",
+    "q": "vinse 的不定式？",
+    "de": "mi <<vinse>>",
+    "opts": [
+     "vincere",
+     "vivere",
+     "vedere"
+    ],
+    "why": "征服。",
+    "ans": 0
+   },
+   {
+    "id": "o6s",
+    "sec": "s3",
+    "q": "sentimento 在这里是？",
+    "de": "ciascun <<sentimento>>",
+    "opts": [
+     "感情",
+     "意见",
+     "知觉"
+    ],
+    "why": "感官。",
+    "ans": 2
+   }
+  ]
+ },
+ {
+  "id": "t140",
+  "t": "第三歌第 136 行：像被睡意攫住的人",
+  "de": "e caddi come l'uom cui sonno piglia",
+  "min": 50,
+  "html": "<p>[[e{=于是} caddi{=我倒下} come{=像} l{lo:=那}'uom{=人} cui{=他} sonno{=睡意} piglia{=抓住}.]]</p><p>我像被睡意抓住的人那样倒了下去。</p>\n<p>第三歌最后一行。学 caddi、cui 作宾语、和 piglia。然后通读第三歌。</p>\n<h4>一、e caddi come l'uom cui sonno piglia</h4>\n<p>e caddi come l'uom cui sonno piglia：我倒下了，像一个被睡意攫住的人。caddi：cadere 远过去时第一人称。cui：作宾语（第 43 课）。piglia：抓住、攫住。</p>\n<p>但丁怎么过的河？他没说。醒来时已经在对岸：第四歌的开头。</p>\n{{quiz:s1}}\n<h4>二、第三歌全文通读</h4>\n<ol class=\"steps\"><li>背下铭文九行。</li><li>按情节分段：铭文（1–21）、中立者（22–69）、阿刻戎与卡隆（70–129）、地震（130–136）。</li><li>找出三个比喻：旋风里的沙（30）、落叶（112）、鸟（117）。</li><li>找出所有否定命令：non isperate、non ti crucciare、non dimandare。</li><li>读第四歌开头：Ruppemi l'alto sonno ne la testa（深沉的睡梦在我脑中被打破）。</li></ol>\n<p>一百四十课，四百一十四行。前三歌是全诗的序曲：迷途、召唤、入门。从第四歌起，是九层地狱。</p>\n{{quiz:s2}}\n{{quiz:s3}}\n<h4>背诵</h4><p>回到这一课开头的三行，跟着朗读读三遍，再合上屏幕背一遍，连上第三歌前面学过的诗行。</p><p>读一读：去《地狱篇》第三歌，读第 136–136 行，把“语法”和“注解”都点开。</p>",
+  "quiz": [
+   {
+    "id": "p1s",
+    "sec": "s1",
+    "q": "caddi 的不定式？",
+    "de": "e <<caddi>>",
+    "opts": [
+     "chiedere",
+     "cadere",
+     "cacciare"
+    ],
+    "why": "远过去时第一人称。",
+    "ans": 1
+   },
+   {
+    "id": "p2s",
+    "sec": "s1",
+    "q": "cui 在这里作？",
+    "de": "l'uom <<cui>> sonno piglia",
+    "opts": [
+     "宾语",
+     "主语",
+     "介词"
+    ],
+    "why": "被睡意攫住的人。",
+    "ans": 0
+   },
+   {
+    "id": "p3s",
+    "sec": "s2",
+    "q": "piglia 是什么意思？",
+    "de": "sonno <<piglia>>",
+    "opts": [
+     "枕头",
+     "堆",
+     "攫住"
+    ],
+    "why": "pigliare。",
+    "ans": 2
+   },
+   {
+    "id": "p4s",
+    "sec": "s2",
+    "q": "但丁怎么过的河？",
+    "de": "e caddi",
+    "opts": [
+     "游过去",
+     "诗里没说",
+     "卡隆载他"
+    ],
+    "why": "醒来已在对岸。",
+    "ans": 1
+   },
+   {
+    "id": "p5s",
+    "sec": "s3",
+    "q": "第三歌共多少行？",
+    "de": "e caddi come l'uom",
+    "opts": [
+     "136",
+     "142",
+     "139"
+    ],
+    "why": "45 节加一行。",
+    "ans": 0
+   },
+   {
+    "id": "p6s",
+    "sec": "s3",
+    "q": "前三歌合起来是？",
+    "de": "<<e caddi>>",
+    "opts": [
+     "地狱第一圈",
+     "炼狱",
+     "全诗的序曲"
+    ],
+    "why": "迷途、召唤、入门。",
+    "ans": 2
+   }
+  ]
  }
 ]
