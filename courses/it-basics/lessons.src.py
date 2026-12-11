@@ -67,6 +67,7 @@ exec(pathlib.Path(__file__).with_name("lessons_25_36.py").read_text(encoding="ut
 exec(pathlib.Path(__file__).with_name("lessons_37_46.py").read_text(encoding="utf8"))
 exec(pathlib.Path(__file__).with_name("lessons_c2a.py").read_text(encoding="utf8"))
 exec(pathlib.Path(__file__).with_name("lessons_c2b.py").read_text(encoding="utf8"))
+exec(pathlib.Path(__file__).with_name("lessons_c2c.py").read_text(encoding="utf8"))
 
 out = []
 for l in L:
