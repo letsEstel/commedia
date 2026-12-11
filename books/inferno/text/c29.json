@@ -1,0 +1,1336 @@
+[
+ {
+  "h": "杰里·德尔·贝洛",
+  "t": "la vïolenta morte che non li è vendicata ancor",
+  "k": "1",
+  "s": [
+   {
+    "de": "La{=那} molta{=许多} gente{=人} e{=和} le{=那些} diverse{=各种} piaghe{=伤口} // avean{=已} le{=那} luci{=眼睛} mie{=我的} sì{=那么} inebrïate{=迷醉}, // che{cong:=以至于} de{=对} lo{=那} stare{=停留} a{=去} piangere{=哭} eran{=是} vaghe{=渴望}.",
+    "zh": "那么多的人和各种各样的伤口，把我的眼睛弄得那么迷醉，以至于它们只想停下来哭。",
+    "n": [
+     "La molta gente e le diverse piaghe：那么多的人和各种伤口。",
+     "avean le luci mie sì inebrïate：把我的眼睛弄得那么迷醉。",
+     "che de lo stare a piangere eran vaghe：它们只想停下来哭。",
+     "换成今天的意大利语：La molta gente e le diverse piaghe avevano così inebriato i miei occhi che erano desiderosi di restare a piangere.",
+     "molta：许多。diverse：各种。piaghe：伤口。",
+     "luci：眼睛（光）。inebrïate：迷醉的，分音符。",
+     "stare：停留。piangere：哭。vaghe：渴望的。"
+    ],
+    "c": [
+     [
+      "醉了",
+      "眼泪像酒一样让眼睛醉了。"
+     ],
+     [
+      "接上一歌",
+      "第九囊的惨状。"
+     ],
+     [
+      "想哭",
+      "但丁动了怜悯。"
+     ]
+    ],
+    "pg": "第 1–3 行"
+   },
+   {
+    "de": "Ma{=但} Virgilio{=维吉尔} mi{=对我} disse{=说}: «Che{=什么} pur{=还} guate{=你看}? // perché{=为什么} la{=那} vista{=目光} tua{=你的} pur{=还} si{=（自己）} soffolge{=停留} // là{=那里} giù{=下面} tra{=在…之间} l{le:=那些}'ombre{=影子} triste{=悲惨的} smozzicate{=残缺的}?",
+    "zh": "但维吉尔对我说：“你还在看什么？为什么你的目光还停留在下面那些悲惨残缺的影子中间？",
+    "n": [
+     "Ma Virgilio mi disse: «Che pur guate?：但维吉尔说：你还在看什么？",
+     "perché la vista tua pur si soffolge：为什么你的目光还停留。",
+     "là giù tra l'ombre triste smozzicate?：在下面那些悲惨残缺的影子中间？",
+     "换成今天的意大利语：Ma Virgilio mi disse: «Che cosa guardi ancora? perché la tua vista si sofferma ancora laggiù tra le ombre tristi e mutilate?",
+     "Virgilio：维吉尔。guate：你看。",
+     "vista：目光。soffolge：停留（支撑）。",
+     "ombre：影子。triste：悲惨的。smozzicate：残缺的。"
+    ],
+    "c": [
+     [
+      "催促",
+      "维吉尔不想让但丁停太久。"
+     ],
+     [
+      "残缺",
+      "第九囊的罪人被砍得残缺。"
+     ],
+     [
+      "第二十歌",
+      "维吉尔也批评过但丁的怜悯。"
+     ]
+    ],
+    "pg": "第 4–6 行"
+   },
+   {
+    "de": "Tu{=你} non{=没} hai{=已} fatto{=做} sì{=这样} a{=在} l{le:=那些}'altre{=别的} bolge{=囊}; // pensa{=想想}, se{=如果} tu{=你} annoverar{=数} le{=它们} credi{=打算}, // che{cong:=（说）} miglia{=英里} ventidue{=二十二} la{=那} valle{=沟} volge{=绕}.",
+    "zh": "你在其他囊都没这样；如果你打算数清他们，想想这条沟绕了二十二英里。",
+    "n": [
+     "Tu non hai fatto sì a l'altre bolge：你在其他囊都没这样。",
+     "pensa, se tu annoverar le credi：想想，如果你打算数清他们。",
+     "che miglia ventidue la valle volge：这条沟绕了二十二英里。",
+     "换成今天的意大利语：Tu non hai fatto così nelle altre bolge; pensa, se credi di contarle, che la valle gira ventidue miglia.",
+     "hai：已。bolge：囊。",
+     "pensa：想想。annoverar：数。credi：打算。",
+     "miglia：英里。ventidue：二十二。volge：绕。"
+    ],
+    "c": [
+     [
+      "二十二英里",
+      "第一次给出地狱的尺寸：注家据此推算整个地狱的大小。"
+     ],
+     [
+      "讽刺",
+      "你要一个个数吗？"
+     ],
+     [
+      "测量",
+      "但丁的地狱有精确的几何。"
+     ]
+    ],
+    "pg": "第 7–9 行"
+   },
+   {
+    "de": "E{=而} già{=已经} la{=那} luna{=月亮} è{=在} sotto{=在…下} i{art:=那些} nostri{=我们的} piedi{=脚}; // lo{=那} tempo{=时间} è{=是} poco{=少} omai{=现在} che{rel:=它} n{=给我们}'è{=被} concesso{=允许}, // e{=而} altro{=别的} è{=有} da{=要} veder{=看} che{rel:=它} tu{=你} non{=没} vedi{=看见}».",
+    "zh": "月亮已经在我们脚下了；允许我们的时间已经不多了，还有你没看见的别的东西要看。”",
+    "n": [
+     "E già la luna è sotto i nostri piedi：月亮已经在我们脚下。",
+     "lo tempo è poco omai che n'è concesso：允许我们的时间已经不多。",
+     "e altro è da veder che tu non vedi：还有你没看见的要看。",
+     "换成今天的意大利语：E già la luna è sotto i nostri piedi; il tempo che ci è concesso ormai è poco, e c'è altro da vedere che tu non vedi».",
+     "luna：月亮。piedi：脚。",
+     "tempo：时间。poco：少。concesso：允许的。",
+     "veder：看。vedi：看见。"
+    ],
+    "c": [
+     [
+      "月亮在脚下",
+      "月亮在对跖点：耶路撒冷时间下午一点左右。"
+     ],
+     [
+      "时间有限",
+      "整个旅程只有二十四小时在地狱里。"
+     ],
+     [
+      "更多要看",
+      "最后两圈。"
+     ]
+    ],
+    "pg": "第 10–12 行"
+   },
+   {
+    "de": "«Se{=如果} tu{=你} avessi{=已}», rispuos{=回答}' io{=我} appresso{=接着}, // «atteso{=注意} a{=到} la{=那} cagion{=原因} per{=为了} ch{rel:=它}'io{=我} guardava{=看}, // forse{=也许} m{=给我}'avresti{=你会} ancor{=还} lo{=那} star{=停留} dimesso{=允许}».",
+    "zh": "我接着回答：“如果你注意到我看的原因，也许你还会允许我停留。”",
+    "n": [
+     "Se tu avessi, rispuos' io appresso：如果你已，我接着回答。",
+     "atteso a la cagion per ch'io guardava：注意到我看的原因。",
+     "forse m'avresti ancor lo star dimesso：也许你还会允许我停留。",
+     "换成今天的意大利语：«Se tu avessi», risposi io poi, «fatto attenzione alla ragione per cui io guardavo, forse mi avresti ancora concesso di restare».",
+     "avessi：已（虚拟式）。rispuos'：回答。appresso：接着。",
+     "atteso：注意。cagion：原因。guardava：看。",
+     "avresti：你会。star：停留。dimesso：允许。"
+    ],
+    "c": [
+     [
+      "但丁辩解",
+      "他有理由。"
+     ],
+     [
+      "理由",
+      "下面说。"
+     ],
+     [
+      "边走边说",
+      "维吉尔已经走了。"
+     ]
+    ],
+    "pg": "第 13–15 行"
+   },
+   {
+    "de": "Parte{=同时} sen{=（离开）} giva{=走}, e{=而} io{=我} retro{=后面} li{=他} andava{=跟着}, // lo{=那} duca{=领路人}, già{=已经} faccendo{=做} la{=那} risposta{=回答}, // e{=并} soggiugnendo{=补充}: «Dentro{=在…里} a{=…} quella{=那个} cava{=洞}",
+    "zh": "领路人同时走着，我跟在后面，一边回答，一边补充说：“在那个洞里，",
+    "n": [
+     "Parte sen giva, e io retro li andava：领路人同时走着，我跟在后面。",
+     "lo duca, già faccendo la risposta：我已经在回答。",
+     "e soggiugnendo: «Dentro a quella cava：一边补充：在那个洞里。",
+     "换成今天的意大利语：Intanto la guida se ne andava, e io gli andavo dietro, già facendo la risposta e aggiungendo: «Dentro quella cavità",
+     "Parte：同时。giva：走。retro：后面。andava：跟着。",
+     "faccendo = facendo：做。risposta：回答。",
+     "soggiugnendo：补充。cava：洞（沟）。"
+    ],
+    "c": [
+     [
+      "边走边说",
+      "不能停下。"
+     ],
+     [
+      "我回答",
+      "faccendo 的主语是但丁。"
+     ],
+     [
+      "洞",
+      "第九囊。"
+     ]
+    ],
+    "pg": "第 16–18 行"
+   },
+   {
+    "de": "dov{=那里}' io{=我} tenea{=保持} or{=刚才} li{=那} occhi{=眼睛} sì{=那么} a{=专} posta{=注}, // credo{=我想} ch{cong:=（说）}'un{=一个} spirto{=灵魂} del{=…的} mio{=我的} sangue{=血统} pianga{=哭} // la{=那} colpa{=罪} che{rel:=它} là{=那} giù{=下面} cotanto{=那么多} costa{=付出代价}».",
+    "zh": "我刚才那么专注地盯着的地方，我想有一个和我同血统的灵魂在哭，为了那在下面要付出那么大代价的罪。”",
+    "n": [
+     "dov' io tenea or li occhi sì a posta：我刚才那么专注地盯着的地方。",
+     "credo ch'un spirto del mio sangue pianga：我想有一个和我同血统的灵魂在哭。",
+     "la colpa che là giù cotanto costa：为那在下面代价那么大的罪。",
+     "换成今天的意大利语：dove io tenevo ora gli occhi così fissi, credo che uno spirito del mio sangue pianga la colpa che laggiù costa tanto».",
+     "tenea：保持。a posta：专注地。",
+     "spirto：灵魂。sangue：血统。pianga：哭（虚拟式）。",
+     "colpa：罪。cotanto：那么多。costa：付出代价。"
+    ],
+    "c": [
+     [
+      "亲戚",
+      "但丁的亲戚在地狱里。"
+     ],
+     [
+      "挑拨离间",
+      "他的罪是挑起纷争。"
+     ],
+     [
+      "私人的痛",
+      "这是但丁的家事。"
+     ]
+    ],
+    "pg": "第 19–21 行"
+   },
+   {
+    "de": "Allor{=于是} disse{=说} 'l{il:=那} maestro{=老师}: «Non{=别} si{=（自己）} franga{=分散} // lo{=那} tuo{=你的} pensier{=心思} da{=从} qui{=这里} innanzi{=往后} sovr{=在…上}' ello{=他}. // Attendi{=注意} ad{=到} altro{=别的}, ed{=而} ei{=他} là{=那里} si{=（自己）} rimanga{=留下};",
+    "zh": "于是老师说：“从现在起，别让你的心思再分散在他身上。注意别的，让他留在那里吧；",
+    "n": [
+     "Allor disse 'l maestro: «Non si franga：于是老师说：别让分散。",
+     "lo tuo pensier da qui innanzi sovr' ello：从现在起你的心思在他身上。",
+     "Attendi ad altro, ed ei là si rimanga：注意别的，让他留在那里。",
+     "换成今天的意大利语：Allora disse il maestro: «Non si spezzi d'ora in poi il tuo pensiero su di lui. Bada ad altro, ed egli là rimanga;",
+     "franga：分散（打碎）。",
+     "pensier：心思。innanzi：往后。ello：他。",
+     "Attendi：注意。rimanga：留下（虚拟式）。"
+    ],
+    "c": [
+     [
+      "别想他了",
+      "维吉尔劝但丁放下。"
+     ],
+     [
+      "理性",
+      "理性不让私情干扰。"
+     ],
+     [
+      "下一节",
+      "维吉尔看见了他。"
+     ]
+    ],
+    "pg": "第 22–24 行"
+   },
+   {
+    "de": "ch{cong:=因为}'io{=我} vidi{=看见} lui{=他} a{=在} piè{=脚下} del{=…的} ponticello{=小桥} // mostrarti{=指着你} e{=并} minacciar{=威胁} forte{=狠狠地} col{=用} dito{=手指}, // e{=并} udi{=我听见}' 'l{il:=他} nominar{=被叫作} Geri{=杰里} del{=…} Bello{=贝洛}.",
+    "zh": "因为我看见他在小桥脚下用手指指着你，狠狠地威胁你，我还听见有人叫他杰里·德尔·贝洛。",
+    "n": [
+     "ch'io vidi lui a piè del ponticello：因为我看见他在小桥脚下。",
+     "mostrarti e minacciar forte col dito：用手指指着你，狠狠威胁。",
+     "e udi' 'l nominar Geri del Bello：我听见有人叫他杰里·德尔·贝洛。",
+     "换成今天的意大利语：perché io lo vidi ai piedi del ponticello indicarti e minacciare forte col dito, e lo udii chiamare Geri del Bello.",
+     "piè：脚下。ponticello：小桥。",
+     "mostrarti：指着你。minacciar：威胁。dito：手指。",
+     "udi' = udii。nominar：被叫作。Geri del Bello：杰里·德尔·贝洛。"
+    ],
+    "c": [
+     [
+      "杰里·德尔·贝洛",
+      "但丁父亲的堂兄弟，被萨凯蒂家族的人杀害。"
+     ],
+     [
+      "威胁",
+      "他怪但丁没替他报仇。"
+     ],
+     [
+      "维吉尔看见了",
+      "但丁当时在看贝特朗。"
+     ]
+    ],
+    "pg": "第 25–27 行"
+   },
+   {
+    "de": "Tu{=你} eri{=是} allor{=那时} sì{=那么} del{=完} tutto{=全} impedito{=被占住} // sovra{=在…上} colui{=那人} che{rel:=他} già{=曾} tenne{=统治} Altaforte{=阿尔塔福特}, // che{cong:=以至于} non{=没} guardasti{=你看} in{=往} là{=那边}, sì{=直到} fu{=他已} partito{=离开}».",
+    "zh": "那时你完全被那个曾统治阿尔塔福特的人占住了心思，没往那边看，直到他离开。”",
+    "n": [
+     "Tu eri allor sì del tutto impedito：那时你完全被占住了。",
+     "sovra colui che già tenne Altaforte：被那个曾统治阿尔塔福特的人。",
+     "che non guardasti in là, sì fu partito：你没往那边看，直到他离开。",
+     "换成今天的意大利语：Tu eri allora così completamente occupato con colui che già tenne Altaforte, che non guardasti in là, finché egli se ne fu andato».",
+     "eri：是。impedito：被占住的。",
+     "colui：那人。tenne：统治。Altaforte：阿尔塔福特。",
+     "guardasti：你看。partito：离开的。"
+    ],
+    "c": [
+     [
+      "贝特朗·德·博恩",
+      "阿尔塔福特（Hautefort）的领主：上一歌。"
+     ],
+     [
+      "错过了",
+      "但丁没看见他的亲戚。"
+     ],
+     [
+      "一个提着头的人",
+      "太吸引注意力了。"
+     ]
+    ],
+    "pg": "第 28–30 行"
+   },
+   {
+    "de": "«O{=哦} duca{=领路人} mio{=我的}, la{=那} vïolenta{=暴力的} morte{=死} // che{rel:=它} non{=没} li{=为他} è{=被} vendicata{=报仇} ancor{=还}», diss{=说}' io{=我}, // «per{=被} alcun{=任何人} che{rel:=他} de{=…的} l{la:=那}'onta{=耻辱} sia{=是} consorte{=共同承担者},",
+    "zh": "我说：“哦，我的领路人，他死于暴力，与这耻辱有份的人里还没有一个替他报仇，",
+    "n": [
+     "O duca mio, la vïolenta morte：哦，我的领路人，他暴力的死。",
+     "che non li è vendicata ancor, diss' io：还没被报仇，我说。",
+     "per alcun che de l'onta sia consorte：被任何与这耻辱有份的人。",
+     "换成今天的意大利语：«O guida mia, la morte violenta che non gli è ancora stata vendicata», dissi io, «da nessuno che sia partecipe dell'onta,",
+     "vïolenta：暴力的，分音符。morte：死。",
+     "vendicata：被报仇的。",
+     "onta：耻辱。consorte：共同承担者。"
+    ],
+    "c": [
+     [
+      "复仇的义务",
+      "中世纪的家族荣誉：亲属有义务报仇。"
+     ],
+     [
+      "但丁的家族",
+      "没人替杰里报仇。"
+     ],
+     [
+      "后来",
+      "据说 1310 年左右但丁的侄子们终于报了仇。"
+     ]
+    ],
+    "pg": "第 31–33 行"
+   },
+   {
+    "de": "fece{=使} lui{=他} disdegnoso{=愤怒}; ond{=所以}' el{=他} sen{=（离开）} gio{=走了} // sanza{=没有} parlarmi{=对我说话}, sì{=如} com{=像}' ïo{=我} estimo{=估计}: // e{=而} in{=在} ciò{=这件事上} m{=让我}'ha{=已} el{=他} fatto{=使} a{=对} sé{=他} più{=更} pio{=怜悯}».",
+    "zh": "使他愤怒；我想，所以他才没跟我说话就走了：在这件事上，他让我更怜悯他了。”",
+    "n": [
+     "fece lui disdegnoso; ond' el sen gio：使他愤怒，所以他走了。",
+     "sanza parlarmi, sì com' ïo estimo：没跟我说话，我想。",
+     "e in ciò m'ha el fatto a sé più pio：在这件事上他让我更怜悯他。",
+     "换成今天的意大利语：lo ha reso sdegnoso; per cui se ne andò senza parlarmi, così come io stimo: e in ciò mi ha reso più pietoso verso di lui».",
+     "disdegnoso：愤怒的。gio：走了。",
+     "parlarmi：对我说话。ïo：我，分音符。estimo：估计。",
+     "pio：怜悯的。"
+    ],
+    "c": [
+     [
+      "更怜悯",
+      "但丁理解他的愤怒。"
+     ],
+     [
+      "矛盾",
+      "但丁反对私仇，却同情亲戚。"
+     ],
+     [
+      "人性",
+      "这一段写出了复杂的情感。"
+     ]
+    ],
+    "pg": "第 34–36 行"
+   },
+   {
+    "de": "Così{=就这样} parlammo{=我们谈着} infino{=一直到} al{=那} loco{=地方} primo{=第一个} // che{rel:=它} de{=从} lo{=那} scoglio{=石脊} l{la:=那}'altra{=另一条} valle{=沟} mostra{=显露}, // se{=如果} più{=更多} lume{=光} vi{=那里} fosse{=有}, tutto{=完全} ad{=到} imo{=底}.",
+    "zh": "我们就这样谈着，一直走到石脊上第一个能看见另一条沟的地方，如果那里有更多光，能一直看到底。",
+    "n": [
+     "Così parlammo infino al loco primo：我们这样谈着，一直到第一个地方。",
+     "che de lo scoglio l'altra valle mostra：石脊上能看见另一条沟的。",
+     "se più lume vi fosse, tutto ad imo：如果有更多光，能一直看到底。",
+     "换成今天的意大利语：Così parlammo fino al primo luogo dello scoglio che mostra l'altra valle, se vi fosse più luce, fino in fondo.",
+     "parlammo：谈着。infino：一直到。primo：第一个。",
+     "scoglio：石脊。valle：沟。mostra：显露。",
+     "lume：光。fosse：有（虚拟式）。imo：底。"
+    ],
+    "c": [
+     [
+      "最后一囊",
+      "第十囊：伪造者。"
+     ],
+     [
+      "暗",
+      "太暗看不到底。"
+     ],
+     [
+      "过渡",
+      "离开杰里的话题。"
+     ]
+    ],
+    "pg": "第 37–39 行"
+   },
+   {
+    "de": "Quando{=当} noi{=我们} fummo{=到了} sor{=在…上} l{la:=那}'ultima{=最后的} chiostra{=修道院} // di{=…的} Malebolge{=恶囊}, sì{=以至于} che{cong:=（以至于）} i{art:=那些} suoi{=它的} conversi{=修士} // potean{=能} parere{=显现} a{=对} la{=那} veduta{=视线} nostra{=我们的},",
+    "zh": "我们到了恶囊最后一座“修道院”上方，它的“修士们”能被我们看见了，",
+    "n": [
+     "Quando noi fummo sor l'ultima chiostra di Malebolge：我们到了恶囊最后一座修道院上方。",
+     "sì che i suoi conversi：它的修士们。",
+     "potean parere a la veduta nostra：能被我们看见了。",
+     "换成今天的意大利语：Quando noi fummo sopra l'ultimo chiostro di Malebolge, così che i suoi conversi potevano apparire alla nostra vista,",
+     "sor = sopra：在……上。ultima：最后的。chiostra：修道院（围墙内）。",
+     "conversi：修士（在俗修士）。",
+     "potean：能。parere：显现。veduta：视线。"
+    ],
+    "c": [
+     [
+      "修道院",
+      "讽刺：罪人像修士关在修道院里。"
+     ],
+     [
+      "conversi",
+      "在俗修士：做杂役的修士。"
+     ],
+     [
+      "宗教的讽刺",
+      "地狱像修道院。"
+     ]
+    ],
+    "pg": "第 40–42 行"
+   },
+   {
+    "de": "lamenti{=哀叹} saettaron{=射中} me{=我} diversi{=各种}, // che{rel:=它们} di{=用} pietà{=怜悯} ferrati{=装铁的} avean{=有} li{=那些} strali{=箭}; // ond{=所以}' io{=我} li{=那} orecchi{=耳朵} con{=用} le{=那} man{=手} copersi{=捂住}.",
+    "zh": "各种哀叹像箭一样射中我，那些箭头都装着怜悯的铁；所以我用手捂住了耳朵。",
+    "n": [
+     "lamenti saettaron me diversi：各种哀叹像箭一样射中我。",
+     "che di pietà ferrati avean li strali：箭头都装着怜悯的铁。",
+     "ond' io li orecchi con le man copersi：所以我用手捂住了耳朵。",
+     "换成今天的意大利语：lamenti diversi mi saettarono, che avevano le frecce ferrate di pietà; per cui io coprii gli orecchi con le mani.",
+     "lamenti：哀叹。saettaron：射中。diversi：各种。",
+     "pietà：怜悯。ferrati：装铁的。strali：箭。",
+     "orecchi：耳朵。man：手。copersi：捂住。"
+    ],
+    "c": [
+     [
+      "声音是箭",
+      "哀叹刺痛了但丁。"
+     ],
+     [
+      "怜悯的箭头",
+      "让人不得不怜悯。"
+     ],
+     [
+      "捂耳朵",
+      "听不下去了。"
+     ]
+    ],
+    "pg": "第 43–45 行"
+   },
+   {
+    "de": "Qual{=多么} dolor{=痛苦} fora{=会是}, se{=如果} de{=从} li{=那些} spedali{=医院} // di{=…的} Valdichiana{=基亚纳谷} tra{=在…之间} 'l{il:=那} luglio{=七月} e{=和} 'l{il:=那} settembre{=九月} // e{=和} di{=…的} Maremma{=马雷马} e{=和} di{=…的} Sardigna{=撒丁岛} i{art:=那些} mali{=病人}",
+    "zh": "如果把七月到九月间基亚纳谷医院里的、马雷马和撒丁岛的病人",
+    "n": [
+     "Qual dolor fora, se de li spedali：多么痛苦，如果从医院里。",
+     "di Valdichiana tra 'l luglio e 'l settembre：七月到九月间基亚纳谷的。",
+     "e di Maremma e di Sardigna i mali：和马雷马、撒丁岛的病人。",
+     "换成今天的意大利语：Quale dolore sarebbe, se i malati degli ospedali della Valdichiana tra luglio e settembre e della Maremma e della Sardegna",
+     "dolor：痛苦。fora = sarebbe：会是。spedali：医院。",
+     "Valdichiana：基亚纳谷。luglio：七月。settembre：九月。",
+     "Maremma：马雷马。Sardigna：撒丁岛。mali：病人（病）。"
+    ],
+    "c": [
+     [
+      "疟疾区",
+      "这三个地方夏天都是沼泽，疟疾横行。"
+     ],
+     [
+      "医院",
+      "夏天最多病人。"
+     ],
+     [
+      "长比喻",
+      "下一节完成。"
+     ]
+    ],
+    "pg": "第 46–48 行"
+   },
+   {
+    "de": "fossero{=被} in{=在} una{=一条} fossa{=沟} tutti{=全部} 'nsembre{=一起}, // tal{=这样} era{=是} quivi{=这里}, e{=而} tal{=这样的} puzzo{=臭气} n{ne:=因此}'usciva{=冒出} // qual{=像} suol{=惯常} venir{=来} de{=从} le{=那些} marcite{=腐烂的} membre{=肢体}.",
+    "zh": "全都放进一条沟里，就是这里的样子，冒出的臭气就像腐烂的肢体惯常冒出的那样。",
+    "n": [
+     "fossero in una fossa tutti 'nsembre：全都放进一条沟里。",
+     "tal era quivi, e tal puzzo n'usciva：这里就是这样，冒出这样的臭气。",
+     "qual suol venir de le marcite membre：像腐烂的肢体惯常冒出的。",
+     "换成今天的意大利语：fossero tutti insieme in una fossa, tale era qui, e tale puzzo ne usciva quale suole venire dalle membra marcite.",
+     "fossa：沟。'nsembre = insieme：一起。",
+     "quivi：这里。puzzo：臭气。usciva：冒出。",
+     "suol：惯常。marcite：腐烂的。membre：肢体。"
+    ],
+    "c": [
+     [
+      "病院",
+      "第十囊像一座巨大的病院。"
+     ],
+     [
+      "臭",
+      "腐烂的气味。"
+     ],
+     [
+      "伪造者",
+      "生病：他们败坏了自然。"
+     ]
+    ],
+    "pg": "第 49–51 行"
+   }
+  ]
+ },
+ {
+  "h": "伪造者的病院",
+  "t": "la ministra de l'alto Sire infallibil giustizia",
+  "k": "52",
+  "s": [
+   {
+    "de": "Noi{=我们} discendemmo{=下到} in{=在} su{=上} l{la:=那}'ultima{=最后的} riva{=堤} // del{=…的} lungo{=长的} scoglio{=石脊}, pur{=还是} da{=向} man{=手} sinistra{=左}; // e{=而} allor{=那时} fu{=是} la{=那} mia{=我的} vista{=视线} più{=更} viva{=清楚}",
+    "zh": "我们下到长石脊的最后一道堤上，还是向左；那时我的视线更清楚了，",
+    "n": [
+     "Noi discendemmo in su l'ultima riva del lungo scoglio：我们下到长石脊的最后一道堤上。",
+     "pur da man sinistra：还是向左。",
+     "e allor fu la mia vista più viva：那时我的视线更清楚了。",
+     "换成今天的意大利语：Noi scendemmo sull'ultima riva del lungo scoglio, sempre a sinistra; e allora la mia vista fu più viva",
+     "discendemmo：下到。ultima：最后的。riva：堤。",
+     "lungo：长的。scoglio：石脊。sinistra：左。",
+     "vista：视线。viva：清楚的（活的）。"
+    ],
+    "c": [
+     [
+      "最后一道堤",
+      "恶囊的内边缘。"
+     ],
+     [
+      "向左",
+      "地狱的方向。"
+     ],
+     [
+      "看得更清",
+      "走近了。"
+     ]
+    ],
+    "pg": "第 52–54 行"
+   },
+   {
+    "de": "giù{=往下} ver{=朝}' lo{=那} fondo{=底}, là{=那里} 've{=在那里} la{=那位} ministra{=执行者} // de{=…的} l{lo:=那}'alto{=至高的} Sire{=主} infallibil{=不会出错的} giustizia{=正义} // punisce{=惩罚} i{art:=那些} falsador{=伪造者} che{rel:=他们} qui{=这里} registra{=登记}.",
+    "zh": "往下朝着沟底，在那里，至高之主的执行者——不会出错的正义——惩罚她在这里登记的伪造者。",
+    "n": [
+     "giù ver' lo fondo, là 've la ministra：往下朝沟底，那里那位执行者。",
+     "de l'alto Sire infallibil giustizia：至高之主的不会出错的正义。",
+     "punisce i falsador che qui registra：惩罚她在这里登记的伪造者。",
+     "换成今天的意大利语：giù verso il fondo, là dove la ministra dell'alto Signore, l'infallibile giustizia, punisce i falsari che qui registra.",
+     "fondo：底。ministra：执行者（女）。",
+     "alto：至高的。Sire：主。infallibil：不会出错的。giustizia：正义。",
+     "punisce：惩罚。falsador：伪造者。registra：登记。"
+    ],
+    "c": [
+     [
+      "正义是女执行者",
+      "拟人：正义像一位女官。"
+     ],
+     [
+      "登记",
+      "像在账簿上登记：罪人在人间就被记下了。"
+     ],
+     [
+      "伪造者",
+      "炼金术士、冒名者、伪币者、说谎者。"
+     ]
+    ],
+    "pg": "第 55–57 行"
+   },
+   {
+    "de": "Non{=不} credo{=我认为} ch{cong:=（说）}'a{=去} veder{=看} maggior{=更大的} tristizia{=悲哀} // fosse{=有} in{=在} Egina{=埃癸那} il{=那} popol{=百姓} tutto{=全部} infermo{=生病的}, // quando{=当} fu{=是} l{lo:=那}'aere{=空气} sì{=那么} pien{=充满} di{=…的} malizia{=毒害},",
+    "zh": "我认为，埃癸那的百姓全都生病时，看起来也不会比这更悲哀，那时空气里充满了毒害，",
+    "n": [
+     "Non credo ch'a veder maggior tristizia：我认为看起来不会更悲哀。",
+     "fosse in Egina il popol tutto infermo：埃癸那的百姓全都生病时。",
+     "quando fu l'aere sì pien di malizia：那时空气里充满了毒害。",
+     "换成今天的意大利语：Non credo che fosse più triste da vedere il popolo tutto malato in Egina, quando l'aria fu così piena di malignità,",
+     "credo：我认为。maggior：更大的。tristizia：悲哀。",
+     "Egina：埃癸那（希腊的岛）。popol：百姓。infermo：生病的。",
+     "aere：空气。pien：充满的。malizia：毒害。"
+    ],
+    "c": [
+     [
+      "埃癸那的瘟疫",
+      "奥维德《变形记》第七卷：天后赫拉降下瘟疫，全岛的人和动物都死了。"
+     ],
+     [
+      "又一个古典比喻",
+      "但丁又用奥维德。"
+     ],
+     [
+      "空气有毒",
+      "中世纪认为瘟疫来自坏空气。"
+     ]
+    ],
+    "pg": "第 58–60 行"
+   },
+   {
+    "de": "che{cong:=以至于} li{=那些} animali{=动物}, infino{=一直到} al{=那} picciol{=小的} vermo{=虫子}, // cascaron{=倒下} tutti{=全部}, e{=而} poi{=然后} le{=那些} genti{=人} antiche{=古老的}, // secondo{=按照} che{cong:=（按照）} i{art:=那些} poeti{=诗人} hanno{=认为} per{=作为} fermo{=确定的},",
+    "zh": "连最小的虫子在内，所有动物都倒下了，然后，按照诗人们确定的说法，那些古老的人们",
+    "n": [
+     "che li animali, infino al picciol vermo：所有动物，连最小的虫子。",
+     "cascaron tutti, e poi le genti antiche：都倒下了，然后古老的人们。",
+     "secondo che i poeti hanno per fermo：按照诗人们确定的说法。",
+     "换成今天的意大利语：che gli animali, fino al piccolo verme, caddero tutti, e poi le genti antiche, secondo quanto i poeti tengono per certo,",
+     "animali：动物。picciol：小的。vermo = verme：虫子。",
+     "cascaron：倒下。genti：人们。antiche：古老的。",
+     "secondo：按照。poeti：诗人。fermo：确定的。"
+    ],
+    "c": [
+     [
+      "连虫子",
+      "全部死光。"
+     ],
+     [
+      "诗人说",
+      "但丁对神话保持距离。"
+     ],
+     [
+      "下一节",
+      "蚂蚁变成人。"
+     ]
+    ],
+    "pg": "第 61–63 行"
+   },
+   {
+    "de": "si{=（自己）} ristorar{=重生} di{=从} seme{=种子} di{=…的} formiche{=蚂蚁}; // ch{cong:=（不如）}'era{=是} a{=去} veder{=看} per{=在} quella{=那条} oscura{=黑暗的} valle{=沟} // languir{=萎靡} li{=那些} spirti{=灵魂} per{=在} diverse{=各个} biche{=堆}.",
+    "zh": "从蚂蚁的种子里重生了；那也比不上看见这条黑暗的沟里，灵魂们一堆一堆地萎靡着。",
+    "n": [
+     "si ristorar di seme di formiche：从蚂蚁的种子里重生了。",
+     "ch'era a veder per quella oscura valle：比不上看见那条黑暗的沟里。",
+     "languir li spirti per diverse biche：灵魂们一堆一堆地萎靡着。",
+     "换成今天的意大利语：si rigenerarono da seme di formiche; quanto era da vedere per quella oscura valle languire gli spiriti in diversi mucchi.",
+     "ristorar：重生。seme：种子。formiche：蚂蚁。",
+     "veder：看。oscura：黑暗的。valle：沟。",
+     "languir：萎靡。spirti：灵魂。biche：堆。"
+    ],
+    "c": [
+     [
+      "密耳弥冬人",
+      "宙斯把蚂蚁变成人：阿喀琉斯的部下“蚂蚁人”。"
+     ],
+     [
+      "堆",
+      "罪人一堆一堆地躺着，像谷堆。"
+     ],
+     [
+      "比较完成",
+      "这一个长比喻结束。"
+     ]
+    ],
+    "pg": "第 64–66 行"
+   },
+   {
+    "de": "Qual{=有人} sovra{=在…上} 'l{il:=那} ventre{=肚子} e{=而} qual{=有人} sovra{=在…上} le{=那} spalle{=背} // l{lo:=那}'un{=一个} de{=…的} l{lo:=那}'altro{=另一个} giacea{=躺着}, e{=而} qual{=有人} carpone{=爬着} // si{=（自己）} trasmutava{=移动} per{=沿着} lo{=那} tristo{=悲惨的} calle{=路}.",
+    "zh": "有人趴在别人的肚子上，有人躺在别人的背上，有人沿着那悲惨的路爬着挪动。",
+    "n": [
+     "Qual sovra 'l ventre e qual sovra le spalle：有人在肚子上，有人在背上。",
+     "l'un de l'altro giacea, e qual carpone：一个躺在另一个身上，有人爬着。",
+     "si trasmutava per lo tristo calle：沿着悲惨的路挪动。",
+     "换成今天的意大利语：Chi sopra il ventre e chi sopra le spalle l'uno dell'altro giaceva, e chi carponi si trascinava per il triste sentiero.",
+     "ventre：肚子。spalle：背。",
+     "giacea：躺着。carpone：爬着。",
+     "trasmutava：移动。tristo：悲惨的。calle：路。"
+    ],
+    "c": [
+     [
+      "病人堆",
+      "像战地医院。"
+     ],
+     [
+      "爬",
+      "站不起来。"
+     ],
+     [
+      "trasmutare",
+      "移动：也有“变形”的意思，呼应伪造者。"
+     ]
+    ],
+    "pg": "第 67–69 行"
+   },
+   {
+    "de": "Passo{=一步} passo{=一步} andavam{=我们走} sanza{=没有} sermone{=言语}, // guardando{=看着} e{=和} ascoltando{=听着} li{=那些} ammalati{=病人}, // che{rel:=他们} non{=不} potean{=能} levar{=抬起} le{=那些} lor{=他们的} persone{=身体}.",
+    "zh": "我们一步一步地走着，一言不发，看着、听着那些病人，他们抬不起身子。",
+    "n": [
+     "Passo passo andavam sanza sermone：我们一步一步地走，一言不发。",
+     "guardando e ascoltando li ammalati：看着、听着那些病人。",
+     "che non potean levar le lor persone：他们抬不起身子。",
+     "换成今天的意大利语：Passo passo andavamo senza parlare, guardando e ascoltando i malati, che non potevano sollevare i loro corpi.",
+     "Passo passo：一步一步。sermone：言语。",
+     "guardando：看着。ascoltando：听着。ammalati：病人。",
+     "potean：能。levar：抬起。persone：身体。"
+    ],
+    "c": [
+     [
+      "沉默",
+      "面对病人的沉默。"
+     ],
+     [
+      "慢",
+      "一步一步。"
+     ],
+     [
+      "下一节",
+      "两个靠在一起的人。"
+     ]
+    ],
+    "pg": "第 70–72 行"
+   },
+   {
+    "de": "Io{=我} vidi{=看见} due{=两个人} sedere{=坐} a{=对} sé{=彼此} poggiati{=靠着}, // com{=像}' a{=为了} scaldar{=加热} si{=（被）} poggia{=靠} tegghia{=锅} a{=对} tegghia{=锅}, // dal{=从} capo{=头} al{=到} piè{=脚} di{=用} schianze{=痂} macolati{=布满斑点的};",
+    "zh": "我看见两个人背靠背坐着，像两口锅靠在一起烤火，从头到脚布满了痂；",
+    "n": [
+     "Io vidi due sedere a sé poggiati：我看见两个人背靠背坐着。",
+     "com' a scaldar si poggia tegghia a tegghia：像两口锅靠在一起烤火。",
+     "dal capo al piè di schianze macolati：从头到脚布满了痂。",
+     "换成今天的意大利语：Io vidi due sedere appoggiati l'uno all'altro, come si appoggia teglia a teglia per scaldare, macchiati di croste dal capo al piede;",
+     "due：两个人。sedere：坐。poggiati：靠着的。",
+     "scaldar：加热。poggia：靠。tegghia：锅（烤盘）。",
+     "capo：头。piè：脚。schianze：痂。macolati：布满斑点的。"
+    ],
+    "c": [
+     [
+      "锅",
+      "厨房的比喻：两口锅靠着烤火。"
+     ],
+     [
+      "痂",
+      "麻风或疥疮。"
+     ],
+     [
+      "炼金术士",
+      "伪造金属的人得了皮肤病。"
+     ]
+    ],
+    "pg": "第 73–75 行"
+   },
+   {
+    "de": "e{=而} non{=没} vidi{=我见过} già{=曾} mai{=从来} menare{=使} stregghia{=马梳} // a{=对} ragazzo{=马童} aspettato{=被等着的} dal{=被} segnorso{=他的主人}, // né{=也没} a{=对} colui{=那人} che{rel:=他} mal{=不} volontier{=情愿地} vegghia{=熬夜},",
+    "zh": "我从没见过被主人等着的马童，或者不情愿熬夜的人，那样使马梳，",
+    "n": [
+     "e non vidi già mai menare stregghia：我从没见过那样使马梳。",
+     "a ragazzo aspettato dal segnorso：被主人等着的马童。",
+     "né a colui che mal volontier vegghia：或不情愿熬夜的人。",
+     "换成今天的意大利语：e non vidi mai menare la striglia a un garzone aspettato dal suo signore, né a colui che malvolentieri veglia,",
+     "menare：使。stregghia：马梳。",
+     "ragazzo：马童。aspettato：被等着的。segnorso：他的主人。",
+     "mal volontier：不情愿地。vegghia：熬夜。"
+    ],
+    "c": [
+     [
+      "刷马",
+      "马童急着刷完马好让主人骑。"
+     ],
+     [
+      "熬夜的人",
+      "急着干完活去睡觉。"
+     ],
+     [
+      "下一节",
+      "他们用指甲挠自己。"
+     ]
+    ],
+    "pg": "第 76–78 行"
+   },
+   {
+    "de": "come{=像} ciascun{=每个人} menava{=使} spesso{=频繁地} il{=那} morso{=咬（挠）} // de{=…的} l{le:=那些}'unghie{=指甲} sopra{=在…上} sé{=自己} per{=因为} la{=那} gran{=大的} rabbia{=急切} // del{=…的} pizzicor{=痒}, che{rel:=它} non{=没} ha{=有} più{=别的} soccorso{=解救};",
+    "zh": "就像他们每个人因为那没有别的解救的痒，急得频繁地用指甲在自己身上挠；",
+    "n": [
+     "come ciascun menava spesso il morso de l'unghie sopra sé：像他们频繁地用指甲挠自己。",
+     "per la gran rabbia del pizzicor：因为痒得发急。",
+     "che non ha più soccorso：那痒没有别的解救。",
+     "换成今天的意大利语：come ciascuno menava spesso il morso delle unghie sopra di sé per la gran rabbia del prurito, che non ha altro rimedio;",
+     "menava：使。spesso：频繁地。morso：咬（挠）。",
+     "unghie：指甲。rabbia：急切（狂怒）。",
+     "pizzicor：痒。soccorso：解救。"
+    ],
+    "c": [
+     [
+      "痒",
+      "无法止住的痒。"
+     ],
+     [
+      "指甲咬",
+      "指甲像牙齿一样。"
+     ],
+     [
+      "报应",
+      "他们刮金属，现在刮自己的皮。"
+     ]
+    ],
+    "pg": "第 79–81 行"
+   },
+   {
+    "de": "e{=并} sì{=那样} traevan{=刮下} giù{=下来} l{le:=那些}'unghie{=指甲} la{=那} scabbia{=疥疮}, // come{=像} coltel{=刀} di{=把} scardova{=鲤鱼} le{=那些} scaglie{=鳞} // o{=或} d{=…的}'altro{=别的} pesce{=鱼} che{rel:=它} più{=更} larghe{=大的} l{le:=那些}'abbia{=有}.",
+    "zh": "指甲把疥疮刮下来，就像刀刮鲤鱼的鳞，或者别的鳞片更大的鱼。",
+    "n": [
+     "e sì traevan giù l'unghie la scabbia：指甲那样把疥疮刮下来。",
+     "come coltel di scardova le scaglie：像刀刮鲤鱼的鳞。",
+     "o d'altro pesce che più larghe l'abbia：或别的鳞片更大的鱼。",
+     "换成今天的意大利语：e così le unghie traevano giù la scabbia, come il coltello le scaglie della scardola o di altro pesce che le abbia più larghe.",
+     "traevan：刮下。scabbia：疥疮。",
+     "coltel：刀。scardova：鲤鱼（一种淡水鱼）。scaglie：鳞。",
+     "pesce：鱼。larghe：大的。abbia：有（虚拟式）。"
+    ],
+    "c": [
+     [
+      "刮鱼鳞",
+      "又一个厨房的比喻。"
+     ],
+     [
+      "疥疮",
+      "皮肤病。"
+     ],
+     [
+      "恶心",
+      "这一歌充满了令人厌恶的细节。"
+     ]
+    ],
+    "pg": "第 82–84 行"
+   },
+   {
+    "de": "«O{=哦} tu{=你} che{rel:=你} con{=用} le{=那些} dita{=手指} ti{=你自己} dismaglie{=剥开}», // cominciò{=开始} 'l{il:=那} duca{=领路人} mio{=我的} a{=对} l{lo:=那}'un{=一个} di{=…中的} loro{=他们}, // «e{=并} che{rel:=你} fai{=做} d{=用}'esse{=它们} talvolta{=有时} tanaglie{=钳子},",
+    "zh": "我的领路人开始对其中一人说：“哦，你这个用手指剥自己皮、有时把手指当钳子用的人，",
+    "n": [
+     "O tu che con le dita ti dismaglie：哦，你这个用手指剥自己的人。",
+     "cominciò 'l duca mio a l'un di loro：我的领路人对其中一人说。",
+     "e che fai d'esse talvolta tanaglie：有时把手指当钳子用。",
+     "换成今天的意大利语：«O tu che con le dita ti spogli della maglia», cominciò la mia guida a uno di loro, «e che fai di esse talvolta tenaglie,",
+     "dita：手指。dismaglie：剥开（拆锁子甲）。",
+     "cominciò：开始。",
+     "esse：它们。talvolta：有时。tanaglie：钳子。"
+    ],
+    "c": [
+     [
+      "锁子甲",
+      "皮肤上的痂像锁子甲的环。"
+     ],
+     [
+      "钳子",
+      "用手指夹痂。"
+     ],
+     [
+      "维吉尔开口",
+      "他问是否有意大利人。"
+     ]
+    ],
+    "pg": "第 85–87 行"
+   },
+   {
+    "de": "dinne{=告诉我们} s{se:=是否}'alcun{=有人} Latino{=意大利人} è{=是} tra{=在…之中} costoro{=这些人} // che{rel:=他们} son{=在} quinc{=这}' entro{=里面}, se{=愿} l{la:=那}'unghia{=指甲} ti{=对你} basti{=够用} // etternalmente{=永远} a{=对} cotesto{=这个} lavoro{=活}».",
+    "zh": "告诉我们，在这里面的人中有没有意大利人，愿你的指甲永远够你干这个活。”",
+    "n": [
+     "dinne s'alcun Latino è tra costoro：告诉我们这些人中有没有意大利人。",
+     "che son quinc' entro, se l'unghia ti basti：在这里面的，愿你的指甲够用。",
+     "etternalmente a cotesto lavoro：永远够你干这个活。",
+     "换成今天的意大利语：dicci se c'è qualche italiano tra costoro che sono qua dentro, e che l'unghia ti basti eternamente a questo lavoro».",
+     "dinne = dicci：告诉我们。Latino：意大利人。costoro：这些人。",
+     "quinc' entro：这里面。unghia：指甲。basti：够用（虚拟式）。",
+     "etternalmente：永远。cotesto：这个。lavoro：活。"
+    ],
+    "c": [
+     [
+      "祝福还是诅咒",
+      "愿你的指甲够用：讽刺的祝福。"
+     ],
+     [
+      "意大利人",
+      "但丁总找同乡。"
+     ],
+     [
+      "se",
+      "愿：祈愿的用法。"
+     ]
+    ],
+    "pg": "第 88–90 行"
+   },
+   {
+    "de": "«Latin{=意大利人} siam{=是} noi{=我们}, che{rel:=我们} tu{=你} vedi{=看见} sì{=那么} guasti{=毁坏的} // qui{=这里} ambedue{=两个}», rispuose{=回答} l{lo:=那}'un{=一个} piangendo{=哭着}; // «ma{=但} tu{=你} chi{=谁} se{sei:=你是}' che{rel:=你} di{=关于} noi{=我们} dimandasti{=问}?».",
+    "zh": "其中一个哭着回答：“你看见这里被毁成这样的我们两个，都是意大利人；可你是谁，来问我们？”",
+    "n": [
+     "Latin siam noi, che tu vedi sì guasti qui ambedue：我们两个被毁成这样的，都是意大利人。",
+     "rispuose l'un piangendo：一个哭着回答。",
+     "ma tu chi se' che di noi dimandasti?：可你是谁，来问我们？",
+     "换成今天的意大利语：«Italiani siamo noi, che tu vedi così guasti qui entrambi», rispose uno piangendo; «ma tu chi sei che hai domandato di noi?».",
+     "Latin：意大利人。siam：是。guasti：毁坏的。",
+     "ambedue：两个。rispuose：回答。piangendo：哭着。",
+     "dimandasti：问。"
+    ],
+    "c": [
+     [
+      "哭着回答",
+      "痛苦又羞耻。"
+     ],
+     [
+      "反问",
+      "他们也想知道。"
+     ],
+     [
+      "下一节",
+      "维吉尔回答。"
+     ]
+    ],
+    "pg": "第 91–93 行"
+   },
+   {
+    "de": "E{=而} 'l{il:=那} duca{=领路人} disse{=说}: «I{io:=我}' son{=是} un{=一个人} che{rel:=他} discendo{=下去} // con{=和} questo{=这个} vivo{=活人} giù{=下} di{=从} balzo{=台阶} in{=到} balzo{=台阶}, // e{=并} di{=去} mostrar{=展示} lo{=那} 'nferno{=地狱} a{=给} lui{=他} intendo{=打算}».",
+    "zh": "领路人说：“我是带着这个活人一级一级往下走的人，打算让他看看地狱。”",
+    "n": [
+     "I' son un che discendo con questo vivo：我是带着这个活人往下走的人。",
+     "giù di balzo in balzo：一级一级往下。",
+     "e di mostrar lo 'nferno a lui intendo：打算让他看看地狱。",
+     "换成今天的意大利语：E la guida disse: «Io sono uno che scende con questo vivo giù di balzo in balzo, e intendo mostrargli l'inferno».",
+     "discendo：下去。",
+     "vivo：活人。balzo：台阶（岩坎）。",
+     "mostrar：展示。'nferno：地狱。intendo：打算。"
+    ],
+    "c": [
+     [
+      "活人",
+      "又一次透露。"
+     ],
+     [
+      "一级一级",
+      "地狱像台阶。"
+     ],
+     [
+      "反应",
+      "下一节他们都转过来。"
+     ]
+    ],
+    "pg": "第 94–96 行"
+   },
+   {
+    "de": "Allor{=于是} si{=（自己）} ruppe{=断开} lo{=那} comun{=共同的} rincalzo{=依靠}; // e{=并} tremando{=颤抖着} ciascuno{=每个} a{=向} me{=我} si{=（自己）} volse{=转} // con{=和} altri{=别人} che{rel:=他们} l{lo:=它}'udiron{=听见} di{=从} rimbalzo{=间接}.",
+    "zh": "于是他们互相的依靠断开了；每个人都颤抖着转向我，还有其他间接听到这话的人。",
+    "n": [
+     "Allor si ruppe lo comun rincalzo：于是他们互相的依靠断开了。",
+     "e tremando ciascuno a me si volse：每个都颤抖着转向我。",
+     "con altri che l'udiron di rimbalzo：还有其他间接听到的人。",
+     "换成今天的意大利语：Allora si ruppe il reciproco appoggio; e tremando ciascuno si volse verso di me con altri che lo udirono di rimbalzo.",
+     "ruppe：断开。comun：共同的。rincalzo：依靠。",
+     "tremando：颤抖着。volse：转。",
+     "udiron：听见。rimbalzo：间接（反弹）。"
+    ],
+    "c": [
+     [
+      "不再靠着",
+      "两人分开转身。"
+     ],
+     [
+      "颤抖",
+      "激动或病。"
+     ],
+     [
+      "反弹",
+      "像回声一样传开。"
+     ]
+    ],
+    "pg": "第 97–99 行"
+   }
+  ]
+ },
+ {
+  "h": "炼金术士与锡耶纳人",
+  "t": "com' io fui di natura buona scimia",
+  "k": "100",
+  "s": [
+   {
+    "de": "Lo{=那} buon{=好} maestro{=老师} a{=对} me{=我} tutto{=完全} s{=（自己）}'accolse{=靠近}, // dicendo{=说着}: «Dì{=说} a{=对} lor{=他们} ciò{=那} che{rel:=它} tu{=你} vuoli{=想}»; // e{=而} io{=我} incominciai{=开始}, poscia{=因为} ch{cong:=（因为）}'ei{=他} volse{=愿意}:",
+    "zh": "好老师紧靠着我，说：“你想说什么就对他们说吧”；既然他愿意，我就开始说：",
+    "n": [
+     "Lo buon maestro a me tutto s'accolse：好老师紧靠着我。",
+     "dicendo: «Dì a lor ciò che tu vuoli»：说：你想说什么就对他们说。",
+     "e io incominciai, poscia ch'ei volse：既然他愿意，我就开始说。",
+     "换成今天的意大利语：Il buon maestro si accostò tutto a me, dicendo: «Di' loro ciò che vuoi»; e io cominciai, poiché egli volle:",
+     "accolse：靠近。",
+     "Dì：说。vuoli = vuoi：想。",
+     "incominciai：开始。volse = volle：愿意。"
+    ],
+    "c": [
+     [
+      "让但丁说",
+      "又是同乡：让但丁说。"
+     ],
+     [
+      "靠近",
+      "维吉尔护着他。"
+     ],
+     [
+      "下一节",
+      "但丁的问候。"
+     ]
+    ],
+    "pg": "第 100–102 行"
+   },
+   {
+    "de": "«Se{=愿} la{=那} vostra{=你们的} memoria{=记忆} non{=不} s{=（自己）}'imboli{=被偷走} // nel{=在} primo{=第一个} mondo{=世界} da{=从} l{le:=那些}'umane{=人的} menti{=心}, // ma{=而} s{se:=愿}'ella{=它} viva{=活着} sotto{=在…下} molti{=许多} soli{=太阳},",
+    "zh": "“愿你们的记忆在第一个世界里不从人们的心中被偷走，而是在许多个太阳下活下去，",
+    "n": [
+     "Se la vostra memoria non s'imboli：愿你们的记忆不被偷走。",
+     "nel primo mondo da l'umane menti：在第一个世界里，从人们心中。",
+     "ma s'ella viva sotto molti soli：而是在许多个太阳下活下去。",
+     "换成今天的意大利语：«Se la vostra memoria non si dilegui nel primo mondo dalle menti umane, ma se essa viva sotto molti soli,",
+     "memoria：记忆。imboli：被偷走（虚拟式）。",
+     "primo：第一个。mondo：世界（人间）。umane：人的。menti：心。",
+     "viva：活着（虚拟式）。soli：太阳（年）。"
+    ],
+    "c": [
+     [
+      "名声",
+      "但丁又用名声交换。"
+     ],
+     [
+      "许多个太阳",
+      "许多年。"
+     ],
+     [
+      "第一个世界",
+      "人间：相对于来世。"
+     ]
+    ],
+    "pg": "第 103–105 行"
+   },
+   {
+    "de": "ditemi{=告诉我} chi{=谁} voi{=你们} siete{=是} e{=和} di{=来自} che{=什么} genti{=地方}; // la{=那} vostra{=你们的} sconcia{=丑陋的} e{=和} fastidiosa{=讨厌的} pena{=刑罚} // di{=去} palesarvi{=透露自己} a{=对} me{=我} non{=别} vi{=你们} spaventi{=吓住}».",
+    "zh": "告诉我你们是谁、来自哪里；别让你们丑陋讨厌的刑罚吓得你们不敢对我透露身份。”",
+    "n": [
+     "ditemi chi voi siete e di che genti：告诉我你们是谁、来自哪里。",
+     "la vostra sconcia e fastidiosa pena：你们丑陋讨厌的刑罚。",
+     "di palesarvi a me non vi spaventi：别吓得不敢对我透露身份。",
+     "换成今天的意大利语：ditemi chi siete e di quali genti; la vostra brutta e fastidiosa pena non vi spaventi dal palesarvi a me».",
+     "ditemi：告诉我。siete：是。genti：地方（民族）。",
+     "sconcia：丑陋的。fastidiosa：讨厌的。pena：刑罚。",
+     "palesarvi：透露自己。spaventi：吓住（虚拟式）。"
+    ],
+    "c": [
+     [
+      "羞耻",
+      "他们为病态羞耻。"
+     ],
+     [
+      "鼓励",
+      "但丁劝他们别怕。"
+     ],
+     [
+      "下一节",
+      "阿雷佐的格里福利诺。"
+     ]
+    ],
+    "pg": "第 106–108 行"
+   },
+   {
+    "de": "«Io{=我} fui{=是} d{=来自}'Arezzo{=阿雷佐}, e{=而} Albero{=阿尔贝罗} da{=…的} Siena{=锡耶纳}», // rispuose{=回答} l{lo:=那}'un{=一个}, «mi{=把我} fé{=使} mettere{=放} al{=到} foco{=火上}; // ma{=但} quel{=那（罪）} per{=因为} ch{rel:=它}'io{=我} mori{=死}' qui{=这里} non{=没} mi{=我} mena{=带来}.",
+    "zh": "一个回答：“我是阿雷佐人，锡耶纳的阿尔贝罗让我上了火刑柱；但让我死的那个罪，并不是带我来这里的罪。",
+    "n": [
+     "Io fui d'Arezzo, e Albero da Siena：我是阿雷佐人，锡耶纳的阿尔贝罗。",
+     "rispuose l'un, «mi fé mettere al foco：一个回答：让我上了火刑柱。",
+     "ma quel per ch'io mori' qui non mi mena：但让我死的罪不是带我来这里的。",
+     "换成今天的意大利语：«Io fui di Arezzo, e Albero da Siena», rispose uno, «mi fece mettere al fuoco; ma ciò per cui morii non è ciò che qui mi porta.",
+     "Arezzo：阿雷佐。Albero da Siena：锡耶纳的阿尔贝罗。",
+     "mettere：放。foco：火（火刑）。",
+     "mori' = morii：死。mena：带来。"
+    ],
+    "c": [
+     [
+      "格里福利诺",
+      "阿雷佐的炼金术士，以异端罪被烧死。"
+     ],
+     [
+      "两种罪",
+      "被烧死的罪名是异端，下地狱的罪是炼金术。"
+     ],
+     [
+      "人间的审判和神的审判",
+      "不一样。"
+     ]
+    ],
+    "pg": "第 109–111 行"
+   },
+   {
+    "de": "Vero{=真的} è{=是} ch{cong:=（说）}'i{io:=我}' dissi{=说} lui{=对他}, parlando{=说} a{=开} gioco{=玩笑}: // \"I{io:=我}' mi{=（自己）} saprei{=会} levar{=飞起} per{=在} l{lo:=那}'aere{=空中} a{=去} volo{=飞}\"; // e{=而} quei{=他}, ch{rel:=他}'avea{=有} vaghezza{=好奇心} e{=而} senno{=头脑} poco{=少},",
+    "zh": "确实，我开玩笑地对他说过：‘我会在空中飞’；而他好奇心大、头脑少，",
+    "n": [
+     "Vero è ch'i' dissi lui, parlando a gioco：确实，我开玩笑地对他说过。",
+     "\"I' mi saprei levar per l'aere a volo\"：我会在空中飞。",
+     "e quei, ch'avea vaghezza e senno poco：而他好奇心大、头脑少。",
+     "换成今天的意大利语：È vero che gli dissi, parlando per scherzo: \"Io saprei sollevarmi in volo per l'aria\"; e quello, che aveva curiosità e poco senno,",
+     "Vero：真的。dissi：说。gioco：玩笑。",
+     "saprei：会。levar：飞起。aere：空中。volo：飞。",
+     "vaghezza：好奇心。senno：头脑。poco：少。"
+    ],
+    "c": [
+     [
+      "玩笑",
+      "一个玩笑要了命。"
+     ],
+     [
+      "飞",
+      "像代达罗斯一样。"
+     ],
+     [
+      "愚蠢的阿尔贝罗",
+      "信以为真。"
+     ]
+    ],
+    "pg": "第 112–114 行"
+   },
+   {
+    "de": "volle{=想要} ch{cong:=（让）}'i{io:=我}' li{=给他} mostrassi{=展示} l{la:=那}'arte{=技艺}; e{=而} solo{=只} // perch{=因为}' io{=我} nol{=没把他} feci{=变成} Dedalo{=代达罗斯}, mi{=让我} fece{=使} // ardere{=被烧} a{=被} tal{=某人} che{rel:=他} l{lo:=他}'avea{=有} per{=作为} figliuolo{=儿子}.",
+    "zh": "想要我把这本领教给他；只因为我没把他变成代达罗斯，他就让那个把他当儿子的人把我烧了。",
+    "n": [
+     "volle ch'i' li mostrassi l'arte：想要我把本领教给他。",
+     "e solo perch' io nol feci Dedalo：只因为我没把他变成代达罗斯。",
+     "mi fece ardere a tal che l'avea per figliuolo：他让那个把他当儿子的人烧了我。",
+     "换成今天的意大利语：volle che io gli mostrassi l'arte; e solo perché non lo feci Dedalo, mi fece bruciare da uno che lo aveva come figlio.",
+     "volle：想要。mostrassi：展示（虚拟式）。arte：技艺。",
+     "feci：变成。Dedalo：代达罗斯。",
+     "ardere：被烧。figliuolo：儿子。"
+    ],
+    "c": [
+     [
+      "代达罗斯",
+      "做翅膀飞翔的发明家（第十七歌伊卡洛斯的父亲）。"
+     ],
+     [
+      "锡耶纳主教",
+      "阿尔贝罗的“父亲”：可能是锡耶纳主教，也可能是生父。"
+     ],
+     [
+      "报复",
+      "因为没学会飞就杀人。"
+     ]
+    ],
+    "pg": "第 115–117 行"
+   },
+   {
+    "de": "Ma{=但} ne{in:=在} l{la:=那}'ultima{=最后的} bolgia{=囊} de{=在…中} le{=那些} diece{=十个} // me{=我} per{=因为} l{la:=那}'alchìmia{=炼金术} che{rel:=它} nel{=在} mondo{=世上} usai{=我用} // dannò{=判罚} Minòs{=米诺斯}, a{=对} cui{=他} fallar{=出错} non{=不} lece{=允许}».",
+    "zh": "但米诺斯——他是不许出错的——因为我在世上用的炼金术，把我判到十个囊中的最后一个。”",
+    "n": [
+     "Ma ne l'ultima bolgia de le diece：但在十个囊中的最后一个。",
+     "me per l'alchìmia che nel mondo usai：因为我在世上用的炼金术。",
+     "dannò Minòs, a cui fallar non lece：米诺斯判罚了我，他是不许出错的。",
+     "换成今天的意大利语：Ma nell'ultima delle dieci bolge mi condannò Minosse, a cui non è lecito sbagliare, per l'alchimia che usai nel mondo».",
+     "ultima：最后的。bolgia：囊。diece：十个。",
+     "alchìmia：炼金术。usai：我用。",
+     "dannò：判罚。Minòs：米诺斯。fallar：出错。lece：允许。"
+    ],
+    "c": [
+     [
+      "炼金术",
+      "伪造金属：把贱金属冒充成金子。"
+     ],
+     [
+      "米诺斯不出错",
+      "神的审判是公正的。"
+     ],
+     [
+      "最后一囊",
+      "第十囊。"
+     ]
+    ],
+    "pg": "第 118–120 行"
+   },
+   {
+    "de": "E{=而} io{=我} dissi{=说} al{=对} poeta{=诗人}: «Or{=那么} fu{=是} già{=曾} mai{=从来} // gente{=人} sì{=那么} vana{=虚荣的} come{=像} la{=那} sanese{=锡耶纳的}? // Certo{=当然} non{=不是} la{=那} francesca{=法国的} sì{=那么} d{=…}'assai{=多}!».",
+    "zh": "我对诗人说：“有过像锡耶纳人那么虚荣的人吗？法国人当然也远远比不上！”",
+    "n": [
+     "E io dissi al poeta: «Or fu già mai：我对诗人说：有过吗。",
+     "gente sì vana come la sanese?：像锡耶纳人那么虚荣的人？",
+     "Certo non la francesca sì d'assai!：法国人当然也远远比不上！",
+     "换成今天的意大利语：E io dissi al poeta: «Ci fu mai gente così vana come la senese? Certo nemmeno la francese di gran lunga!».",
+     "poeta：诗人。",
+     "vana：虚荣的。sanese = senese：锡耶纳的。",
+     "francesca：法国的。d'assai：远远。"
+    ],
+    "c": [
+     [
+      "锡耶纳与佛罗伦萨",
+      "两城世仇：佛罗伦萨人常嘲笑锡耶纳人虚荣。"
+     ],
+     [
+      "法国人",
+      "当时以虚荣著称。"
+     ],
+     [
+      "但丁的偏见",
+      "城市间的偏见。"
+     ]
+    ],
+    "pg": "第 121–123 行"
+   },
+   {
+    "de": "Onde{=于是} l{lo:=那}'altro{=另一个} lebbroso{=麻风病人}, che{rel:=他} m{=我}'intese{=听见}, // rispuose{=回答} al{=对} detto{=话} mio{=我的}: «Tra{=除开}'mene{=给我} Stricca{=斯特里卡} // che{rel:=他} seppe{=懂得} far{=做} le{=那些} temperate{=节俭的} spese{=花费},",
+    "zh": "另一个麻风病人听见了，回答我的话：“把斯特里卡除外，他懂得节俭花钱，",
+    "n": [
+     "Onde l'altro lebbroso, che m'intese：另一个麻风病人听见了。",
+     "rispuose al detto mio: «Tra'mene Stricca：回答：把斯特里卡除外。",
+     "che seppe far le temperate spese：他懂得节俭花钱。",
+     "换成今天的意大利语：Per cui l'altro lebbroso, che mi intese, rispose alle mie parole: «Toglimene Stricca, che seppe fare le spese moderate,",
+     "lebbroso：麻风病人。intese：听见。",
+     "detto：话。Tra'mene：给我除开。Stricca：斯特里卡。",
+     "seppe：懂得。temperate：节俭的。spese：花费。"
+    ],
+    "c": [
+     [
+      "讽刺",
+      "下面列出的都是最挥霍的锡耶纳人。"
+     ],
+     [
+      "“挥霍帮”",
+      "锡耶纳一群富家子弟组成的团体，比赛挥霍家产。"
+     ],
+     [
+      "反话",
+      "节俭是反话。"
+     ]
+    ],
+    "pg": "第 124–126 行"
+   },
+   {
+    "de": "e{=和} Niccolò{=尼科洛} che{rel:=他} la{=那} costuma{=吃法} ricca{=奢侈的} // del{=…的} garofano{=丁香} prima{=最先} discoverse{=发明} // ne{in:=在} l{lo:=那}'orto{=园子} dove{=那里} tal{=这样的} seme{=种子} s{=（自己）}'appicca{=生根};",
+    "zh": "还有尼科洛，他在那种种子生根的园子里，最先发明了用丁香的奢侈吃法；",
+    "n": [
+     "e Niccolò che la costuma ricca del garofano：还有尼科洛，丁香的奢侈吃法。",
+     "prima discoverse：最先发明。",
+     "ne l'orto dove tal seme s'appicca：在那种种子生根的园子里。",
+     "换成今天的意大利语：e Niccolò che per primo scoprì l'usanza costosa del garofano nell'orto dove tale seme attecchisce;",
+     "Niccolò：尼科洛。costuma：吃法（习俗）。ricca：奢侈的。",
+     "garofano：丁香。discoverse：发明（发现）。",
+     "orto：园子（锡耶纳）。seme：种子。appicca：生根。"
+    ],
+    "c": [
+     [
+      "丁香",
+      "东方的昂贵香料：用丁香烤野鸡。"
+     ],
+     [
+      "园子",
+      "锡耶纳：奢侈的种子在那里生根。"
+     ],
+     [
+      "又是反话",
+      "这个也该除外？"
+     ]
+    ],
+    "pg": "第 127–129 行"
+   },
+   {
+    "de": "e{=和} tra{=除开}'ne{=其中} la{=那个} brigata{=团伙} in{=在} che{rel:=它} disperse{=挥霍} // Caccia{=卡恰} d{=…的}'Ascian{=阿夏诺} la{=那} vigna{=葡萄园} e{=和} la{=那} gran{=大} fonda{=家产}, // e{=而} l{lo:=那}'Abbagliato{=阿巴利亚托} suo{=他的} senno{=头脑} proferse{=展示}.",
+    "zh": "还要除开那个团伙，阿夏诺的卡恰在里面挥霍了葡萄园和大笔家产，阿巴利亚托在里面展示了他的头脑。",
+    "n": [
+     "e tra'ne la brigata in che disperse：还要除开那个团伙，在里面挥霍了。",
+     "Caccia d'Ascian la vigna e la gran fonda：阿夏诺的卡恰，葡萄园和大笔家产。",
+     "e l'Abbagliato suo senno proferse：阿巴利亚托展示了他的头脑。",
+     "换成今天的意大利语：e toglici la brigata in cui Caccia d'Asciano disperse la vigna e il grande patrimonio, e l'Abbagliato mostrò il suo senno.",
+     "tra'ne：除开。brigata：团伙。disperse：挥霍。",
+     "Caccia d'Ascian：阿夏诺的卡恰。vigna：葡萄园。fonda：家产。",
+     "Abbagliato：阿巴利亚托（眼花的）。senno：头脑。proferse：展示。"
+    ],
+    "c": [
+     [
+      "挥霍帮",
+      "这就是那个团伙。"
+     ],
+     [
+      "阿巴利亚托",
+      "名字的意思是“眼花的”：讽刺他的头脑。"
+     ],
+     [
+      "一连串反话",
+      "整段都是反讽。"
+     ]
+    ],
+    "pg": "第 130–132 行"
+   },
+   {
+    "de": "Ma{=但} perché{=为了} sappi{=你知道} chi{=谁} sì{=这样} ti{=你} seconda{=附和} // contra{=反对} i{art:=那些} Sanesi{=锡耶纳人}, aguzza{=凝聚} ver{=朝}' me{=我} l{lo:=那}'occhio{=目光}, // sì{=以便} che{cong:=（以便）} la{=那} faccia{=脸} mia{=我的} ben{=好好} ti{=你} risponda{=回应}:",
+    "zh": "但为了让你知道这样附和你反对锡耶纳人的是谁，把目光凝聚到我身上，好让我的脸好好回应你：",
+    "n": [
+     "Ma perché sappi chi sì ti seconda contra i Sanesi：为了让你知道谁这样附和你反对锡耶纳人。",
+     "aguzza ver' me l'occhio：把目光凝聚到我身上。",
+     "sì che la faccia mia ben ti risponda：好让我的脸好好回应你。",
+     "换成今天的意大利语：Ma perché tu sappia chi così ti asseconda contro i Senesi, aguzza l'occhio verso di me, così che la mia faccia ti risponda bene:",
+     "sappi：你知道（虚拟式）。seconda：附和。",
+     "Sanesi：锡耶纳人。aguzza：凝聚（磨尖）。occhio：目光。",
+     "faccia：脸。risponda：回应（虚拟式）。"
+    ],
+    "c": [
+     [
+      "看清我的脸",
+      "他认识但丁。"
+     ],
+     [
+      "附和",
+      "他也嘲笑锡耶纳人。"
+     ],
+     [
+      "下一节",
+      "他是卡波基奥。"
+     ]
+    ],
+    "pg": "第 133–135 行"
+   },
+   {
+    "de": "sì{=这样} vedrai{=你会看见} ch{cong:=（说）}'io{=我} son{=是} l{la:=那}'ombra{=影子} di{=…的} Capocchio{=卡波基奥}, // che{rel:=他} falsai{=伪造} li{=那些} metalli{=金属} con{=用} l{la:=那}'alchìmia{=炼金术}; // e{=而} te{=你} dee{=应该} ricordar{=记得}, se{=如果} ben{=没} t{=你}'adocchio{=我看错},",
+    "zh": "你会看见我是卡波基奥的影子，我用炼金术伪造过金属；如果我没看错你，你应该记得，",
+    "n": [
+     "sì vedrai ch'io son l'ombra di Capocchio：你会看见我是卡波基奥的影子。",
+     "che falsai li metalli con l'alchìmia：我用炼金术伪造过金属。",
+     "e te dee ricordar, se ben t'adocchio：如果我没看错你，你应该记得。",
+     "换成今天的意大利语：così vedrai che io sono l'ombra di Capocchio, che falsificai i metalli con l'alchimia; e ti devi ricordare, se ti guardo bene,",
+     "vedrai：你会看见。ombra：影子。Capocchio：卡波基奥。",
+     "falsai：伪造。metalli：金属。alchìmia：炼金术。",
+     "dee：应该。ricordar：记得。adocchio：看。"
+    ],
+    "c": [
+     [
+      "卡波基奥",
+      "佛罗伦萨人（或锡耶纳人），1293 年因炼金术在锡耶纳被烧死。"
+     ],
+     [
+      "认识但丁",
+      "传说他和但丁年轻时是同学。"
+     ],
+     [
+      "下一节",
+      "最后一行。"
+     ]
+    ],
+    "pg": "第 136–138 行"
+   },
+   {
+    "de": "com{=怎样}' io{=我} fui{=是} di{=…的} natura{=自然} buona{=好的} scimia{=猴子}».",
+    "zh": "我是怎样一只模仿自然的好猴子。”",
+    "n": [
+     "com' io fui di natura buona scimia：我是怎样一只模仿自然的好猴子。",
+     "换成今天的意大利语：come io fui una buona scimmia della natura».",
+     "natura：自然。buona：好的。",
+     "scimia = scimmia：猴子（模仿者）。"
+    ],
+    "c": [
+     [
+      "模仿自然",
+      "炼金术模仿自然造金子；艺术也模仿自然。"
+     ],
+     [
+      "猴子",
+      "中世纪称模仿者为猴子。"
+     ],
+     [
+      "下一歌",
+      "第三十歌：冒名者、伪币者和说谎者。"
+     ]
+    ],
+    "pg": "第 139 行"
+   }
+  ]
+ }
+]
