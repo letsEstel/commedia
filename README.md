@@ -6,7 +6,7 @@
 
 ## 内容
 
-- `courses/it-basics/`：意大利语入门课。一课读一节诗（三行），共 46 课，读完第一歌，例句全部取自《地狱篇》。课程源文件是 `lessons.src.py`（第 1 课）、`lessons_2_12.py` 、`lessons_13_24.py`、`lessons_25_36.py` 和 `lessons_37_46.py`，运行 `lessons.src.py` 生成 `lessons.json`；练习题按“正确答案写在第一个”录入，脚本会轮换位置。
+- `courses/it-basics/`：意大利语入门课。一课读一节诗（三行），现有 58 课（第一歌全部、第二歌开头），例句全部取自《地狱篇》。课程源文件是 `lessons.src.py`（第 1 课）、`lessons_2_12.py` 、`lessons_13_24.py`、`lessons_25_36.py` 、`lessons_37_46.py` 和 `lessons_c2a.py`（第二歌），运行 `lessons.src.py` 生成 `lessons.json`；练习题按“正确答案写在第一个”录入，脚本会轮换位置。
 - `books/inferno/`：《地狱篇》，34 歌，每歌一章（`text/c1.json` …）。三行一节是一个单位，行与行之间用 ` // ` 分开；每节有译文 `zh`、语法 `n` 和注解 `c`（典故、寓意、校勘）。词典在 `lexicon/*.tsv`。
 - `shared/lexicon/`：全站词典，收录讲解、注释、界面里出现的意大利语词。
 
