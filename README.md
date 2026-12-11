@@ -2,7 +2,7 @@
 
 网站：**https://letsestel.github.io/commedia/**
 
-但丁《神曲》意大利语原文逐行精读，配一门零基础意大利语速成课。工具和模板来自姊妹站 [Lesepult](https://github.com/letsEstel/lesepult) 的 reader-kit：一样的词卡、行间释义、练习、生词本和离线阅读，语言规则换成了 `profiles/it-zh.json`。
+但丁《神曲》意大利语原文逐行精读，配一门从零开始的意大利语入门课。工具和模板来自姊妹站 [Lesepult](https://github.com/letsEstel/lesepult) 的 reader-kit：一样的词卡、行间释义、练习、生词本和离线阅读，语言规则换成了 `profiles/it-zh.json`。
 
 ## 内容
 
